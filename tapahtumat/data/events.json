@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T22:43:28.993Z",
+  "updated_at": "2026-11-30T08:36:49.086Z",
   "events": [
     {
       "venue": "Kuudes Linja",
@@ -751,19 +751,6 @@
     },
     {
       "venue": "Kulttuuritalo",
-      "date": "2026-11-29",
-      "title": "Cory Henry",
-      "details": "Liput alkaen 53,60€",
-      "links": [
-        {
-          "url": "https://kulttuuritalo.fi/tapahtuma/2026-11-29/cory-henry-2/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
-    },
-    {
-      "venue": "Kulttuuritalo",
       "date": "2026-12-02",
       "title": "KULT: Dolly Parton Tribute",
       "details": "Liput alkaen 28,00€",
@@ -1492,6 +1479,19 @@
     },
     {
       "venue": "Kulttuuritalo",
+      "date": "2027-03-13",
+      "title": "MetalKULT: Assemble The Chariots + Enemies Everywhere + Omnivortex + Ashen Sky",
+      "details": "Liput alkaen 29,00€",
+      "links": [
+        {
+          "url": "https://kulttuuritalo.fi/tapahtuma/2027-03-13/metalkult-assemble-the-chariots-enemies-everywhere-omnivortex-ashen-sky/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
+    },
+    {
+      "venue": "Kulttuuritalo",
       "date": "2027-03-17",
       "title": "The Halo Effect – European Tour 2027",
       "details": "Liput alkaen 39,90€",
@@ -1791,6 +1791,19 @@
     },
     {
       "venue": "Kulttuuritalo",
+      "date": "2027-09-15",
+      "title": "A Comic Soul: Luke Kidgell: Live in Europe",
+      "details": "Liput alkaen 44,74€",
+      "links": [
+        {
+          "url": "https://kulttuuritalo.fi/tapahtuma/2027-09-15/a-comic-soul-luke-kidgell-live-in-europe/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
+    },
+    {
+      "venue": "Kulttuuritalo",
       "date": "2027-09-29",
       "title": "Steve Hackett – Best of Genesis & Solo Gems",
       "details": "Liput alkaen 69,90€",
@@ -1884,7 +1897,7 @@
       "venue": "Tavastia",
       "date": "2026-12-05",
       "title": "Blues Pills & Graveyard Tour 2026",
-      "details": "19.00\nOvet\n20.00\nBlues Pills\n21.30\nGraveyard\nLoppuunvarattu",
+      "details": "19.00\nOvet\n20.00\nBlues Pills\n21.30\nGraveyard\nLoppuunmyyty",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2026-12-05/blues-pills-graveyard-tour-2026/118975/",
