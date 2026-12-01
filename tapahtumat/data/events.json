@@ -1,71 +1,11 @@
 {
-  "updated_at": "2026-11-30T08:36:49.086Z",
+  "updated_at": "2026-12-01T02:26:53.491Z",
   "events": [
-    {
-      "venue": "Kuudes Linja",
-      "date": "2026-11-27",
-      "title": "ALKULLAN KONSERTTI: DIE OBERHERREN (SE) + DHARMA GUNS + ROB COFFINSHAKER (SE)",
-      "details": "LIVE: Die Oberherren (klo 21:30)\nLIVE: Dharma Guns (klo 20:30)\nLIVE: Rob Coffinshaker (klo 19:30)\nEnnakot Tiketistä ja Eventualista 16 €, liput ovelta 19 €\n+ security fee 3,90 €\nOvet klo 19",
-      "links": [
-        {
-          "url": "https://www.tiketti.fi/die-oberherren-swe-dharma-guns-kuudes-linja-helsinki-lippuja/119403",
-          "label": "Liput"
-        },
-        {
-          "url": "https://www.facebook.com/events/1031106432992342",
-          "label": "FB"
-        }
-      ],
-      "source_url": "https://kuudeslinja.com/"
-    },
-    {
-      "venue": "Kuudes Linja",
-      "date": "2026-11-27",
-      "title": "CONCRETE CLUB VOL. 4",
-      "details": "LIVE: Baby Blu\nLIVE: Trebla\nDJ:t Kasspian x Brian, Pixi, Suolakeksi, M-Baby & Krenn\nEnnakot Eventualista 6/8 €, liput ovelta 10 €\n+ security fee 3,90 €\nOvet klo 23:15–04:30\nK-18",
-      "links": [
-        {
-          "url": "https://www.eventu.al/en/event/9342/finland/helsinki/concrete-club-vol4",
-          "label": "Liput"
-        }
-      ],
-      "source_url": "https://kuudeslinja.com/"
-    },
-    {
-      "venue": "Kuudes Linja",
-      "date": "2026-11-28",
-      "title": "ALKUILLAN KONSERTTI: LALA SALAMA + HITES",
-      "details": "LIVE: Lala Salama (klo 21)\nLIVE: Hites (klo 20)\nEnnakot Tiketistä 16 €, liput ovelta 18 €\n+ security fee 3,90 €\nOvet klo 19",
-      "links": [
-        {
-          "url": "https://www.tiketti.fi/tapahtuma/120892",
-          "label": "Liput"
-        },
-        {
-          "url": "https://www.facebook.com/events/1787830385691524/",
-          "label": "FB"
-        }
-      ],
-      "source_url": "https://kuudeslinja.com/"
-    },
-    {
-      "venue": "Kuudes Linja",
-      "date": "2026-11-28",
-      "title": "LADI",
-      "details": "Lauantaidisko DJs\nLiput 12 € (vapaa pääsy ennen klo 23:30)\n+ security fee 3,90 €\nOvet klo 23:15–04:30",
-      "links": [
-        {
-          "url": "https://www.facebook.com/events/s/ladi/1535350688415830/",
-          "label": "FB"
-        }
-      ],
-      "source_url": "https://kuudeslinja.com/"
-    },
     {
       "venue": "Kuudes Linja",
       "date": "2026-12-03",
       "title": "LAVINA (RS)",
-      "details": "LIVE: Lavina\nEnnakot gotobeat.comista 30,25 €\n+ security fee 3,90 €\nOvet klo 19",
+      "details": "LIVE: Lavina (21:00)\nLIVE: Numento (klo 19:30)\nEnnakot gotobeat.comista 30,25 €\n+ security fee 3,90 €\nOvet klo 19",
       "links": [
         {
           "url": "https://gotobeat.com/gig/lavina-live-in-helsinki-Jp/",
@@ -82,7 +22,7 @@
       "venue": "Kuudes Linja",
       "date": "2026-12-04",
       "title": "ALKUILLAN KONSERTTI: VACUOUS (UK) + DOME RUNNER + THROAT + SISAR",
-      "details": "LIVE: Vacuous\nLIVE: Dome Runner\nLIVE: Throat\nLIVE: Sisar\nEnnakot Tiketistä 20 €, liput ovelta 25 €\n+ security fee 3,90 €\nOvet klo 18",
+      "details": "LIVE: Vacuous (21:45)\nLIVE: Dome Runner (21:00)\nLIVE: Throat (klo 20:15)\nLIVE: Sisar (klo 19:30)\nEnnakot Tiketistä 20 €, liput ovelta 25 €\n+ security fee 3,90 €\nOvet klo 19",
       "links": [
         {
           "url": "https://www.tiketti.fi/vacuous-uk-dome-runner-throat-sisar-kuudes-linja-helsinki-lippuja/121140",
@@ -658,6 +598,19 @@
     {
       "venue": "On the Rocks",
       "date": "2026-11-30",
+      "title": "HEO On The Rocks",
+      "details": "Klubi\novet klo 19:00\nVapaa pääsy",
+      "links": [
+        {
+          "url": "https://www.rocks.fi/tapahtumat/heo-on-the-rocks/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://www.rocks.fi/"
+    },
+    {
+      "venue": "On the Rocks",
+      "date": "2026-11-30",
       "title": "KEIKKA SIIRTYY / SHOW POSTPONED: Any Given Day (GER), Get The Shot (CAN), Sable Hills (JPN)",
       "details": "Klubi\novet klo 19:00\nliput alk. Alk. 39,50 €",
       "links": [
@@ -668,19 +621,6 @@
         {
           "url": "https://www.tiketti.fi/tapahtuma/114009",
           "label": "Liput"
-        }
-      ],
-      "source_url": "https://www.rocks.fi/"
-    },
-    {
-      "venue": "On the Rocks",
-      "date": "2026-11-30",
-      "title": "HEO On The Rocks",
-      "details": "Klubi\novet klo 19:00\nVapaa pääsy",
-      "links": [
-        {
-          "url": "https://www.rocks.fi/tapahtumat/heo-on-the-rocks/",
-          "label": "Lisätiedot"
         }
       ],
       "source_url": "https://www.rocks.fi/"
@@ -1622,6 +1562,19 @@
     },
     {
       "venue": "Kulttuuritalo",
+      "date": "2027-04-16",
+      "title": "KULT: Steve ’n’ Seagulls",
+      "details": "Liput alkaen 33,00€",
+      "links": [
+        {
+          "url": "https://kulttuuritalo.fi/tapahtuma/2027-04-16/kult-steve-n-seagulls/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
+    },
+    {
+      "venue": "Kulttuuritalo",
       "date": "2027-04-17",
       "title": "Maustetytöt: MT Unplugged",
       "details": "Liput alkaen 34,90€",
@@ -1654,6 +1607,19 @@
       "links": [
         {
           "url": "https://kulttuuritalo.fi/tapahtuma/2027-04-19/ry-x/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
+    },
+    {
+      "venue": "Kulttuuritalo",
+      "date": "2027-04-20",
+      "title": "Marc Almond (UK)",
+      "details": "Liput alkaen 54,90€",
+      "links": [
+        {
+          "url": "https://kulttuuritalo.fi/tapahtuma/2027-04-20/marc-almond-uk/",
           "label": "Lisätiedot"
         }
       ],
@@ -1858,7 +1824,7 @@
       "venue": "Tavastia",
       "date": "2026-12-01",
       "title": "THE HARDKISS (UA)",
-      "details": "Liput\n52,50 € / 55 €\n19.00\nOvet",
+      "details": "Liput\n52,50 € / 55 €\n19.00\nOvet\n19.30\nFelin\n20.30\nThe Hardkiss",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2026-12-01/the-hardkiss-ua/112283/",
@@ -2924,7 +2890,7 @@
       "venue": "Semifinal",
       "date": "2026-12-02",
       "title": "Joka v*tun keskiviikko: Laura Haimila",
-      "details": "18.00\nOvet\n19.00\nSHOWTIME\nLoppuunvarattu",
+      "details": "Liput\n15 € / 20 €\n18.00\nOvet\n19.00\nSHOWTIME",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2026-12-02/joka-vtun-keskiviikko-laura-haimila/121637/",
