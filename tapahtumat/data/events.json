@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T02:26:53.491Z",
+  "updated_at": "2026-12-01T22:45:49.968Z",
   "events": [
     {
       "venue": "Kuudes Linja",
@@ -52,7 +52,7 @@
       "venue": "Kuudes Linja",
       "date": "2026-12-05",
       "title": "ALKUILLAN KONSERTTI: HELSINKI ILMAN NATSEJA 10 V",
-      "details": "LIVE: Kukkatalo\nLIVE: Asla Jo\nLIVE: Mary Ann Hawkins\nLIVE: Teini-Pää\nLIVE: Orvokki\n+ DJ Kolkka\nEnnakot Tiketistä 15 € / 25 € (tukihinta), liput ovelta 17 € / 25 € (tukihinta)\n+ security fee 3,90 €\nOvet klo 18:30",
+      "details": "LIVE: Kukkatalo (klo 22:00)\nLIVE: Asla Jo (klo 21:15)\nLIVE: Mary Ann Hawkins (20:30)\nLIVE: Teini-Pää (klo 19:45)\nLIVE: Orvokki (klo 19:00)\n+ DJ Kolkka\nEnnakot Tiketistä 15 € / 25 € (tukihinta), liput ovelta 17 € / 25 € (tukihinta)\n+ security fee 3,90 €\nOvet klo 18:30",
       "links": [
         {
           "url": "https://www.tiketti.fi/helsinki-ilman-natseja-10v-kuudes-linja-helsinki-lippuja/122348",
@@ -67,9 +67,22 @@
     },
     {
       "venue": "Kuudes Linja",
+      "date": "2026-12-05",
+      "title": "RUM KISSED",
+      "details": "DJ:t Mira, Seben & Wekesa\nEnnakot Eventualista 10 €, liput ovelta 13 € (vapaa pääsy ennen klo 23:45). Ennakkolipulla jonon ohi klo 01:een asti.\n+ security fee 3,90 €\nOvet klo 23:15–04:30\nK-18",
+      "links": [
+        {
+          "url": "https://www.eventu.al/en/event/11229/finland/helsinki/rum-kissed",
+          "label": "Liput"
+        }
+      ],
+      "source_url": "https://kuudeslinja.com/"
+    },
+    {
+      "venue": "Kuudes Linja",
       "date": "2026-12-06",
       "title": "HELSINKI ILMAN NATSEJA 10 V -JATKOT",
-      "details": "LIVE: good boys\nLIVE: F\nLIVE: Malla\nLIVE: Laineen Kasperi\nLIVE: Nicce & The Whiskars\n+ DJ:t Laura Vartio & Skenikswee\nEnnakot Tiketistä 15 € / 25 € (tukihinta), liput ovelta 17 € / 25 € (tukihinta)\n+ security fee 3,90 €\nOvet klo 20",
+      "details": "LIVE: good boys (23:15)\nLIVE: Malla (22:30)\nLIVE: Laineen Kasperi (klo 21:45)\nLIVE: F (klo 21:00)\nLIVE: Nicce & The Whiskars (klo 20:15)\n+ DJ:t Laura Vartio & Skenikswee\nEnnakot Tiketistä 15 € / 25 € (tukihinta), liput ovelta 17 € / 25 € (tukihinta)\n+ security fee 3,90 €\nOvet klo 20",
       "links": [
         {
           "url": "https://www.tiketti.fi/helsinki-ilman-natseja-10v-kuudes-linja-helsinki-lippuja/122348",
@@ -597,36 +610,6 @@
     },
     {
       "venue": "On the Rocks",
-      "date": "2026-11-30",
-      "title": "HEO On The Rocks",
-      "details": "Klubi\novet klo 19:00\nVapaa pääsy",
-      "links": [
-        {
-          "url": "https://www.rocks.fi/tapahtumat/heo-on-the-rocks/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.rocks.fi/"
-    },
-    {
-      "venue": "On the Rocks",
-      "date": "2026-11-30",
-      "title": "KEIKKA SIIRTYY / SHOW POSTPONED: Any Given Day (GER), Get The Shot (CAN), Sable Hills (JPN)",
-      "details": "Klubi\novet klo 19:00\nliput alk. Alk. 39,50 €",
-      "links": [
-        {
-          "url": "https://www.rocks.fi/tapahtumat/keikka-siirtyy-show-postponed-any-given-day-ger-get-the-shot-can-sable-hills-jpn/",
-          "label": "Lisätiedot"
-        },
-        {
-          "url": "https://www.tiketti.fi/tapahtuma/114009",
-          "label": "Liput"
-        }
-      ],
-      "source_url": "https://www.rocks.fi/"
-    },
-    {
-      "venue": "On the Rocks",
       "date": "2026-12-01",
       "title": "Anvil (CAN), Killer (BEL)",
       "details": "Klubi\novet klo 19:00\nliput alk. 37,50 € / 40 €",
@@ -685,6 +668,36 @@
         {
           "url": "https://www.rocks.fi/tapahtumat/allt-swe-avralize-ger-bite-down-swe/",
           "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://www.rocks.fi/"
+    },
+    {
+      "venue": "On the Rocks",
+      "date": "2026-12-04",
+      "title": "Hardcore/Emo Club by DJ Larsen1c",
+      "details": "Klubi\novet klo 23:30\nliput ovelta 7 €",
+      "links": [
+        {
+          "url": "https://www.rocks.fi/tapahtumat/hardcore-emo-club-by-dj-larsen1c/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://www.rocks.fi/"
+    },
+    {
+      "venue": "On the Rocks",
+      "date": "2026-12-05",
+      "title": "Kotiteollisuus",
+      "details": "Klubi\novet klo 20:00\nliput alk. 37 € / 40 €",
+      "links": [
+        {
+          "url": "https://www.rocks.fi/tapahtumat/kotiteollisuus/",
+          "label": "Lisätiedot"
+        },
+        {
+          "url": "https://www.tiketti.fi/tapahtuma/121251",
+          "label": "Liput"
         }
       ],
       "source_url": "https://www.rocks.fi/"
@@ -888,7 +901,7 @@
       "venue": "Kulttuuritalo",
       "date": "2026-12-31",
       "title": "Kultsan uudenvuoden disko 2026",
-      "details": "Liput alkaen 18,00€",
+      "details": "Liput alkaen 25€",
       "links": [
         {
           "url": "https://kulttuuritalo.fi/tapahtuma/2026-12-31/kultsan-uudenvuoden-disko-3/",
@@ -1615,7 +1628,7 @@
     {
       "venue": "Kulttuuritalo",
       "date": "2027-04-20",
-      "title": "Marc Almond (UK)",
+      "title": "Marc Almond (UK) – 70th Birthday Celebration Tour",
       "details": "Liput alkaen 54,90€",
       "links": [
         {
@@ -1822,19 +1835,6 @@
     },
     {
       "venue": "Tavastia",
-      "date": "2026-12-01",
-      "title": "THE HARDKISS (UA)",
-      "details": "Liput\n52,50 € / 55 €\n19.00\nOvet\n19.30\nFelin\n20.30\nThe Hardkiss",
-      "links": [
-        {
-          "url": "https://tavastiaklubi.fi/events/2026-12-01/the-hardkiss-ua/112283/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://tavastiaklubi.fi/"
-    },
-    {
-      "venue": "Tavastia",
       "date": "2026-12-02",
       "title": "Säveltäjä Olli Lindholm -konsertti",
       "details": "19.00\nOvet\nPeruttu",
@@ -1928,7 +1928,7 @@
       "venue": "Tavastia",
       "date": "2026-12-16",
       "title": "Don Johnson Big Band X-mas special 2026",
-      "details": "Liput\n30 € / 33 €\n19.00\nOvet",
+      "details": "Liput\n30 € / 33 €\n19.00\nOvet\n20.30\nShowtime",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2026-12-16/don-johnson-big-band-x-mas-special-2026/120573/",
@@ -2721,7 +2721,7 @@
       "venue": "Tavastia",
       "date": "2027-05-06",
       "title": "Thurston Moore Group (US/UK)",
-      "details": "Lipunmyynti käynnistyy 1.12. klo 09.00\n19.00\nOvet",
+      "details": "Liput\n48,50 € / 52 €\n19.00\nOvet",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-05-06/thurston-moore-group-usuk/122618/",
@@ -2732,12 +2732,38 @@
     },
     {
       "venue": "Tavastia",
+      "date": "2027-05-07",
+      "title": "KUUMAA",
+      "details": "Lipunmyynti käynnistyy 3.12. klo 09.00\n20.00\nOvet",
+      "links": [
+        {
+          "url": "https://tavastiaklubi.fi/events/2027-05-07/kuumaa/122963/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://tavastiaklubi.fi/"
+    },
+    {
+      "venue": "Tavastia",
+      "date": "2027-05-08",
+      "title": "KUUMAA",
+      "details": "Lipunmyynti käynnistyy 3.12. klo 09.00\n20.00\nOvet",
+      "links": [
+        {
+          "url": "https://tavastiaklubi.fi/events/2027-05-08/kuumaa/122966/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://tavastiaklubi.fi/"
+    },
+    {
+      "venue": "Tavastia",
       "date": "2027-05-29",
-      "title": "Scar Symmentry (SWE), Rise To Fall (ES), Meret",
+      "title": "Scar Symmetry (SWE), Rise To Fall (ES), Meret",
       "details": "Liput\n30 € / 35 €",
       "links": [
         {
-          "url": "https://tavastiaklubi.fi/events/2027-05-29/scar-symmentry-swe-rise-to-fall-es-meret/121326/",
+          "url": "https://tavastiaklubi.fi/events/2027-05-29/scar-symmetry-swe-rise-to-fall-es-meret/121326/",
           "label": "Lisätiedot"
         }
       ],
@@ -2812,10 +2838,10 @@
       "venue": "Tavastia",
       "date": "2027-09-17",
       "title": "REAPER FEST 2027",
-      "details": "Liput\n49 €",
+      "details": "pe 17.9.-\nLiput",
       "links": [
         {
-          "url": "https://tavastiaklubi.fi/events/2027-09-17/reaper-fest-2027/119664/",
+          "url": "https://tavastiaklubi.fi/events/2027-09-17/reaper-fest-2027/119662/",
           "label": "Lisätiedot"
         }
       ],
@@ -2825,10 +2851,10 @@
       "venue": "Tavastia",
       "date": "2027-09-17",
       "title": "REAPER FEST 2027",
-      "details": "pe 17.9.-\nLiput",
+      "details": "Liput\n49 €",
       "links": [
         {
-          "url": "https://tavastiaklubi.fi/events/2027-09-17/reaper-fest-2027/119662/",
+          "url": "https://tavastiaklubi.fi/events/2027-09-17/reaper-fest-2027/119664/",
           "label": "Lisätiedot"
         }
       ],
@@ -2875,22 +2901,9 @@
     },
     {
       "venue": "Semifinal",
-      "date": "2026-12-01",
-      "title": "Kuudesta Kymmeneen",
-      "details": "Liput\n16,50€ / 18€\n18.00\nOvet",
-      "links": [
-        {
-          "url": "https://tavastiaklubi.fi/events/2026-12-01/kuudesta-kymmeneen/120770/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://tavastiaklubi.fi/semifinal/"
-    },
-    {
-      "venue": "Semifinal",
       "date": "2026-12-02",
       "title": "Joka v*tun keskiviikko: Laura Haimila",
-      "details": "Liput\n15 € / 20 €\n18.00\nOvet\n19.00\nSHOWTIME",
+      "details": "18.00\nOvet\n19.00\nSHOWTIME\nLoppuunmyyty",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2026-12-02/joka-vtun-keskiviikko-laura-haimila/121637/",
@@ -2916,7 +2929,7 @@
       "venue": "Semifinal",
       "date": "2026-12-04",
       "title": "LEFT",
-      "details": "Liput\n12 € / 15 €\n20.00\nOvet",
+      "details": "Liput\n12 € / 15 €\n20.00\nOvet\n21.00",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2026-12-04/left/121556/",
@@ -3024,6 +3037,19 @@
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-01-09/satu-lii-hanhani/122681/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://tavastiaklubi.fi/semifinal/"
+    },
+    {
+      "venue": "Semifinal",
+      "date": "2027-01-15",
+      "title": "Kuudesta Kymmeneen",
+      "details": "Liput\n16,50€ / 18€\n18.00\nOvet",
+      "links": [
+        {
+          "url": "https://tavastiaklubi.fi/events/2027-01-15/kuudesta-kymmeneen/123013/",
           "label": "Lisätiedot"
         }
       ],
