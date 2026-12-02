@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T22:45:49.968Z",
+  "updated_at": "2026-12-02T21:41:13.806Z",
   "events": [
     {
       "venue": "Kuudes Linja",
@@ -160,6 +160,19 @@
     },
     {
       "venue": "Kuudes Linja",
+      "date": "2026-12-18",
+      "title": "TATSKATYTÖT: WHAT HAPPENS HERE CLUB 2.0",
+      "details": "LIVE: Sini Emili\nDJ: M-Baby (Hot Girl Club)\nEnnakot Eventualista 8 €, liput ovelta 13 € (vapaa pääsy ennen klo 23:30). Ennakkolipulla jonon ohi klo 01:een asti.\n+ security fee 3,90 €\nOvet klo 23:15–04:30",
+      "links": [
+        {
+          "url": "https://www.eventu.al/en/event/9355/finland/helsinki/tatskatytot",
+          "label": "Liput"
+        }
+      ],
+      "source_url": "https://kuudeslinja.com/"
+    },
+    {
+      "venue": "Kuudes Linja",
       "date": "2026-12-19",
       "title": "ALKUILLAN KONSERTTI: T.JARVA & THE DARK PLACE (JULKKARIT & KAHDEN SETIN ERIKOISKEIKKA)",
       "details": "LIVE: T.Jarva & The Dark Place\nEnnakot Tiketistä 18 €, liput ovelta 22 €\n+ security fee 3,90 €\nOvet klo 19",
@@ -181,6 +194,19 @@
       "title": "LADI",
       "details": "Lauantaidisko DJs\nLiput 12 € (vapaa pääsy ennen klo 23:30)\n+ security fee 3,90 €\nOvet klo 23:15–04:30",
       "links": [],
+      "source_url": "https://kuudeslinja.com/"
+    },
+    {
+      "venue": "Kuudes Linja",
+      "date": "2026-12-31",
+      "title": "ALL INCLUSIVE & CLUB NEWERA: PARTY LIKE IT’S Y2K UUSIVUOSI!",
+      "details": "All Inclusive & Club NewEra DJs\nSpecial Guest: dj mimi\nEnnakot Eventualista 12 €, liput ovelta 15 € (vapaa pääsy ennen klo 22:30). Ennakkolipulla jonon ohi klo 01:een asti.\n+ security fee 3,90 €\nOvet klo 22–04:30\nK-20",
+      "links": [
+        {
+          "url": "https://www.eventu.al/en/event/10662/finland/helsinki/kuudes-linja-nye-party-its-y2k",
+          "label": "Liput"
+        }
+      ],
       "source_url": "https://kuudeslinja.com/"
     },
     {
@@ -347,6 +373,23 @@
     },
     {
       "venue": "Kuudes Linja",
+      "date": "2027-03-18",
+      "title": "SVART RIDÅ (SE)",
+      "details": "LIVE: Svart Ridå\nEnnakot Tiketistä 29 €, liput ovelta 32 €\n+ security fee 3,90 €\nOvet klo 19",
+      "links": [
+        {
+          "url": "https://www.tiketti.fi/svart-rida-se-kuudes-linja-helsinki-lippuja/122967",
+          "label": "Liput"
+        },
+        {
+          "url": "https://www.facebook.com/events/1130573743138923",
+          "label": "FB"
+        }
+      ],
+      "source_url": "https://kuudeslinja.com/"
+    },
+    {
+      "venue": "Kuudes Linja",
       "date": "2027-05-11",
       "title": "WINDHAND (US)",
       "details": "LIVE: Windhand\nEnnakot Tiketistä 30,50 €, liput ovelta 32 €\n+ security fee 3,90 €\nOvet klo 18",
@@ -361,19 +404,6 @@
         }
       ],
       "source_url": "https://kuudeslinja.com/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2026-12-01",
-      "title": "Ei pöllömpi pubivisa by Pöllö & Ode",
-      "details": "Street Bar\novet klo 18:00\nVapaa pääsy!",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/ei-pollompi-pubivisa-by-pollo-ode/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
     },
     {
       "venue": "Lepakkomies",
@@ -418,6 +448,19 @@
         {
           "url": "https://www.tiketti.fi/rearviewmirror-a-tribute-to-pearl-jam-lepakkomies-helsinki-lippuja/121669",
           "label": "Liput"
+        }
+      ],
+      "source_url": "https://www.lepis.fi/tapahtumat/"
+    },
+    {
+      "venue": "Lepakkomies",
+      "date": "2026-12-04",
+      "title": "Back to the Future 80s Disco!",
+      "details": "Klubi\novet klo 23:00\nliput alakertaan 3€ sis. eteispalvelumaksu",
+      "links": [
+        {
+          "url": "https://www.lepis.fi/tapahtumat/back-to-the-future-80s-disco/",
+          "label": "Lisätiedot"
         }
       ],
       "source_url": "https://www.lepis.fi/tapahtumat/"
@@ -541,6 +584,32 @@
     },
     {
       "venue": "Lepakkomies",
+      "date": "2026-12-16",
+      "title": "ALT XMAS: Morimus + Safety Jacket (UK) + Cave Moss",
+      "details": "Klubi\novet klo 20:00\nliput alakertaan 5-10€",
+      "links": [
+        {
+          "url": "https://www.lepis.fi/tapahtumat/alt-xmas-morimus-safety-jacket-uk-cave-moss/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://www.lepis.fi/tapahtumat/"
+    },
+    {
+      "venue": "Lepakkomies",
+      "date": "2026-12-17",
+      "title": "Blue Bear Records, Stiletti & Xonoring – BLUE XMAS -PIKKUJOULUT",
+      "details": "Klubi\novet klo 20:00\nliput alakertaan 15€",
+      "links": [
+        {
+          "url": "https://www.lepis.fi/tapahtumat/blue-bear-records-stiletti-xonoring-blue-xmas-pikkujoulut/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://www.lepis.fi/tapahtumat/"
+    },
+    {
+      "venue": "Lepakkomies",
       "date": "2026-12-18",
       "title": "Pelko + Pepita Vanni + Akseli Hiltunen & Kanssaloisaktivistit",
       "details": "Klubi\novet klo 20:00\nliput alakertaan TBA",
@@ -577,32 +646,6 @@
       "links": [
         {
           "url": "https://www.lepis.fi/tapahtumat/lappel-du-vide-presents-mnglxmplr-der-burokrat-lola-kumtus-lappel-du-vide-djs/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2026-12-30",
-      "title": "Back to Plan A – Benefit Show: Naakka + Aus Tears + Ewiges Feuer",
-      "details": "Klubi\novet klo 20:00\nliput alakertaan 10€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/back-to-plan-a-benefit-show-naakka-aus-tears-ewiges-feuer/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2027-01-01",
-      "title": "BLOODSTAINED METAL BATFEST – FRIDAY",
-      "details": "Klubi\novet klo 20:00\nliput alakertaan 20-40€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/bloodstained-metal-batfest-friday/",
           "label": "Lisätiedot"
         }
       ],
@@ -770,7 +813,7 @@
     {
       "venue": "Kulttuuritalo",
       "date": "2026-12-12",
-      "title": "KULT: Yllätysten ilta -stand up",
+      "title": "KULT: Yllätysten ilta -stand up (Sold Out!)",
       "details": "Liput alkaen 26,50€",
       "links": [
         {
@@ -1757,6 +1800,19 @@
     },
     {
       "venue": "Kulttuuritalo",
+      "date": "2027-05-27",
+      "title": "KULT: Goldrust plays Neil Young & Crazy Horse",
+      "details": "Liput alkaen 25,00€",
+      "links": [
+        {
+          "url": "https://kulttuuritalo.fi/tapahtuma/2027-05-27/kult-goldrust-plays-neil-young-crazy-horse/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
+    },
+    {
+      "venue": "Kulttuuritalo",
       "date": "2027-06-13",
       "title": "Kansas (US)",
       "details": "Liput alkaen 89,00€",
@@ -1771,7 +1827,7 @@
     {
       "venue": "Kulttuuritalo",
       "date": "2027-09-15",
-      "title": "A Comic Soul: Luke Kidgell: Live in Europe",
+      "title": "Luke Kidgell: Live in Europe",
       "details": "Liput alkaen 44,74€",
       "links": [
         {
@@ -1835,19 +1891,6 @@
     },
     {
       "venue": "Tavastia",
-      "date": "2026-12-02",
-      "title": "Säveltäjä Olli Lindholm -konsertti",
-      "details": "19.00\nOvet\nPeruttu",
-      "links": [
-        {
-          "url": "https://tavastiaklubi.fi/events/2026-12-02/saveltaja-olli-lindholm-konsertti/121074/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://tavastiaklubi.fi/"
-    },
-    {
-      "venue": "Tavastia",
       "date": "2026-12-04",
       "title": "Neljä Ruusua",
       "details": "20.00\nOvet\n21.30\nLoppuunmyyty",
@@ -1876,7 +1919,7 @@
       "venue": "Tavastia",
       "date": "2026-12-10",
       "title": "Käärijä",
-      "details": "19.00\nOvet\nLoppuunmyyty",
+      "details": "19.00\nOvet\n19.30\nLittle Sis Nora\n20.30\nLoppuunmyyty",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2026-12-10/kaarija/118513/",
@@ -1889,7 +1932,7 @@
       "venue": "Tavastia",
       "date": "2026-12-11",
       "title": "Käärijä",
-      "details": "20.00\nOvet\nLoppuunmyyty",
+      "details": "20.00\nOvet\n20.30\nLittle Sis Nora\n21.30\nLoppuunmyyty",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2026-12-11/kaarija/118317/",
@@ -1902,7 +1945,7 @@
       "venue": "Tavastia",
       "date": "2026-12-12",
       "title": "Käärijä - Ikärajaton",
-      "details": "Liput\n45 € / 50 €\n15.00\nOvet",
+      "details": "Liput\n45 € / 50 €\n15.00\nOvet\n16.30\nKäärijä",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2026-12-12/kaarija-ikarajaton/120728/",
@@ -1915,7 +1958,7 @@
       "venue": "Tavastia",
       "date": "2026-12-12",
       "title": "Käärijä",
-      "details": "20.00\nOvet\nLoppuunmyyty",
+      "details": "20.00\nOvet\n20.30\nLittle Sis Nora\n21.30\nLoppuunmyyty",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2026-12-12/kaarija/118316/",
@@ -2563,6 +2606,19 @@
     },
     {
       "venue": "Tavastia",
+      "date": "2027-03-19",
+      "title": "Pariisin Kevät",
+      "details": "Lipunmyynti käynnistyy 4.12. klo 09.00\n19.00\nOvet",
+      "links": [
+        {
+          "url": "https://tavastiaklubi.fi/events/2027-03-19/pariisin-kevat/122988/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://tavastiaklubi.fi/"
+    },
+    {
+      "venue": "Tavastia",
       "date": "2027-03-20",
       "title": "Dina Ögon (SWE)",
       "details": "Liput\n37,50 € / 40 €\n20.00\nOvet",
@@ -2758,6 +2814,19 @@
     },
     {
       "venue": "Tavastia",
+      "date": "2027-05-12",
+      "title": "SKOR & Marko Hietala: Music of King Crimson",
+      "details": "Liput\n45 € / 50 €\n19.00\nOvet",
+      "links": [
+        {
+          "url": "https://tavastiaklubi.fi/events/2027-05-12/skor-marko-hietala-music-of-king-crimson/122794/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://tavastiaklubi.fi/"
+    },
+    {
+      "venue": "Tavastia",
       "date": "2027-05-29",
       "title": "Scar Symmetry (SWE), Rise To Fall (ES), Meret",
       "details": "Liput\n30 € / 35 €",
@@ -2898,19 +2967,6 @@
         }
       ],
       "source_url": "https://tavastiaklubi.fi/"
-    },
-    {
-      "venue": "Semifinal",
-      "date": "2026-12-02",
-      "title": "Joka v*tun keskiviikko: Laura Haimila",
-      "details": "18.00\nOvet\n19.00\nSHOWTIME\nLoppuunmyyty",
-      "links": [
-        {
-          "url": "https://tavastiaklubi.fi/events/2026-12-02/joka-vtun-keskiviikko-laura-haimila/121637/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://tavastiaklubi.fi/semifinal/"
     },
     {
       "venue": "Semifinal",
@@ -3102,6 +3158,19 @@
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-03-13/the-arki/121626/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://tavastiaklubi.fi/semifinal/"
+    },
+    {
+      "venue": "Semifinal",
+      "date": "2027-03-19",
+      "title": "Pro Widow - 20 Years",
+      "details": "Liput\n15 € / 20 €\n20.00\nOvet",
+      "links": [
+        {
+          "url": "https://tavastiaklubi.fi/events/2027-03-19/pro-widow-20-years/122982/",
           "label": "Lisätiedot"
         }
       ],
