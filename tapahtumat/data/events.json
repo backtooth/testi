@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T21:41:13.806Z",
+  "updated_at": "2026-12-04T01:11:37.163Z",
   "events": [
     {
       "venue": "Kuudes Linja",
@@ -407,23 +407,6 @@
     },
     {
       "venue": "Lepakkomies",
-      "date": "2026-12-02",
-      "title": "viola + Vera Wall",
-      "details": "Klubi\novet klo 20:00\nliput alk. 12€/15€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/viola-vera-wall/",
-          "label": "Lisätiedot"
-        },
-        {
-          "url": "https://www.tiketti.fi/viola-vera-wall-lepakkomies-helsinki-lippuja/121199",
-          "label": "Liput"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
       "date": "2026-12-03",
       "title": "Sir Liselot Band + Levoton Elämä + Stinkbird",
       "details": "Klubi\novet klo 20:00\nliput alakertaan 6-10€",
@@ -498,7 +481,7 @@
       "details": "Street Bar\novet klo 18:00\nVapaa pääsy!",
       "links": [
         {
-          "url": "https://www.lepis.fi/tapahtumat/ei-pollompi-pubivisa-by-pollo-ode-2/",
+          "url": "https://www.lepis.fi/tapahtumat/ei-pollompi-pubivisa-by-pollo-ode/",
           "label": "Lisätiedot"
         }
       ],
@@ -576,7 +559,7 @@
       "details": "Street Bar\novet klo 18:00\nVapaa pääsy!",
       "links": [
         {
-          "url": "https://www.lepis.fi/tapahtumat/ei-pollompi-pubivisa-by-pollo-ode-3/",
+          "url": "https://www.lepis.fi/tapahtumat/ei-pollompi-pubivisa-by-pollo-ode-2/",
           "label": "Lisätiedot"
         }
       ],
@@ -652,38 +635,17 @@
       "source_url": "https://www.lepis.fi/tapahtumat/"
     },
     {
-      "venue": "On the Rocks",
-      "date": "2026-12-01",
-      "title": "Anvil (CAN), Killer (BEL)",
-      "details": "Klubi\novet klo 19:00\nliput alk. 37,50 € / 40 €",
+      "venue": "Lepakkomies",
+      "date": "2026-12-30",
+      "title": "Back to Plan A – Benefit Show: Naakka + Aus Tears + Ewiges Feuer",
+      "details": "Klubi\novet klo 20:00\nliput alakertaan 10€",
       "links": [
         {
-          "url": "https://www.rocks.fi/tapahtumat/anvil-can-killer-bel/",
+          "url": "https://www.lepis.fi/tapahtumat/back-to-plan-a-benefit-show-naakka-aus-tears-ewiges-feuer/",
           "label": "Lisätiedot"
-        },
-        {
-          "url": "https://www.tiketti.fi/tapahtuma/117803",
-          "label": "Liput"
         }
       ],
-      "source_url": "https://www.rocks.fi/"
-    },
-    {
-      "venue": "On the Rocks",
-      "date": "2026-12-02",
-      "title": "SWINGIN’ CHRISTMAS: Reunion Big Band & Alex Ikonen",
-      "details": "Klubi\novet klo 19:00\nliput alk. 23 € / 25 €",
-      "links": [
-        {
-          "url": "https://www.rocks.fi/tapahtumat/swingin-christmas-reunion-big-band-alex-ikonen/",
-          "label": "Lisätiedot"
-        },
-        {
-          "url": "https://www.tiketti.fi/swingin-christmas-on-the-rocks-helsinki-lippuja/121511",
-          "label": "Liput"
-        }
-      ],
-      "source_url": "https://www.rocks.fi/"
+      "source_url": "https://www.lepis.fi/tapahtumat/"
     },
     {
       "venue": "On the Rocks",
@@ -746,30 +708,34 @@
       "source_url": "https://www.rocks.fi/"
     },
     {
-      "venue": "Kulttuuritalo",
-      "date": "2026-12-02",
-      "title": "KULT: Dolly Parton Tribute",
-      "details": "Liput alkaen 28,00€",
+      "venue": "On the Rocks",
+      "date": "2026-12-05",
+      "title": "DJ KING S8N",
+      "details": "Klubi\novet klo 23:00\nliput ovelta 7 €",
       "links": [
         {
-          "url": "https://kulttuuritalo.fi/tapahtuma/2026-12-02/kult-dolly-parton-tribute/",
+          "url": "https://www.rocks.fi/tapahtumat/dj-king-s8n/",
           "label": "Lisätiedot"
         }
       ],
-      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
+      "source_url": "https://www.rocks.fi/"
     },
     {
-      "venue": "Kulttuuritalo",
-      "date": "2026-12-03",
-      "title": "KULT: Joshua Idehen + HYRYSYSY",
-      "details": "Liput alkaen 27,90€",
+      "venue": "On the Rocks",
+      "date": "2026-12-06",
+      "title": "Uli Jon Roth (GER) – The 50th Anniversary of VIRGIN KILLER",
+      "details": "Klubi\novet klo 19:00\nliput alk. 37,50 € / 40 €",
       "links": [
         {
-          "url": "https://kulttuuritalo.fi/tapahtuma/2026-12-03/kult-joshua-idehen/",
+          "url": "https://www.rocks.fi/tapahtumat/uli-jon-roth-ger-the-50th-anniversary-of-virgin-killer/",
           "label": "Lisätiedot"
+        },
+        {
+          "url": "https://www.tiketti.fi/tapahtuma/120881",
+          "label": "Liput"
         }
       ],
-      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
+      "source_url": "https://www.rocks.fi/"
     },
     {
       "venue": "Kulttuuritalo",
@@ -2790,7 +2756,7 @@
       "venue": "Tavastia",
       "date": "2027-05-07",
       "title": "KUUMAA",
-      "details": "Lipunmyynti käynnistyy 3.12. klo 09.00\n20.00\nOvet",
+      "details": "Liput\n53,50 € / 55 €\n20.00\nOvet",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-05-07/kuumaa/122963/",
@@ -2803,7 +2769,7 @@
       "venue": "Tavastia",
       "date": "2027-05-08",
       "title": "KUUMAA",
-      "details": "Lipunmyynti käynnistyy 3.12. klo 09.00\n20.00\nOvet",
+      "details": "20.00\nOvet\nLoppuunvarattu",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-05-08/kuumaa/122966/",
@@ -2970,19 +2936,6 @@
     },
     {
       "venue": "Semifinal",
-      "date": "2026-12-03",
-      "title": "Club Eternal Flame",
-      "details": "Liput\n10 € / 12 €\n19.00\nOvet",
-      "links": [
-        {
-          "url": "https://tavastiaklubi.fi/events/2026-12-03/club-eternal-flame/119867/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://tavastiaklubi.fi/semifinal/"
-    },
-    {
-      "venue": "Semifinal",
       "date": "2026-12-04",
       "title": "LEFT",
       "details": "Liput\n12 € / 15 €\n20.00\nOvet\n21.00",
@@ -3002,6 +2955,19 @@
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2026-12-09/joka-vtun-keskiviikko-teemu-vesterinen/121640/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://tavastiaklubi.fi/semifinal/"
+    },
+    {
+      "venue": "Semifinal",
+      "date": "2026-12-10",
+      "title": "10",
+      "details": "19.00\nOvet\nLoppuunmyyty",
+      "links": [
+        {
+          "url": "https://tavastiaklubi.fi/events/2026-12-10/10/123027/",
           "label": "Lisätiedot"
         }
       ],
@@ -3113,12 +3079,38 @@
     },
     {
       "venue": "Semifinal",
+      "date": "2027-01-22",
+      "title": "Tajuttomat (Levyjulkkarit), Nicce",
+      "details": "Liput\n12 € / 14 €\n20.00\nOvet",
+      "links": [
+        {
+          "url": "https://tavastiaklubi.fi/events/2027-01-22/tajuttomat-levyjulkkarit-nicce/122990/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://tavastiaklubi.fi/semifinal/"
+    },
+    {
+      "venue": "Semifinal",
       "date": "2027-01-29",
       "title": "Helsinski (Levyjulkkarit)",
       "details": "Liput\n14 € / 16 €\n20.00\nOvet",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-01-29/helsinski-levyjulkkarit/120804/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://tavastiaklubi.fi/semifinal/"
+    },
+    {
+      "venue": "Semifinal",
+      "date": "2027-02-05",
+      "title": "Säilä, Lempi Elo, Krampus Vie!",
+      "details": "Liput\n13 € / 15 €\n20.00\nOvet",
+      "links": [
+        {
+          "url": "https://tavastiaklubi.fi/events/2027-02-05/saila-lempi-elo-krampus-vie/122989/",
           "label": "Lisätiedot"
         }
       ],
