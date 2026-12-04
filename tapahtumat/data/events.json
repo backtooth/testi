@@ -1,23 +1,6 @@
 {
-  "updated_at": "2026-12-04T01:11:37.163Z",
+  "updated_at": "2026-12-04T13:54:14.733Z",
   "events": [
-    {
-      "venue": "Kuudes Linja",
-      "date": "2026-12-03",
-      "title": "LAVINA (RS)",
-      "details": "LIVE: Lavina (21:00)\nLIVE: Numento (klo 19:30)\nEnnakot gotobeat.comista 30,25 €\n+ security fee 3,90 €\nOvet klo 19",
-      "links": [
-        {
-          "url": "https://gotobeat.com/gig/lavina-live-in-helsinki-Jp/",
-          "label": "Liput"
-        },
-        {
-          "url": "https://www.facebook.com/events/1396622542568081",
-          "label": "FB"
-        }
-      ],
-      "source_url": "https://kuudeslinja.com/"
-    },
     {
       "venue": "Kuudes Linja",
       "date": "2026-12-04",
@@ -122,6 +105,14 @@
           "label": "Liput"
         }
       ],
+      "source_url": "https://kuudeslinja.com/"
+    },
+    {
+      "venue": "Kuudes Linja",
+      "date": "2026-12-11",
+      "title": "GEMZ – THE ULTIMATE POP PARTY",
+      "details": "",
+      "links": [],
       "source_url": "https://kuudeslinja.com/"
     },
     {
@@ -407,19 +398,6 @@
     },
     {
       "venue": "Lepakkomies",
-      "date": "2026-12-03",
-      "title": "Sir Liselot Band + Levoton Elämä + Stinkbird",
-      "details": "Klubi\novet klo 20:00\nliput alakertaan 6-10€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/sir-liselot-band-levoton-elama-stinkbird/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
       "date": "2026-12-04",
       "title": "Rearviewmirror – A Tribute to Pearl Jam",
       "details": "Klubi\novet klo 20:00\nliput alk. 12€/14€",
@@ -648,21 +626,17 @@
       "source_url": "https://www.lepis.fi/tapahtumat/"
     },
     {
-      "venue": "On the Rocks",
-      "date": "2026-12-03",
-      "title": "Aeonian Sorrow (FIN/GRE), As The Sun Falls, Halls Of Oblivion (GER)",
-      "details": "Klubi\novet klo 19:00\nliput alk. 15 € / 18 €",
+      "venue": "Lepakkomies",
+      "date": "2026-12-31",
+      "title": "HEMMA RECORDS x LEPIS – UUSIVUOSI",
+      "details": "Klubi\novet klo 19:00\nliput alakertaan 10-15€",
       "links": [
         {
-          "url": "https://www.rocks.fi/tapahtumat/aeonian-sorrow-fin-gre-as-the-sun-falls-halls-of-oblivion-ger/",
+          "url": "https://www.lepis.fi/tapahtumat/hemma-records-x-lepis-uusivuosi/",
           "label": "Lisätiedot"
-        },
-        {
-          "url": "https://www.tiketti.fi/tapahtuma/122043",
-          "label": "Liput"
         }
       ],
-      "source_url": "https://www.rocks.fi/"
+      "source_url": "https://www.lepis.fi/tapahtumat/"
     },
     {
       "venue": "On the Rocks",
@@ -732,6 +706,23 @@
         },
         {
           "url": "https://www.tiketti.fi/tapahtuma/120881",
+          "label": "Liput"
+        }
+      ],
+      "source_url": "https://www.rocks.fi/"
+    },
+    {
+      "venue": "On the Rocks",
+      "date": "2026-12-08",
+      "title": "Kausti, Heimosudet",
+      "details": "Klubi\novet klo 19:00\nliput alk. 16 € / 20 €",
+      "links": [
+        {
+          "url": "https://www.rocks.fi/tapahtumat/kausti-heimosudet/",
+          "label": "Lisätiedot"
+        },
+        {
+          "url": "https://www.tiketti.fi/tapahtuma/121286",
           "label": "Liput"
         }
       ],
@@ -1963,7 +1954,7 @@
       "venue": "Tavastia",
       "date": "2026-12-18",
       "title": "Von Hertzen Brothers - Rarities 25th Anniversary Tour",
-      "details": "Liput\n39,90 € / 45 €\n20.00\nOvet",
+      "details": "Liput\n39,90 € / 45 €\n20.00\nOvet\n21.30\nVon Hertzen Brothers",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2026-12-18/von-hertzen-brothers-rarities-25th-anniversary-tour/120425/",
@@ -2015,7 +2006,7 @@
       "venue": "Tavastia",
       "date": "2026-12-29",
       "title": "Asa: Terveisiä kaaoksesta 20v",
-      "details": "Liput\n27,50 € / 30 €\n19.00\nOvet",
+      "details": "Liput\n27,50 € / 30 €\n19.00\nOvet\n20.30\nAsa",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2026-12-29/asa-terveisia-kaaoksesta-20v/121190/",
@@ -2574,7 +2565,7 @@
       "venue": "Tavastia",
       "date": "2027-03-19",
       "title": "Pariisin Kevät",
-      "details": "Lipunmyynti käynnistyy 4.12. klo 09.00\n19.00\nOvet",
+      "details": "Liput\n39,90 € / 42 €\n19.00\nOvet",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-03-19/pariisin-kevat/122988/",
@@ -2769,7 +2760,7 @@
       "venue": "Tavastia",
       "date": "2027-05-08",
       "title": "KUUMAA",
-      "details": "20.00\nOvet\nLoppuunvarattu",
+      "details": "20.00\nOvet\nLoppuunmyyty",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-05-08/kuumaa/122966/",
@@ -2968,6 +2959,19 @@
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2026-12-10/10/123027/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://tavastiaklubi.fi/semifinal/"
+    },
+    {
+      "venue": "Semifinal",
+      "date": "2026-12-11",
+      "title": "9",
+      "details": "20.00\nOvet\nLoppuunvarattu",
+      "links": [
+        {
+          "url": "https://tavastiaklubi.fi/events/2026-12-11/9/123077/",
           "label": "Lisätiedot"
         }
       ],
