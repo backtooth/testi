@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T13:54:14.733Z",
+  "updated_at": "2026-12-04T23:19:12.988Z",
   "events": [
     {
       "venue": "Kuudes Linja",
@@ -1224,6 +1224,19 @@
     },
     {
       "venue": "Kulttuuritalo",
+      "date": "2027-02-12",
+      "title": "KULT: Sinkku Stand up -ilta",
+      "details": "Liput alkaen 32,50€",
+      "links": [
+        {
+          "url": "https://kulttuuritalo.fi/tapahtuma/2027-02-12/kult-sinkku-stand-up-ilta/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
+    },
+    {
+      "venue": "Kulttuuritalo",
       "date": "2027-02-13",
       "title": "Iconic Voices of Enigma Live Show",
       "details": "Liput alkaen 45€",
@@ -1770,6 +1783,19 @@
     },
     {
       "venue": "Kulttuuritalo",
+      "date": "2027-06-11",
+      "title": "KULT: Absoluuttinen Nollapiste",
+      "details": "Liput alkaen 35,00€",
+      "links": [
+        {
+          "url": "https://kulttuuritalo.fi/tapahtuma/2027-06-11/kult-absoluuttinen-nollapiste/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
+    },
+    {
+      "venue": "Kulttuuritalo",
       "date": "2027-06-13",
       "title": "Kansas (US)",
       "details": "Liput alkaen 89,00€",
@@ -1845,19 +1871,6 @@
         }
       ],
       "source_url": "https://kulttuuritalo.fi/tapahtumat/"
-    },
-    {
-      "venue": "Tavastia",
-      "date": "2026-12-04",
-      "title": "Neljä Ruusua",
-      "details": "20.00\nOvet\n21.30\nLoppuunmyyty",
-      "links": [
-        {
-          "url": "https://tavastiaklubi.fi/events/2026-12-04/nelja-ruusua/119854/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://tavastiaklubi.fi/"
     },
     {
       "venue": "Tavastia",
@@ -2924,19 +2937,6 @@
         }
       ],
       "source_url": "https://tavastiaklubi.fi/"
-    },
-    {
-      "venue": "Semifinal",
-      "date": "2026-12-04",
-      "title": "LEFT",
-      "details": "Liput\n12 € / 15 €\n20.00\nOvet\n21.00",
-      "links": [
-        {
-          "url": "https://tavastiaklubi.fi/events/2026-12-04/left/121556/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://tavastiaklubi.fi/semifinal/"
     },
     {
       "venue": "Semifinal",
