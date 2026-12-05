@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T23:19:12.988Z",
+  "updated_at": "2026-12-05T07:57:43.290Z",
   "events": [
     {
       "venue": "Kuudes Linja",
@@ -398,36 +398,6 @@
     },
     {
       "venue": "Lepakkomies",
-      "date": "2026-12-04",
-      "title": "Rearviewmirror – A Tribute to Pearl Jam",
-      "details": "Klubi\novet klo 20:00\nliput alk. 12€/14€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/rearviewmirror-a-tribute-to-pearl-jam/",
-          "label": "Lisätiedot"
-        },
-        {
-          "url": "https://www.tiketti.fi/rearviewmirror-a-tribute-to-pearl-jam-lepakkomies-helsinki-lippuja/121669",
-          "label": "Liput"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2026-12-04",
-      "title": "Back to the Future 80s Disco!",
-      "details": "Klubi\novet klo 23:00\nliput alakertaan 3€ sis. eteispalvelumaksu",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/back-to-the-future-80s-disco/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
       "date": "2026-12-05",
       "title": "TOXIC CLUB VOL. 100: Kryptareflat + Refusal + Kantamus + Surya",
       "details": "Klubi\novet klo 20:00\nliput alakertaan 10€",
@@ -639,30 +609,30 @@
       "source_url": "https://www.lepis.fi/tapahtumat/"
     },
     {
-      "venue": "On the Rocks",
-      "date": "2026-12-04",
-      "title": "ALLT (SWE), Avralize (GER), Bite Down (SWE)",
-      "details": "Klubi\novet klo 20:00\nLoppuunmyyty",
+      "venue": "Lepakkomies",
+      "date": "2027-01-01",
+      "title": "BLOODSTAINED METAL BATFEST – FRIDAY",
+      "details": "Klubi\novet klo 20:00\nliput alakertaan 20-40€",
       "links": [
         {
-          "url": "https://www.rocks.fi/tapahtumat/allt-swe-avralize-ger-bite-down-swe/",
+          "url": "https://www.lepis.fi/tapahtumat/bloodstained-metal-batfest-friday/",
           "label": "Lisätiedot"
         }
       ],
-      "source_url": "https://www.rocks.fi/"
+      "source_url": "https://www.lepis.fi/tapahtumat/"
     },
     {
-      "venue": "On the Rocks",
-      "date": "2026-12-04",
-      "title": "Hardcore/Emo Club by DJ Larsen1c",
-      "details": "Klubi\novet klo 23:30\nliput ovelta 7 €",
+      "venue": "Lepakkomies",
+      "date": "2027-01-02",
+      "title": "BLOODSTAINED METAL BATFEST – SATURDAY",
+      "details": "Klubi\novet klo 19:00\nliput alakertaan 20-40€",
       "links": [
         {
-          "url": "https://www.rocks.fi/tapahtumat/hardcore-emo-club-by-dj-larsen1c/",
+          "url": "https://www.lepis.fi/tapahtumat/bloodstained-metal-batfest-saturday/",
           "label": "Lisätiedot"
         }
       ],
-      "source_url": "https://www.rocks.fi/"
+      "source_url": "https://www.lepis.fi/tapahtumat/"
     },
     {
       "venue": "On the Rocks",
@@ -723,6 +693,40 @@
         },
         {
           "url": "https://www.tiketti.fi/tapahtuma/121286",
+          "label": "Liput"
+        }
+      ],
+      "source_url": "https://www.rocks.fi/"
+    },
+    {
+      "venue": "On the Rocks",
+      "date": "2026-12-09",
+      "title": "Hemma Beast – ”Lihaa ja kissa”",
+      "details": "Klubi\novet klo 19:00\nliput alk. 33 € / 36 €",
+      "links": [
+        {
+          "url": "https://www.rocks.fi/tapahtumat/hemma-beast-lihaa-ja-kissa/",
+          "label": "Lisätiedot"
+        },
+        {
+          "url": "https://www.tiketti.fi/tapahtuma/121929",
+          "label": "Liput"
+        }
+      ],
+      "source_url": "https://www.rocks.fi/"
+    },
+    {
+      "venue": "On the Rocks",
+      "date": "2026-12-10",
+      "title": "MARIANAS REST – The Last Dance: A Night of Remembrance",
+      "details": "Klubi\novet klo 19:00\nliput alk. 20 € / 23 €",
+      "links": [
+        {
+          "url": "https://www.rocks.fi/tapahtumat/marianas-rest-the-last-dance-a-night-of-remembrance/",
+          "label": "Lisätiedot"
+        },
+        {
+          "url": "https://www.tiketti.fi/tapahtuma/120876",
           "label": "Liput"
         }
       ],
@@ -1915,7 +1919,7 @@
       "venue": "Tavastia",
       "date": "2026-12-12",
       "title": "Käärijä - Ikärajaton",
-      "details": "Liput\n45 € / 50 €\n15.00\nOvet\n16.30\nKäärijä",
+      "details": "15.00\nOvet\n16.30\nKäärijä\nLoppuunvarattu",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2026-12-12/kaarija-ikarajaton/120728/",
