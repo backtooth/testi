@@ -1,36 +1,6 @@
 {
-  "updated_at": "2026-12-05T07:57:43.290Z",
+  "updated_at": "2026-12-05T17:16:11.725Z",
   "events": [
-    {
-      "venue": "Kuudes Linja",
-      "date": "2026-12-04",
-      "title": "ALKUILLAN KONSERTTI: VACUOUS (UK) + DOME RUNNER + THROAT + SISAR",
-      "details": "LIVE: Vacuous (21:45)\nLIVE: Dome Runner (21:00)\nLIVE: Throat (klo 20:15)\nLIVE: Sisar (klo 19:30)\nEnnakot Tiketistä 20 €, liput ovelta 25 €\n+ security fee 3,90 €\nOvet klo 19",
-      "links": [
-        {
-          "url": "https://www.tiketti.fi/vacuous-uk-dome-runner-throat-sisar-kuudes-linja-helsinki-lippuja/121140",
-          "label": "Liput"
-        },
-        {
-          "url": "https://www.facebook.com/events/26257480677282184",
-          "label": "FB"
-        }
-      ],
-      "source_url": "https://kuudeslinja.com/"
-    },
-    {
-      "venue": "Kuudes Linja",
-      "date": "2026-12-04",
-      "title": "SOLI KPOP CLUB – REDRED HOLIDAY",
-      "details": "Soli DJ Team\nEnnakot Eventualista 13 €, liput ovelta 16 €. Ennakkolipulla jonon ohi klo 01:een asti.\n+ security fee 3,90 €\nOvet klo 23:15–04:30",
-      "links": [
-        {
-          "url": "https://www.eventu.al/en/event/9346/finland/helsinki/soli",
-          "label": "Liput"
-        }
-      ],
-      "source_url": "https://kuudeslinja.com/"
-    },
     {
       "venue": "Kuudes Linja",
       "date": "2026-12-05",
@@ -395,342 +365,6 @@
         }
       ],
       "source_url": "https://kuudeslinja.com/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2026-12-05",
-      "title": "TOXIC CLUB VOL. 100: Kryptareflat + Refusal + Kantamus + Surya",
-      "details": "Klubi\novet klo 20:00\nliput alakertaan 10€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/toxic-club-vol-100-kryptareflat-refusal-kantamus-surya/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2026-12-05",
-      "title": "Saturnus Events Presents: Raver May Cry",
-      "details": "Klubi\novet klo 00:00\nliput alakertaan 5€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/saturnus-events-presents-raver-may-cry/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2026-12-08",
-      "title": "Ei pöllömpi pubivisa by Pöllö & Ode",
-      "details": "Street Bar\novet klo 18:00\nVapaa pääsy!",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/ei-pollompi-pubivisa-by-pollo-ode/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2026-12-09",
-      "title": "Rebo + Rattleshake + Tiny Sequoia",
-      "details": "Klubi\novet klo 20:00\nliput alakertaan 5€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/rebo-rattleshake-tiny-sequoia/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2026-12-10",
-      "title": "Hulda Huima 15v. Juhlakeikka + Poni",
-      "details": "Klubi\novet klo 20:00\nliput alakertaan 10-20€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/hulda-huima-15v-juhlakeikka-poni/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2026-12-11",
-      "title": "Piritori Debauchery: Hoc est Bellum + Aamutähti + Hautaveri + Earthly Form",
-      "details": "Klubi\novet klo 20:00\nliput alakertaan 10€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/piritori-debauchery-hoc-est-bellum-aamutahti-hautaveri-earthly-form/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2026-12-11",
-      "title": "Destination Hardcore: Derailment",
-      "details": "Klubi\novet klo 00:00\nliput alakertaan 10€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/destination-hardcore-derailment/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2026-12-12",
-      "title": "FI/LV METAL MADNESS: Iron Wings (LV) + Barrel + Ratbreed",
-      "details": "Klubi\novet klo 20:00\nliput alakertaan 10€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/fi-lv-metal-madness-iron-wings-lv-barrel-ratbreed/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2026-12-15",
-      "title": "Ei pöllömpi pubivisa by Pöllö & Ode",
-      "details": "Street Bar\novet klo 18:00\nVapaa pääsy!",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/ei-pollompi-pubivisa-by-pollo-ode-2/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2026-12-16",
-      "title": "ALT XMAS: Morimus + Safety Jacket (UK) + Cave Moss",
-      "details": "Klubi\novet klo 20:00\nliput alakertaan 5-10€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/alt-xmas-morimus-safety-jacket-uk-cave-moss/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2026-12-17",
-      "title": "Blue Bear Records, Stiletti & Xonoring – BLUE XMAS -PIKKUJOULUT",
-      "details": "Klubi\novet klo 20:00\nliput alakertaan 15€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/blue-bear-records-stiletti-xonoring-blue-xmas-pikkujoulut/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2026-12-18",
-      "title": "Pelko + Pepita Vanni + Akseli Hiltunen & Kanssaloisaktivistit",
-      "details": "Klubi\novet klo 20:00\nliput alakertaan TBA",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/pelko-pepita-vanni-akseli-hiltunen-kanssaloisaktivistit/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2026-12-18",
-      "title": "Neonya!! Party",
-      "details": "Klubi\novet klo 00:00\nliput alk. 15€/17€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/neonya-party/",
-          "label": "Lisätiedot"
-        },
-        {
-          "url": "https://www.tiketti.fi/neonya-party-lepakkomies-helsinki-lippuja/122553",
-          "label": "Liput"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2026-12-19",
-      "title": "L’Appel du Vide Presents: MNGLXMPLR + Der Bürokrat + Lola Kumtus + L’Appel du Vide DJ’s",
-      "details": "Klubi\novet klo 20:00\nliput alakertaan 15-20€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/lappel-du-vide-presents-mnglxmplr-der-burokrat-lola-kumtus-lappel-du-vide-djs/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2026-12-30",
-      "title": "Back to Plan A – Benefit Show: Naakka + Aus Tears + Ewiges Feuer",
-      "details": "Klubi\novet klo 20:00\nliput alakertaan 10€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/back-to-plan-a-benefit-show-naakka-aus-tears-ewiges-feuer/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2026-12-31",
-      "title": "HEMMA RECORDS x LEPIS – UUSIVUOSI",
-      "details": "Klubi\novet klo 19:00\nliput alakertaan 10-15€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/hemma-records-x-lepis-uusivuosi/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2027-01-01",
-      "title": "BLOODSTAINED METAL BATFEST – FRIDAY",
-      "details": "Klubi\novet klo 20:00\nliput alakertaan 20-40€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/bloodstained-metal-batfest-friday/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2027-01-02",
-      "title": "BLOODSTAINED METAL BATFEST – SATURDAY",
-      "details": "Klubi\novet klo 19:00\nliput alakertaan 20-40€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/bloodstained-metal-batfest-saturday/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "On the Rocks",
-      "date": "2026-12-05",
-      "title": "Kotiteollisuus",
-      "details": "Klubi\novet klo 20:00\nliput alk. 37 € / 40 €",
-      "links": [
-        {
-          "url": "https://www.rocks.fi/tapahtumat/kotiteollisuus/",
-          "label": "Lisätiedot"
-        },
-        {
-          "url": "https://www.tiketti.fi/tapahtuma/121251",
-          "label": "Liput"
-        }
-      ],
-      "source_url": "https://www.rocks.fi/"
-    },
-    {
-      "venue": "On the Rocks",
-      "date": "2026-12-05",
-      "title": "DJ KING S8N",
-      "details": "Klubi\novet klo 23:00\nliput ovelta 7 €",
-      "links": [
-        {
-          "url": "https://www.rocks.fi/tapahtumat/dj-king-s8n/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.rocks.fi/"
-    },
-    {
-      "venue": "On the Rocks",
-      "date": "2026-12-06",
-      "title": "Uli Jon Roth (GER) – The 50th Anniversary of VIRGIN KILLER",
-      "details": "Klubi\novet klo 19:00\nliput alk. 37,50 € / 40 €",
-      "links": [
-        {
-          "url": "https://www.rocks.fi/tapahtumat/uli-jon-roth-ger-the-50th-anniversary-of-virgin-killer/",
-          "label": "Lisätiedot"
-        },
-        {
-          "url": "https://www.tiketti.fi/tapahtuma/120881",
-          "label": "Liput"
-        }
-      ],
-      "source_url": "https://www.rocks.fi/"
-    },
-    {
-      "venue": "On the Rocks",
-      "date": "2026-12-08",
-      "title": "Kausti, Heimosudet",
-      "details": "Klubi\novet klo 19:00\nliput alk. 16 € / 20 €",
-      "links": [
-        {
-          "url": "https://www.rocks.fi/tapahtumat/kausti-heimosudet/",
-          "label": "Lisätiedot"
-        },
-        {
-          "url": "https://www.tiketti.fi/tapahtuma/121286",
-          "label": "Liput"
-        }
-      ],
-      "source_url": "https://www.rocks.fi/"
-    },
-    {
-      "venue": "On the Rocks",
-      "date": "2026-12-09",
-      "title": "Hemma Beast – ”Lihaa ja kissa”",
-      "details": "Klubi\novet klo 19:00\nliput alk. 33 € / 36 €",
-      "links": [
-        {
-          "url": "https://www.rocks.fi/tapahtumat/hemma-beast-lihaa-ja-kissa/",
-          "label": "Lisätiedot"
-        },
-        {
-          "url": "https://www.tiketti.fi/tapahtuma/121929",
-          "label": "Liput"
-        }
-      ],
-      "source_url": "https://www.rocks.fi/"
-    },
-    {
-      "venue": "On the Rocks",
-      "date": "2026-12-10",
-      "title": "MARIANAS REST – The Last Dance: A Night of Remembrance",
-      "details": "Klubi\novet klo 19:00\nliput alk. 20 € / 23 €",
-      "links": [
-        {
-          "url": "https://www.rocks.fi/tapahtumat/marianas-rest-the-last-dance-a-night-of-remembrance/",
-          "label": "Lisätiedot"
-        },
-        {
-          "url": "https://www.tiketti.fi/tapahtuma/120876",
-          "label": "Liput"
-        }
-      ],
-      "source_url": "https://www.rocks.fi/"
     },
     {
       "venue": "Kulttuuritalo",
@@ -1919,7 +1553,7 @@
       "venue": "Tavastia",
       "date": "2026-12-12",
       "title": "Käärijä - Ikärajaton",
-      "details": "15.00\nOvet\n16.30\nKäärijä\nLoppuunvarattu",
+      "details": "Liput\n45 € / 50 €\n15.00\nOvet\n16.30\nKäärijä",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2026-12-12/kaarija-ikarajaton/120728/",
@@ -2946,7 +2580,7 @@
       "venue": "Semifinal",
       "date": "2026-12-09",
       "title": "Joka v*tun keskiviikko: Teemu Vesterinen",
-      "details": "18.00\nOvet\n19.00\nSHOWTIME\nLoppuunvarattu",
+      "details": "18.00\nOvet\n19.00\nSHOWTIME\nLoppuunmyyty",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2026-12-09/joka-vtun-keskiviikko-teemu-vesterinen/121640/",
@@ -2972,10 +2606,23 @@
       "venue": "Semifinal",
       "date": "2026-12-11",
       "title": "9",
-      "details": "20.00\nOvet\nLoppuunvarattu",
+      "details": "20.00\nOvet\nLoppuunmyyty",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2026-12-11/9/123077/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://tavastiaklubi.fi/semifinal/"
+    },
+    {
+      "venue": "Semifinal",
+      "date": "2026-12-12",
+      "title": "8",
+      "details": "20.00\nOvet\nLoppuunvarattu",
+      "links": [
+        {
+          "url": "https://tavastiaklubi.fi/events/2026-12-12/8/123078/",
           "label": "Lisätiedot"
         }
       ],
