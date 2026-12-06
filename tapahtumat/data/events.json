@@ -1,36 +1,6 @@
 {
-  "updated_at": "2026-12-06T13:37:56.393Z",
+  "updated_at": "2026-12-06T22:48:55.389Z",
   "events": [
-    {
-      "venue": "Kuudes Linja",
-      "date": "2026-12-05",
-      "title": "ALKUILLAN KONSERTTI: HELSINKI ILMAN NATSEJA 10 V",
-      "details": "LIVE: Kukkatalo (klo 22:00)\nLIVE: Asla Jo (klo 21:15)\nLIVE: Mary Ann Hawkins (20:30)\nLIVE: Teini-Pää (klo 19:45)\nLIVE: Orvokki (klo 19:00)\n+ DJ Kolkka\nEnnakot Tiketistä 15 € / 25 € (tukihinta), liput ovelta 17 € / 25 € (tukihinta)\n+ security fee 3,90 €\nOvet klo 18:30",
-      "links": [
-        {
-          "url": "https://www.tiketti.fi/helsinki-ilman-natseja-10v-kuudes-linja-helsinki-lippuja/122348",
-          "label": "Liput"
-        },
-        {
-          "url": "https://www.facebook.com/events/1831727914745443",
-          "label": "FB"
-        }
-      ],
-      "source_url": "https://kuudeslinja.com/"
-    },
-    {
-      "venue": "Kuudes Linja",
-      "date": "2026-12-05",
-      "title": "RUM KISSED",
-      "details": "DJ:t Mira, Seben & Wekesa\nEnnakot Eventualista 10 €, liput ovelta 13 € (vapaa pääsy ennen klo 23:45). Ennakkolipulla jonon ohi klo 01:een asti.\n+ security fee 3,90 €\nOvet klo 23:15–04:30\nK-18",
-      "links": [
-        {
-          "url": "https://www.eventu.al/en/event/11229/finland/helsinki/rum-kissed",
-          "label": "Liput"
-        }
-      ],
-      "source_url": "https://kuudeslinja.com/"
-    },
     {
       "venue": "Kuudes Linja",
       "date": "2026-12-06",
@@ -2669,7 +2639,7 @@
       "venue": "Tavastia",
       "date": "2027-04-23",
       "title": "Ellinoora: Kotiinpaluu",
-      "details": "Liput\n39,90 € / 42 €\n20.00\nOvet",
+      "details": "20.00\nOvet\nLoppuunvarattu",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-04-23/ellinoora-kotiinpaluu/122701/",
@@ -2708,7 +2678,7 @@
       "venue": "Tavastia",
       "date": "2027-05-07",
       "title": "KUUMAA",
-      "details": "Liput\n53,50 € / 55 €\n20.00\nOvet",
+      "details": "20.00\nOvet\nLoppuunvarattu",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-05-07/kuumaa/122963/",
