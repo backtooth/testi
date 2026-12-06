@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T01:45:18.675Z",
+  "updated_at": "2026-12-06T13:37:56.393Z",
   "events": [
     {
       "venue": "Kuudes Linja",
@@ -368,32 +368,6 @@
     },
     {
       "venue": "Lepakkomies",
-      "date": "2026-12-05",
-      "title": "TOXIC CLUB VOL. 100: Kryptareflat + Refusal + Kantamus + Surya",
-      "details": "Klubi\novet klo 20:00\nliput alakertaan 10€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/toxic-club-vol-100-kryptareflat-refusal-kantamus-surya/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2026-12-05",
-      "title": "Saturnus Events Presents: Raver May Cry",
-      "details": "Klubi\novet klo 00:00\nliput alakertaan 5€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/saturnus-events-presents-raver-may-cry/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
       "date": "2026-12-08",
       "title": "Ei pöllömpi pubivisa by Pöllö & Ode",
       "details": "Street Bar\novet klo 18:00\nVapaa pääsy!",
@@ -554,6 +528,32 @@
     },
     {
       "venue": "Lepakkomies",
+      "date": "2026-12-26",
+      "title": "VITUN ISO ROTSI",
+      "details": "Klubi\novet klo 20:00\nliput alakertaan 16€/20€",
+      "links": [
+        {
+          "url": "https://www.lepis.fi/tapahtumat/vitun-iso-rotsi/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://www.lepis.fi/tapahtumat/"
+    },
+    {
+      "venue": "Lepakkomies",
+      "date": "2026-12-26",
+      "title": "LEPISKELMÄ – TAPSAN TANSSIT",
+      "details": "Klubi\novet klo 23:00\nliput alakertaan 3€ sis. eteispalvelumaksu",
+      "links": [
+        {
+          "url": "https://www.lepis.fi/tapahtumat/lepiskelma-tapsan-tanssit/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://www.lepis.fi/tapahtumat/"
+    },
+    {
+      "venue": "Lepakkomies",
       "date": "2026-12-30",
       "title": "Back to Plan A – Benefit Show: Naakka + Aus Tears + Ewiges Feuer",
       "details": "Klubi\novet klo 20:00\nliput alakertaan 10€",
@@ -603,36 +603,6 @@
         }
       ],
       "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "On the Rocks",
-      "date": "2026-12-05",
-      "title": "Kotiteollisuus",
-      "details": "Klubi\novet klo 20:00\nliput alk. 37 € / 40 €",
-      "links": [
-        {
-          "url": "https://www.rocks.fi/tapahtumat/kotiteollisuus/",
-          "label": "Lisätiedot"
-        },
-        {
-          "url": "https://www.tiketti.fi/tapahtuma/121251",
-          "label": "Liput"
-        }
-      ],
-      "source_url": "https://www.rocks.fi/"
-    },
-    {
-      "venue": "On the Rocks",
-      "date": "2026-12-05",
-      "title": "DJ KING S8N",
-      "details": "Klubi\novet klo 23:00\nliput ovelta 7 €",
-      "links": [
-        {
-          "url": "https://www.rocks.fi/tapahtumat/dj-king-s8n/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.rocks.fi/"
     },
     {
       "venue": "On the Rocks",
@@ -698,6 +668,36 @@
         {
           "url": "https://www.tiketti.fi/tapahtuma/120876",
           "label": "Liput"
+        }
+      ],
+      "source_url": "https://www.rocks.fi/"
+    },
+    {
+      "venue": "On the Rocks",
+      "date": "2026-12-11",
+      "title": "St. Aurora – 6th Birthday Bash, Lust For Lily",
+      "details": "Klubi\novet klo 20:00\nliput alk. 18 € / 22 €",
+      "links": [
+        {
+          "url": "https://www.rocks.fi/tapahtumat/st-aurora-6th-birthday-bash-lust-for-lily/",
+          "label": "Lisätiedot"
+        },
+        {
+          "url": "https://www.tiketti.fi/tapahtuma/121809",
+          "label": "Liput"
+        }
+      ],
+      "source_url": "https://www.rocks.fi/"
+    },
+    {
+      "venue": "On the Rocks",
+      "date": "2026-12-11",
+      "title": "K30 Club: 80s Party",
+      "details": "Klubi\novet klo 22:30\nliput ovelta 10 €",
+      "links": [
+        {
+          "url": "https://www.rocks.fi/tapahtumat/k30-club-80s-party/",
+          "label": "Lisätiedot"
         }
       ],
       "source_url": "https://www.rocks.fi/"
@@ -2933,6 +2933,19 @@
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2026-12-12/8/123078/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://tavastiaklubi.fi/semifinal/"
+    },
+    {
+      "venue": "Semifinal",
+      "date": "2026-12-13",
+      "title": "7",
+      "details": "18.00\nOvet\nLoppuunvarattu",
+      "links": [
+        {
+          "url": "https://tavastiaklubi.fi/events/2026-12-13/7/123079/",
           "label": "Lisätiedot"
         }
       ],
