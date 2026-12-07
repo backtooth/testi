@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T22:48:55.389Z",
+  "updated_at": "2026-12-07T08:27:40.260Z",
   "events": [
     {
       "venue": "Kuudes Linja",
@@ -576,23 +576,6 @@
     },
     {
       "venue": "On the Rocks",
-      "date": "2026-12-06",
-      "title": "Uli Jon Roth (GER) – The 50th Anniversary of VIRGIN KILLER",
-      "details": "Klubi\novet klo 19:00\nliput alk. 37,50 € / 40 €",
-      "links": [
-        {
-          "url": "https://www.rocks.fi/tapahtumat/uli-jon-roth-ger-the-50th-anniversary-of-virgin-killer/",
-          "label": "Lisätiedot"
-        },
-        {
-          "url": "https://www.tiketti.fi/tapahtuma/120881",
-          "label": "Liput"
-        }
-      ],
-      "source_url": "https://www.rocks.fi/"
-    },
-    {
-      "venue": "On the Rocks",
       "date": "2026-12-08",
       "title": "Kausti, Heimosudet",
       "details": "Klubi\novet klo 19:00\nliput alk. 16 € / 20 €",
@@ -667,6 +650,19 @@
       "links": [
         {
           "url": "https://www.rocks.fi/tapahtumat/k30-club-80s-party/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://www.rocks.fi/"
+    },
+    {
+      "venue": "On the Rocks",
+      "date": "2026-12-12",
+      "title": "The Ocean (GER), Psychonaut (BEL), Pothamus (BEL)",
+      "details": "Klubi\novet klo 19:00\nLoppuunmyyty",
+      "links": [
+        {
+          "url": "https://www.rocks.fi/tapahtumat/the-ocean-ger-psychonaut-bel-pothamus-bel/",
           "label": "Lisätiedot"
         }
       ],
@@ -1833,7 +1829,7 @@
       "venue": "Tavastia",
       "date": "2026-12-12",
       "title": "Käärijä - Ikärajaton",
-      "details": "15.00\nOvet\n16.30\nKäärijä\nLoppuunvarattu",
+      "details": "15.00\nOvet\n16.30\nKäärijä\nLoppuunmyyty",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2026-12-12/kaarija-ikarajaton/120728/",
@@ -2639,7 +2635,7 @@
       "venue": "Tavastia",
       "date": "2027-04-23",
       "title": "Ellinoora: Kotiinpaluu",
-      "details": "20.00\nOvet\nLoppuunvarattu",
+      "details": "Liput\n39,90 € / 42 €\n20.00\nOvet",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-04-23/ellinoora-kotiinpaluu/122701/",
@@ -2899,7 +2895,7 @@
       "venue": "Semifinal",
       "date": "2026-12-12",
       "title": "8",
-      "details": "20.00\nOvet\nLoppuunvarattu",
+      "details": "20.00\nOvet\nLoppuunmyyty",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2026-12-12/8/123078/",
@@ -2912,7 +2908,7 @@
       "venue": "Semifinal",
       "date": "2026-12-13",
       "title": "7",
-      "details": "18.00\nOvet\nLoppuunvarattu",
+      "details": "18.00\nOvet\nLoppuunmyyty",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2026-12-13/7/123079/",
