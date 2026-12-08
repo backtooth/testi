@@ -1,14 +1,6 @@
 {
-  "updated_at": "2026-12-08T02:13:55.301Z",
+  "updated_at": "2026-12-08T15:37:32.497Z",
   "events": [
-    {
-      "venue": "Kuudes Linja",
-      "date": "2026-12-07",
-      "title": "KAMELIDISCO ESITTÄÄ: PITBULL SPECIAL CLUB NIGHT",
-      "details": "DJ:t Bremer, No-Skool & Hamm\nLiput 10 € (vapaa pääsy ennen klo 22:30)\n+ security fee 3,90 €\nOvet klo 22:00–03:00\nK-18",
-      "links": [],
-      "source_url": "https://kuudeslinja.com/"
-    },
     {
       "venue": "Kuudes Linja",
       "date": "2026-12-08",
@@ -42,7 +34,7 @@
       "venue": "Kuudes Linja",
       "date": "2026-12-12",
       "title": "ALKUILLAN KONSERTTI: JESS BY THE LAKE (LEVYJULKKARIT) + POHJOLAN ILMARI (LP-JULKKARIT)",
-      "details": "LIVE: Jess By The Lake\nLIVE: Pohjolan Ilmari\nEnnakot Tiketistä 20 €, liput ovelta 23 €\n+ security fee 3,90 €\nOvet klo 19",
+      "details": "LIVE: Jess By The Lake (klo 21:15)\nLIVE: Pohjolan Ilmari (klo 20:00)\nEnnakot Tiketistä 20 €, liput ovelta 23 €\n+ security fee 3,90 €\nOvet klo 19",
       "links": [
         {
           "url": "https://www.tiketti.fi/jess-by-the-lake-pohjolan-ilmari-kuudes-linja-helsinki-lippuja/121023",
@@ -116,6 +108,31 @@
       "title": "LADI",
       "details": "Lauantaidisko DJs\nLiput 12 € (vapaa pääsy ennen klo 23:30)\n+ security fee 3,90 €\nOvet klo 23:15–04:30",
       "links": [],
+      "source_url": "https://kuudeslinja.com/"
+    },
+    {
+      "venue": "Kuudes Linja",
+      "date": "2026-12-20",
+      "title": "AFRO SUNDAY – DETTY DECEMBER SPECIAL",
+      "details": "DJ:t Nice, Hermanni & Goodblood\nMC Choco\nEnnakot kide.appista 5/8 €, liput ovelta 10 €\n+ security fee 3,90 €\nOvet klo 23–04:30",
+      "links": [],
+      "source_url": "https://kuudeslinja.com/"
+    },
+    {
+      "venue": "Kuudes Linja",
+      "date": "2026-12-26",
+      "title": "PAHA VAANII x GUILTY PLEASURES",
+      "details": "Kuudes Linja: Paha Vaanii\nKaiku: Guilty Pleasures\nRajoitettu erä ennakkolippuja Eventualista 19,90/21,90 €, liput ovelta 23,90 €. Ennakkolipulla jonon ohi klo 24:ään asti.\nLippujen hinnat sisältävät security feen (3,90 €).\nOvet klo 22–04:30\nK-20",
+      "links": [
+        {
+          "url": "https://www.eventu.al/en/event/11267/finland/helsinki/paha-vaanii-x-guilty-pleasures",
+          "label": "Liput"
+        },
+        {
+          "url": "https://www.facebook.com/events/4182325668570188",
+          "label": "FB"
+        }
+      ],
       "source_url": "https://kuudeslinja.com/"
     },
     {
@@ -1520,7 +1537,7 @@
     {
       "venue": "Kulttuuritalo",
       "date": "2027-04-10",
-      "title": "Foil Arms & Hog – Smithereens",
+      "title": "Foil Arms and Hog – Smithereens",
       "details": "Liput alkaen 49,90€",
       "links": [
         {
@@ -1779,6 +1796,19 @@
     },
     {
       "venue": "Kulttuuritalo",
+      "date": "2027-10-01",
+      "title": "Suvi Teräsniska – Rikki mutta riittävä -juhlakiertue 2027",
+      "details": "Liput alkaen 49,90€",
+      "links": [
+        {
+          "url": "https://kulttuuritalo.fi/tapahtuma/2027-10-01/suvi-terasniska-rikki-mutta-riittava-juhlakiertue/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
+    },
+    {
+      "venue": "Kulttuuritalo",
       "date": "2027-10-11",
       "title": "HAEVN (NL) – ANIMA Tour 2027",
       "details": "Liput alkaen 44,90€",
@@ -1911,7 +1941,7 @@
       "venue": "Tavastia",
       "date": "2026-12-19",
       "title": "Arttu Wiskari",
-      "details": "Liput\n34 € / 36 €\n20.00\nOvet",
+      "details": "Liput\n34 € / 36 €\n20.00\nOvet\n21.30",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2026-12-19/arttu-wiskari/120783/",
@@ -1950,7 +1980,7 @@
       "venue": "Tavastia",
       "date": "2026-12-29",
       "title": "Asa: Terveisiä kaaoksesta 20v",
-      "details": "Liput\n27,50 € / 30 €\n19.00\nOvet\n20.30\nAsa",
+      "details": "19.00\nOvet\n20.30\nAsa\nLoppuunvarattu",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2026-12-29/asa-terveisia-kaaoksesta-20v/121190/",
@@ -2585,6 +2615,19 @@
     },
     {
       "venue": "Tavastia",
+      "date": "2027-03-27",
+      "title": "Häiriköt Allstars plays Ramones, Braineaters plays Misfits",
+      "details": "Lipunmyynti käynnistyy 9.12. klo 09.00\n20.00\nOvet",
+      "links": [
+        {
+          "url": "https://tavastiaklubi.fi/events/2027-03-27/hairikot-allstars-plays-ramones-braineaters-plays-misfits/123213/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://tavastiaklubi.fi/"
+    },
+    {
+      "venue": "Tavastia",
       "date": "2027-03-29",
       "title": "Saul Williams (USA)",
       "details": "Liput\n32,50 €\n19.00\nOvet",
@@ -2665,7 +2708,7 @@
       "venue": "Tavastia",
       "date": "2027-04-23",
       "title": "Ellinoora: Kotiinpaluu",
-      "details": "20.00\nOvet\nLoppuunvarattu",
+      "details": "Liput\n39,90 € / 42 €\n20.00\nOvet",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-04-23/ellinoora-kotiinpaluu/122701/",
@@ -2734,6 +2777,19 @@
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-05-12/skor-marko-hietala-music-of-king-crimson/122794/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://tavastiaklubi.fi/"
+    },
+    {
+      "venue": "Tavastia",
+      "date": "2027-05-13",
+      "title": "Helsinki Music Week: Rooster (SE), Bronze",
+      "details": "Liput\n29 € / 32 €\n19.00\nOvet",
+      "links": [
+        {
+          "url": "https://tavastiaklubi.fi/events/2027-05-13/helsinki-music-week-rooster-se-bronze/123217/",
           "label": "Lisätiedot"
         }
       ],
@@ -2968,6 +3024,19 @@
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2026-12-14/6/123080/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://tavastiaklubi.fi/semifinal/"
+    },
+    {
+      "venue": "Semifinal",
+      "date": "2026-12-15",
+      "title": "5",
+      "details": "Liput\n49,90 €\n19.00\nOvet",
+      "links": [
+        {
+          "url": "https://tavastiaklubi.fi/events/2026-12-15/5/123081/",
           "label": "Lisätiedot"
         }
       ],
