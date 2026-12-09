@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T01:54:50.163Z",
+  "updated_at": "2026-12-09T17:59:06.719Z",
   "events": [
     {
       "venue": "Kuudes Linja",
@@ -346,19 +346,6 @@
     },
     {
       "venue": "Lepakkomies",
-      "date": "2026-12-08",
-      "title": "Ei pöllömpi pubivisa by Pöllö & Ode",
-      "details": "Street Bar\novet klo 18:00\nVapaa pääsy!",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/ei-pollompi-pubivisa-by-pollo-ode/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
       "date": "2026-12-09",
       "title": "Rebo + Rattleshake + Tiny Sequoia",
       "details": "Klubi\novet klo 20:00\nliput alakertaan 5€",
@@ -583,21 +570,17 @@
       "source_url": "https://www.lepis.fi/tapahtumat/"
     },
     {
-      "venue": "On the Rocks",
-      "date": "2026-12-08",
-      "title": "Kausti, Heimosudet",
-      "details": "Klubi\novet klo 19:00\nliput alk. 16 € / 20 €",
+      "venue": "Lepakkomies",
+      "date": "2027-01-08",
+      "title": "Pop After Dark: Uhrisavu + Snowed Out + Platronic",
+      "details": "Klubi\novet klo 20:00\nliput alakertaan TBA",
       "links": [
         {
-          "url": "https://www.rocks.fi/tapahtumat/kausti-heimosudet/",
+          "url": "https://www.lepis.fi/tapahtumat/pop-after-dark-uhrisavu-snowed-out-platronic/",
           "label": "Lisätiedot"
-        },
-        {
-          "url": "https://www.tiketti.fi/tapahtuma/121286",
-          "label": "Liput"
         }
       ],
-      "source_url": "https://www.rocks.fi/"
+      "source_url": "https://www.lepis.fi/tapahtumat/"
     },
     {
       "venue": "On the Rocks",
@@ -672,6 +655,23 @@
         {
           "url": "https://www.rocks.fi/tapahtumat/the-ocean-ger-psychonaut-bel-pothamus-bel/",
           "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://www.rocks.fi/"
+    },
+    {
+      "venue": "On the Rocks",
+      "date": "2026-12-12",
+      "title": "KREISI DISKO! DJs Mikke The Flamer & John Curtain",
+      "details": "Klubi\novet klo 23:30\nliput alk. 10 € / 12 €",
+      "links": [
+        {
+          "url": "https://www.rocks.fi/tapahtumat/kreisi-disko-djs-mikke-the-flamer-john-curtain/",
+          "label": "Lisätiedot"
+        },
+        {
+          "url": "https://www.tiketti.fi/kreisi-disko-on-the-rocks-helsinki-lippuja/122325",
+          "label": "Liput"
         }
       ],
       "source_url": "https://www.rocks.fi/"
@@ -1029,6 +1029,19 @@
     },
     {
       "venue": "Kulttuuritalo",
+      "date": "2027-01-30",
+      "title": "Rakkaudella Rauli – Tähtiin kirjoitettu tarina 30.1.2027 klo 14",
+      "details": "Liput alkaen 43,40€",
+      "links": [
+        {
+          "url": "https://kulttuuritalo.fi/tapahtuma/2027-01-30/rakkaudella-rauli-tahtiin-kirjoitettu-tarina-30-1-2026-klo-14/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
+    },
+    {
+      "venue": "Kulttuuritalo",
       "date": "2027-02-02",
       "title": "Imminence",
       "details": "Liput alkaen 53,00€",
@@ -1315,6 +1328,19 @@
     },
     {
       "venue": "Kulttuuritalo",
+      "date": "2027-03-08",
+      "title": "Daniel Sloss – Bitter (lisäkeikka)",
+      "details": "Liput alkaen 46,24€",
+      "links": [
+        {
+          "url": "https://kulttuuritalo.fi/tapahtuma/2027-03-08/daniel-sloss-bitter-lisakeikka/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
+    },
+    {
+      "venue": "Kulttuuritalo",
       "date": "2027-03-10",
       "title": "MICHAEL STARRING BEN – DIRECT FROM LONDON’S WEST END",
       "details": "Liput alkaen 55,00€",
@@ -1525,7 +1551,7 @@
       "venue": "Kulttuuritalo",
       "date": "2027-04-10",
       "title": "Foil Arms and Hog – Smithereens",
-      "details": "Liput alkaen 49,90€",
+      "details": "Liput alkaen 44,40€",
       "links": [
         {
           "url": "https://kulttuuritalo.fi/tapahtuma/2027-04-10/foil-arms-hog-smithereens/",
@@ -1679,6 +1705,19 @@
     },
     {
       "venue": "Kulttuuritalo",
+      "date": "2027-05-13",
+      "title": "José González (SE)",
+      "details": "Liput alkaen 49,00€",
+      "links": [
+        {
+          "url": "https://kulttuuritalo.fi/tapahtuma/2027-05-13/jose-gonzalez-se/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
+    },
+    {
+      "venue": "Kulttuuritalo",
       "date": "2027-05-18",
       "title": "Pikku Papun Orkesteri & UMO Helsinki Jazz Orchestra",
       "details": "Liput alkaen 16,00€",
@@ -1724,6 +1763,19 @@
       "links": [
         {
           "url": "https://kulttuuritalo.fi/tapahtuma/2027-05-27/kult-goldrust-plays-neil-young-crazy-horse/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
+    },
+    {
+      "venue": "Kulttuuritalo",
+      "date": "2027-05-27",
+      "title": "Iliza Shlesinger – Free Nights and Weekends tour",
+      "details": "Liput alkaen 54,74€",
+      "links": [
+        {
+          "url": "https://kulttuuritalo.fi/tapahtuma/2027-05-27/iliza-shlesinger/",
           "label": "Lisätiedot"
         }
       ],
@@ -1815,6 +1867,19 @@
       "links": [
         {
           "url": "https://kulttuuritalo.fi/tapahtuma/2027-11-22/kanonenfieber-de/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
+    },
+    {
+      "venue": "Kulttuuritalo",
+      "date": "2027-11-30",
+      "title": "The Simon & Garfunkel Story",
+      "details": "Liput alkaen 49,50€",
+      "links": [
+        {
+          "url": "https://kulttuuritalo.fi/tapahtuma/2027-11-30/the-simon-garfunkel-story/",
           "label": "Lisätiedot"
         }
       ],
@@ -1967,7 +2032,7 @@
       "venue": "Tavastia",
       "date": "2026-12-29",
       "title": "Asa: Terveisiä kaaoksesta 20v",
-      "details": "19.00\nOvet\n20.30\nAsa\nLoppuunvarattu",
+      "details": "19.00\nOvet\n20.30\nAsa\nLoppuunmyyty",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2026-12-29/asa-terveisia-kaaoksesta-20v/121190/",
@@ -2498,6 +2563,19 @@
     },
     {
       "venue": "Tavastia",
+      "date": "2027-03-13",
+      "title": "Portion Boys",
+      "details": "Liput\n35 € / 38 €\n20.00\nOvet",
+      "links": [
+        {
+          "url": "https://tavastiaklubi.fi/events/2027-03-13/portion-boys/123285/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://tavastiaklubi.fi/"
+    },
+    {
+      "venue": "Tavastia",
       "date": "2027-03-14",
       "title": "Lars Winnerbäck (SWE)",
       "details": "Liput\n69,90 € / 75 €\n19.00\nOvet",
@@ -2604,7 +2682,7 @@
       "venue": "Tavastia",
       "date": "2027-03-27",
       "title": "Häiriköt Allstars plays Ramones, Braineaters plays Misfits",
-      "details": "Lipunmyynti käynnistyy 9.12. klo 09.00\n20.00\nOvet",
+      "details": "Liput\n24 € / 26 €\n20.00\nOvet",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-03-27/hairikot-allstars-plays-ramones-braineaters-plays-misfits/123213/",
@@ -2734,7 +2812,7 @@
       "venue": "Tavastia",
       "date": "2027-05-07",
       "title": "KUUMAA",
-      "details": "20.00\nOvet\nLoppuunvarattu",
+      "details": "20.00\nOvet\nLoppuunmyyty",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-05-07/kuumaa/122963/",
@@ -2784,9 +2862,22 @@
     },
     {
       "venue": "Tavastia",
+      "date": "2027-05-15",
+      "title": "costee",
+      "details": "Lipunmyynti käynnistyy 14.12. klo 09.00\n20.00\nOvet",
+      "links": [
+        {
+          "url": "https://tavastiaklubi.fi/events/2027-05-15/costee/123254/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://tavastiaklubi.fi/"
+    },
+    {
+      "venue": "Tavastia",
       "date": "2027-05-17",
       "title": "SUNN O))) - 'Amplify Life' 2027 Tour",
-      "details": "Lipunmyynti käynnistyy 9.12. klo 09.00\n19.00\nOvet",
+      "details": "Liput\n53,50 € / 59 €\n19.00\nOvet",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-05-17/sunn-o/123031/",
@@ -2941,11 +3032,11 @@
     {
       "venue": "Semifinal",
       "date": "2026-12-09",
-      "title": "Joka v*tun keskiviikko: Teemu Vesterinen",
+      "title": "Joka v*tun keskiviikko: Aatu Raitala",
       "details": "18.00\nOvet\n19.00\nSHOWTIME\nLoppuunmyyty",
       "links": [
         {
-          "url": "https://tavastiaklubi.fi/events/2026-12-09/joka-vtun-keskiviikko-teemu-vesterinen/121640/",
+          "url": "https://tavastiaklubi.fi/events/2026-12-09/joka-vtun-keskiviikko-aatu-raitala/121640/",
           "label": "Lisätiedot"
         }
       ],
@@ -3020,10 +3111,23 @@
       "venue": "Semifinal",
       "date": "2026-12-15",
       "title": "5",
-      "details": "19.00\nOvet\nLoppuunvarattu",
+      "details": "19.00\nOvet\nLoppuunmyyty",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2026-12-15/5/123081/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://tavastiaklubi.fi/semifinal/"
+    },
+    {
+      "venue": "Semifinal",
+      "date": "2026-12-16",
+      "title": "4",
+      "details": "Liput\n49,90 €\n19.00\nOvet",
+      "links": [
+        {
+          "url": "https://tavastiaklubi.fi/events/2026-12-16/4/123082/",
           "label": "Lisätiedot"
         }
       ],
@@ -3122,6 +3226,19 @@
     },
     {
       "venue": "Semifinal",
+      "date": "2027-01-13",
+      "title": "Joka v*tun keskiviikko: Ursula Herlin",
+      "details": "Liput\n15 € / 20 €\n18.00\nOvet\n19.00\nSHOWTIME",
+      "links": [
+        {
+          "url": "https://tavastiaklubi.fi/events/2027-01-13/joka-vtun-keskiviikko-ursula-herlin/123220/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://tavastiaklubi.fi/semifinal/"
+    },
+    {
+      "venue": "Semifinal",
       "date": "2027-01-15",
       "title": "Kuudesta Kymmeneen",
       "details": "Liput\n16,50€ / 18€\n18.00\nOvet",
@@ -3135,12 +3252,51 @@
     },
     {
       "venue": "Semifinal",
+      "date": "2027-01-16",
+      "title": "Averlanche, Canvas of Silence, Satra",
+      "details": "Liput\n14 € / 16 €\n20.00\nOvet",
+      "links": [
+        {
+          "url": "https://tavastiaklubi.fi/events/2027-01-16/averlanche-canvas-of-silence-satra/123216/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://tavastiaklubi.fi/semifinal/"
+    },
+    {
+      "venue": "Semifinal",
+      "date": "2027-01-20",
+      "title": "Joka v*tun keskiviikko: André Wickström",
+      "details": "Liput\n15 € / 20 €\n18.00\nOvet\n19.00\nSHOWTIME",
+      "links": [
+        {
+          "url": "https://tavastiaklubi.fi/events/2027-01-20/joka-vtun-keskiviikko-andre-wickstrom/123221/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://tavastiaklubi.fi/semifinal/"
+    },
+    {
+      "venue": "Semifinal",
       "date": "2027-01-22",
       "title": "Tajuttomat (Levyjulkkarit), Nicce",
       "details": "Liput\n12 € / 14 €\n20.00\nOvet",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-01-22/tajuttomat-levyjulkkarit-nicce/122990/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://tavastiaklubi.fi/semifinal/"
+    },
+    {
+      "venue": "Semifinal",
+      "date": "2027-01-27",
+      "title": "Joka v*tun keskiviikko: Joel Makengo",
+      "details": "Liput\n15 € / 20 €\n18.00\nOvet\n19.00\nSHOWTIME",
+      "links": [
+        {
+          "url": "https://tavastiaklubi.fi/events/2027-01-27/joka-vtun-keskiviikko-joel-makengo/123222/",
           "label": "Lisätiedot"
         }
       ],
