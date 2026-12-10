@@ -1,14 +1,6 @@
 {
-  "updated_at": "2026-12-09T17:59:06.719Z",
+  "updated_at": "2026-12-10T08:52:55.998Z",
   "events": [
-    {
-      "venue": "Kuudes Linja",
-      "date": "2026-12-08",
-      "title": "KAMELIDISCO ESITTÄÄ: PITBULL SPECIAL CLUB NIGHT",
-      "details": "DJ:t Bremer, No-Skool & Hamm\nLiput 10 € (vapaa pääsy ennen klo 22:30)\n+ security fee 3,90 €\nOvet klo 22:00–03:00\nK-18",
-      "links": [],
-      "source_url": "https://kuudeslinja.com/"
-    },
     {
       "venue": "Kuudes Linja",
       "date": "2026-12-11",
@@ -346,19 +338,6 @@
     },
     {
       "venue": "Lepakkomies",
-      "date": "2026-12-09",
-      "title": "Rebo + Rattleshake + Tiny Sequoia",
-      "details": "Klubi\novet klo 20:00\nliput alakertaan 5€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/rebo-rattleshake-tiny-sequoia/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
       "date": "2026-12-10",
       "title": "Hulda Huima 15v. Juhlakeikka + Poni",
       "details": "Klubi\novet klo 20:00\nliput alakertaan 10-20€",
@@ -416,7 +395,7 @@
       "details": "Street Bar\novet klo 18:00\nVapaa pääsy!",
       "links": [
         {
-          "url": "https://www.lepis.fi/tapahtumat/ei-pollompi-pubivisa-by-pollo-ode-2/",
+          "url": "https://www.lepis.fi/tapahtumat/ei-pollompi-pubivisa-by-pollo-ode/",
           "label": "Lisätiedot"
         }
       ],
@@ -583,21 +562,17 @@
       "source_url": "https://www.lepis.fi/tapahtumat/"
     },
     {
-      "venue": "On the Rocks",
-      "date": "2026-12-09",
-      "title": "Hemma Beast – ”Lihaa ja kissa”",
-      "details": "Klubi\novet klo 19:00\nliput alk. 33 € / 36 €",
+      "venue": "Lepakkomies",
+      "date": "2027-01-08",
+      "title": "STEREOVIZIJA",
+      "details": "Klubi\novet klo 00:00\nliput alakertaan 3€ sis. eteispalvelumaksu",
       "links": [
         {
-          "url": "https://www.rocks.fi/tapahtumat/hemma-beast-lihaa-ja-kissa/",
+          "url": "https://www.lepis.fi/tapahtumat/stereovizija/",
           "label": "Lisätiedot"
-        },
-        {
-          "url": "https://www.tiketti.fi/tapahtuma/121929",
-          "label": "Liput"
         }
       ],
-      "source_url": "https://www.rocks.fi/"
+      "source_url": "https://www.lepis.fi/tapahtumat/"
     },
     {
       "venue": "On the Rocks",
@@ -672,6 +647,19 @@
         {
           "url": "https://www.tiketti.fi/kreisi-disko-on-the-rocks-helsinki-lippuja/122325",
           "label": "Liput"
+        }
+      ],
+      "source_url": "https://www.rocks.fi/"
+    },
+    {
+      "venue": "On the Rocks",
+      "date": "2026-12-13",
+      "title": "Nubiyan Twist (UK)",
+      "details": "Klubi\novet klo 19:00\nLoppuunmyyty",
+      "links": [
+        {
+          "url": "https://www.rocks.fi/tapahtumat/nubiyan-twist-uk/",
+          "label": "Lisätiedot"
         }
       ],
       "source_url": "https://www.rocks.fi/"
@@ -2773,7 +2761,7 @@
       "venue": "Tavastia",
       "date": "2027-04-23",
       "title": "Ellinoora: Kotiinpaluu",
-      "details": "Liput\n39,90 € / 42 €\n20.00\nOvet",
+      "details": "20.00\nOvet\nLoppuunvarattu",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-04-23/ellinoora-kotiinpaluu/122701/",
@@ -3028,19 +3016,6 @@
         }
       ],
       "source_url": "https://tavastiaklubi.fi/"
-    },
-    {
-      "venue": "Semifinal",
-      "date": "2026-12-09",
-      "title": "Joka v*tun keskiviikko: Aatu Raitala",
-      "details": "18.00\nOvet\n19.00\nSHOWTIME\nLoppuunmyyty",
-      "links": [
-        {
-          "url": "https://tavastiaklubi.fi/events/2026-12-09/joka-vtun-keskiviikko-aatu-raitala/121640/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://tavastiaklubi.fi/semifinal/"
     },
     {
       "venue": "Semifinal",
