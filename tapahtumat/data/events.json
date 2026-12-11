@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T08:52:55.998Z",
+  "updated_at": "2026-12-11T05:57:02.105Z",
   "events": [
     {
       "venue": "Kuudes Linja",
@@ -954,7 +954,7 @@
       "venue": "Kulttuuritalo",
       "date": "2027-01-23",
       "title": "Joutsenlampi – Pjotr Tšaikovski",
-      "details": "Liput alkaen 69,90€",
+      "details": "Liput alkaen 50,00€",
       "links": [
         {
           "url": "https://kulttuuritalo.fi/tapahtuma/2027-01-23/joutsenlampi-pjotr-tsaikovski/",
@@ -1885,19 +1885,6 @@
         }
       ],
       "source_url": "https://kulttuuritalo.fi/tapahtumat/"
-    },
-    {
-      "venue": "Tavastia",
-      "date": "2026-12-10",
-      "title": "Käärijä",
-      "details": "19.00\nOvet\n19.30\nLittle Sis Nora\n20.30\nLoppuunmyyty",
-      "links": [
-        {
-          "url": "https://tavastiaklubi.fi/events/2026-12-10/kaarija/118513/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://tavastiaklubi.fi/"
     },
     {
       "venue": "Tavastia",
@@ -3019,19 +3006,6 @@
     },
     {
       "venue": "Semifinal",
-      "date": "2026-12-10",
-      "title": "10",
-      "details": "19.00\nOvet\n20.00\nLoppuunmyyty",
-      "links": [
-        {
-          "url": "https://tavastiaklubi.fi/events/2026-12-10/10/123027/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://tavastiaklubi.fi/semifinal/"
-    },
-    {
-      "venue": "Semifinal",
       "date": "2026-12-11",
       "title": "9",
       "details": "20.00\nOvet\n21.00\nLoppuunmyyty",
@@ -3099,10 +3073,23 @@
       "venue": "Semifinal",
       "date": "2026-12-16",
       "title": "4",
-      "details": "Liput\n49,90 €\n19.00\nOvet",
+      "details": "19.00\nOvet\nLoppuunvarattu",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2026-12-16/4/123082/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://tavastiaklubi.fi/semifinal/"
+    },
+    {
+      "venue": "Semifinal",
+      "date": "2026-12-17",
+      "title": "3",
+      "details": "Liput\n49,90 €\n19.00\nOvet",
+      "links": [
+        {
+          "url": "https://tavastiaklubi.fi/events/2026-12-17/3/123083/",
           "label": "Lisätiedot"
         }
       ],
