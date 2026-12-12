@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T01:36:09.200Z",
+  "updated_at": "2026-12-12T19:45:31.964Z",
   "events": [
     {
       "venue": "Kuudes Linja",
@@ -360,32 +360,6 @@
     },
     {
       "venue": "Lepakkomies",
-      "date": "2026-12-11",
-      "title": "Piritori Debauchery: Hoc est Bellum + Aamutähti + Hautaveri + Earthly Form",
-      "details": "Klubi\novet klo 20:00\nliput alakertaan 10€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/piritori-debauchery-hoc-est-bellum-aamutahti-hautaveri-earthly-form/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2026-12-11",
-      "title": "Destination Hardcore: Derailment",
-      "details": "Klubi\novet klo 00:00\nliput alakertaan 10€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/destination-hardcore-derailment/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
       "date": "2026-12-12",
       "title": "FI/LV METAL MADNESS: Iron Wings (LV) + Barrel + Ratbreed",
       "details": "Klubi\novet klo 20:00\nliput alakertaan 10€",
@@ -597,34 +571,34 @@
       "source_url": "https://www.lepis.fi/tapahtumat/"
     },
     {
-      "venue": "On the Rocks",
-      "date": "2026-12-11",
-      "title": "St. Aurora – 6th Birthday Bash, Lust For Lily",
-      "details": "Klubi\novet klo 20:00\nliput alk. 18 € / 22 €",
+      "venue": "Lepakkomies",
+      "date": "2027-01-09",
+      "title": "BISA + Irrational Cause + Admire the Grim",
+      "details": "Klubi\novet klo 20:00\nliput alk. 12€",
       "links": [
         {
-          "url": "https://www.rocks.fi/tapahtumat/st-aurora-6th-birthday-bash-lust-for-lily/",
+          "url": "https://www.lepis.fi/tapahtumat/bisa-irrational-cause-admire-the-grim/",
           "label": "Lisätiedot"
         },
         {
-          "url": "https://www.tiketti.fi/tapahtuma/121809",
+          "url": "https://www.tiketti.fi/bisa-irrational-cause-admire-the-grim-lepakkomies-helsinki-lippuja/118712",
           "label": "Liput"
         }
       ],
-      "source_url": "https://www.rocks.fi/"
+      "source_url": "https://www.lepis.fi/tapahtumat/"
     },
     {
-      "venue": "On the Rocks",
-      "date": "2026-12-11",
-      "title": "K30 Club: 80s Party",
-      "details": "Klubi\novet klo 22:30\nliput ovelta 10 €",
+      "venue": "Lepakkomies",
+      "date": "2027-01-14",
+      "title": "Tynnyri (Levyjulkkarit) + Angry Adults + Primitive Future",
+      "details": "Klubi\novet klo 20:00\nliput alakertaan 8€",
       "links": [
         {
-          "url": "https://www.rocks.fi/tapahtumat/k30-club-80s-party/",
+          "url": "https://www.lepis.fi/tapahtumat/tynnyri-levyjulkkarit-angry-adults-primitive-future/",
           "label": "Lisätiedot"
         }
       ],
-      "source_url": "https://www.rocks.fi/"
+      "source_url": "https://www.lepis.fi/tapahtumat/"
     },
     {
       "venue": "On the Rocks",
@@ -681,6 +655,40 @@
         },
         {
           "url": "https://www.tiketti.fi/tapahtuma/122599",
+          "label": "Liput"
+        }
+      ],
+      "source_url": "https://www.rocks.fi/"
+    },
+    {
+      "venue": "On the Rocks",
+      "date": "2026-12-16",
+      "title": "Plusminuszero, Delfoi Road",
+      "details": "Klubi\novet klo 19:00\nliput alk. 13 € / 16 €",
+      "links": [
+        {
+          "url": "https://www.rocks.fi/tapahtumat/plusminuszero-delfoi-road/",
+          "label": "Lisätiedot"
+        },
+        {
+          "url": "https://www.tiketti.fi/tapahtuma/121975",
+          "label": "Liput"
+        }
+      ],
+      "source_url": "https://www.rocks.fi/"
+    },
+    {
+      "venue": "On the Rocks",
+      "date": "2026-12-17",
+      "title": "Marko Haavisto & Poutahaukat",
+      "details": "Klubi\novet klo 19:00\nliput alk. 25 € / 28 €",
+      "links": [
+        {
+          "url": "https://www.rocks.fi/tapahtumat/marko-haavisto-poutahaukat/",
+          "label": "Lisätiedot"
+        },
+        {
+          "url": "https://www.tiketti.fi/tapahtuma/121813",
           "label": "Liput"
         }
       ],
@@ -1898,19 +1906,6 @@
     {
       "venue": "Tavastia",
       "date": "2026-12-12",
-      "title": "Käärijä - Ikärajaton",
-      "details": "15.00\nOvet\n16.30\nKäärijä\nLoppuunmyyty",
-      "links": [
-        {
-          "url": "https://tavastiaklubi.fi/events/2026-12-12/kaarija-ikarajaton/120728/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://tavastiaklubi.fi/"
-    },
-    {
-      "venue": "Tavastia",
-      "date": "2026-12-12",
       "title": "Käärijä",
       "details": "20.00\nOvet\n20.30\nLittle Sis Nora\n21.30\nLoppuunmyyty",
       "links": [
@@ -3069,7 +3064,7 @@
       "venue": "Semifinal",
       "date": "2026-12-16",
       "title": "4",
-      "details": "19.00\nOvet\n20.00\nLoppuunvarattu",
+      "details": "19.00\nOvet\n20.00\nLoppuunmyyty",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2026-12-16/4/123082/",
@@ -3082,7 +3077,7 @@
       "venue": "Semifinal",
       "date": "2026-12-17",
       "title": "3",
-      "details": "Liput\n49,90 €\n19.00\nOvet\n20.00",
+      "details": "19.00\nOvet\n20.00\nLoppuunmyyty",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2026-12-17/3/123083/",
@@ -3106,9 +3101,22 @@
     },
     {
       "venue": "Semifinal",
+      "date": "2026-12-19",
+      "title": "1",
+      "details": "20.00\nOvet\n21.00\nLoppuunmyyty",
+      "links": [
+        {
+          "url": "https://tavastiaklubi.fi/events/2026-12-19/1/123085/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://tavastiaklubi.fi/semifinal/"
+    },
+    {
+      "venue": "Semifinal",
       "date": "2026-12-22",
       "title": "ANI - Akustinen Ilta",
-      "details": "Liput\n22 € / 24 €\n19.00\nOvet",
+      "details": "19.00\nOvet\nLoppuunvarattu",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2026-12-22/ani-akustinen-ilta/122634/",
