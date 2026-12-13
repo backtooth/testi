@@ -1,27 +1,6 @@
 {
-  "updated_at": "2026-12-12T19:45:31.964Z",
+  "updated_at": "2026-12-13T08:41:11.325Z",
   "events": [
-    {
-      "venue": "Kuudes Linja",
-      "date": "2026-12-11",
-      "title": "ALKUILLAN KONSERTTI: VILLE1000000 + R1",
-      "details": "LIVE: ville1000000 (klo 21)\nLIVE: r1 (klo 20)\nEnnakot Tiketistä 14 €, liput ovelta 17 €\n+ security fee 3,90 €\nOvet klo 19",
-      "links": [
-        {
-          "url": "https://www.tiketti.fi/ville1000000-r1-kuudes-linja-helsinki-lippuja/121416",
-          "label": "Liput"
-        }
-      ],
-      "source_url": "https://kuudeslinja.com/"
-    },
-    {
-      "venue": "Kuudes Linja",
-      "date": "2026-12-11",
-      "title": "GEMZ – THE ULTIMATE CHRISTMAS POP PARTY",
-      "details": "DJ:t lunawil & ratgirl\nDrag performance: Supernova\nLiput ovelta 12 € (vapaa pääsy ennen klo 23:45)\n+ security fee 3,90 €\nOvet klo 23:15–04:30",
-      "links": [],
-      "source_url": "https://kuudeslinja.com/"
-    },
     {
       "venue": "Kuudes Linja",
       "date": "2026-12-12",
@@ -360,19 +339,6 @@
     },
     {
       "venue": "Lepakkomies",
-      "date": "2026-12-12",
-      "title": "FI/LV METAL MADNESS: Iron Wings (LV) + Barrel + Ratbreed",
-      "details": "Klubi\novet klo 20:00\nliput alakertaan 10€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/fi-lv-metal-madness-iron-wings-lv-barrel-ratbreed/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
       "date": "2026-12-15",
       "title": "Ei pöllömpi pubivisa by Pöllö & Ode",
       "details": "Street Bar\novet klo 18:00\nVapaa pääsy!",
@@ -601,34 +567,17 @@
       "source_url": "https://www.lepis.fi/tapahtumat/"
     },
     {
-      "venue": "On the Rocks",
-      "date": "2026-12-12",
-      "title": "The Ocean (GER), Psychonaut (BEL), Pothamus (BEL)",
-      "details": "Klubi\novet klo 19:00\nLoppuunmyyty",
+      "venue": "Lepakkomies",
+      "date": "2027-01-15",
+      "title": "Pois alta!: Kolaus + Jumalvauhti + Gag Reflex",
+      "details": "Klubi\novet klo 20:00\nliput alakertaan 8-12€",
       "links": [
         {
-          "url": "https://www.rocks.fi/tapahtumat/the-ocean-ger-psychonaut-bel-pothamus-bel/",
+          "url": "https://www.lepis.fi/tapahtumat/pois-alta-kolaus-jumalvauhti-gag-reflex/",
           "label": "Lisätiedot"
         }
       ],
-      "source_url": "https://www.rocks.fi/"
-    },
-    {
-      "venue": "On the Rocks",
-      "date": "2026-12-12",
-      "title": "KREISI DISKO! DJs Mikke The Flamer & John Curtain",
-      "details": "Klubi\novet klo 23:30\nliput alk. 10 € / 12 €",
-      "links": [
-        {
-          "url": "https://www.rocks.fi/tapahtumat/kreisi-disko-djs-mikke-the-flamer-john-curtain/",
-          "label": "Lisätiedot"
-        },
-        {
-          "url": "https://www.tiketti.fi/kreisi-disko-on-the-rocks-helsinki-lippuja/122325",
-          "label": "Liput"
-        }
-      ],
-      "source_url": "https://www.rocks.fi/"
+      "source_url": "https://www.lepis.fi/tapahtumat/"
     },
     {
       "venue": "On the Rocks",
@@ -695,30 +644,30 @@
       "source_url": "https://www.rocks.fi/"
     },
     {
-      "venue": "Kulttuuritalo",
-      "date": "2026-12-12",
-      "title": "KULT: Yllätysten ilta -stand up (Sold Out!)",
-      "details": "Liput alkaen 26,50€",
+      "venue": "On the Rocks",
+      "date": "2026-12-18",
+      "title": "Combichrist (USA): Old School Electro Set, Sirkuit Preiker",
+      "details": "Klubi\novet klo 20:00\nLoppuunmyyty",
       "links": [
         {
-          "url": "https://kulttuuritalo.fi/tapahtuma/2026-12-12/kult-live-yllatysten-ilta-stand-up-show-joulukuu/",
+          "url": "https://www.rocks.fi/tapahtumat/combichrist-usa-old-school-electro-set-sirkuit-preiker/",
           "label": "Lisätiedot"
         }
       ],
-      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
+      "source_url": "https://www.rocks.fi/"
     },
     {
-      "venue": "Kulttuuritalo",
-      "date": "2026-12-12",
-      "title": "Arppa – Akustisesti saleissa",
-      "details": "Liput alkaen 34,90€",
+      "venue": "On the Rocks",
+      "date": "2026-12-18",
+      "title": "Club Infektio",
+      "details": "Klubi\novet klo 23:30\nliput ovelta 10 €",
       "links": [
         {
-          "url": "https://kulttuuritalo.fi/tapahtuma/2026-12-12/arppa-akustisesti-saleissa/",
+          "url": "https://www.rocks.fi/tapahtumat/club-infektio/",
           "label": "Lisätiedot"
         }
       ],
-      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
+      "source_url": "https://www.rocks.fi/"
     },
     {
       "venue": "Kulttuuritalo",
@@ -1905,19 +1854,6 @@
     },
     {
       "venue": "Tavastia",
-      "date": "2026-12-12",
-      "title": "Käärijä",
-      "details": "20.00\nOvet\n20.30\nLittle Sis Nora\n21.30\nLoppuunmyyty",
-      "links": [
-        {
-          "url": "https://tavastiaklubi.fi/events/2026-12-12/kaarija/118316/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://tavastiaklubi.fi/"
-    },
-    {
-      "venue": "Tavastia",
       "date": "2026-12-16",
       "title": "Don Johnson Big Band X-mas special 2026",
       "details": "Liput\n30 € / 33 €\n19.00\nOvet\n20.30\nShowtime",
@@ -3010,19 +2946,6 @@
     },
     {
       "venue": "Semifinal",
-      "date": "2026-12-12",
-      "title": "8",
-      "details": "20.00\nOvet\n21.00\nLoppuunmyyty",
-      "links": [
-        {
-          "url": "https://tavastiaklubi.fi/events/2026-12-12/8/123078/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://tavastiaklubi.fi/semifinal/"
-    },
-    {
-      "venue": "Semifinal",
       "date": "2026-12-13",
       "title": "7",
       "details": "18.00\nOvet\n19.00\nLoppuunmyyty",
@@ -3090,7 +3013,7 @@
       "venue": "Semifinal",
       "date": "2026-12-18",
       "title": "2",
-      "details": "Liput\n49,90 €\n20.00\nOvet\n21.00",
+      "details": "20.00\nOvet\n21.00\nLoppuunvarattu",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2026-12-18/2/123084/",
