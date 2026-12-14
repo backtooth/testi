@@ -1,31 +1,6 @@
 {
-  "updated_at": "2026-12-13T08:41:11.325Z",
+  "updated_at": "2026-12-14T03:50:19.641Z",
   "events": [
-    {
-      "venue": "Kuudes Linja",
-      "date": "2026-12-12",
-      "title": "ALKUILLAN KONSERTTI: JESS BY THE LAKE (LEVYJULKKARIT) + POHJOLAN ILMARI (LP-JULKKARIT)",
-      "details": "LIVE: Jess By The Lake (klo 21:15)\nLIVE: Pohjolan Ilmari (klo 20:00)\nEnnakot Tiketistä 20 €, liput ovelta 23 €\n+ security fee 3,90 €\nOvet klo 19",
-      "links": [
-        {
-          "url": "https://www.tiketti.fi/jess-by-the-lake-pohjolan-ilmari-kuudes-linja-helsinki-lippuja/121023",
-          "label": "Liput"
-        },
-        {
-          "url": "https://www.facebook.com/events/1090773363676827/",
-          "label": "FB"
-        }
-      ],
-      "source_url": "https://kuudeslinja.com/"
-    },
-    {
-      "venue": "Kuudes Linja",
-      "date": "2026-12-12",
-      "title": "ALL INCLUSIVE x CLUB NEWERA: R&B NIGHT",
-      "details": "All Inclusive x Club NewEra DJs\nLiput ovelta 12 € (vapaa pääsy ennen klo 23:30)\n+ security fee 3,90 €\nOvet klo 23:15–04:30",
-      "links": [],
-      "source_url": "https://kuudeslinja.com/"
-    },
     {
       "venue": "Kuudes Linja",
       "date": "2026-12-18",
@@ -671,6 +646,58 @@
     },
     {
       "venue": "Kulttuuritalo",
+      "date": "2026-12-08",
+      "title": "Alice – Amazing Circus Show",
+      "details": "Liput alkaen 42,50€",
+      "links": [
+        {
+          "url": "https://kulttuuritalo.fi/tapahtuma/2026-12-08/alice-amazing-circus-show/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
+    },
+    {
+      "venue": "Kulttuuritalo",
+      "date": "2026-12-11",
+      "title": "Black Devils – 30th Anniversary Show",
+      "details": "Liput alkaen 39,90€",
+      "links": [
+        {
+          "url": "https://kulttuuritalo.fi/tapahtuma/2026-12-11/black-devils/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
+    },
+    {
+      "venue": "Kulttuuritalo",
+      "date": "2026-12-12",
+      "title": "KULT: Yllätysten ilta -stand up (Sold Out!)",
+      "details": "Liput alkaen 26,50€",
+      "links": [
+        {
+          "url": "https://kulttuuritalo.fi/tapahtuma/2026-12-12/kult-live-yllatysten-ilta-stand-up-show-joulukuu/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
+    },
+    {
+      "venue": "Kulttuuritalo",
+      "date": "2026-12-12",
+      "title": "Arppa – Akustisesti saleissa",
+      "details": "Liput alkaen 34,90€",
+      "links": [
+        {
+          "url": "https://kulttuuritalo.fi/tapahtuma/2026-12-12/arppa-akustisesti-saleissa/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
+    },
+    {
+      "venue": "Kulttuuritalo",
       "date": "2026-12-15",
       "title": "Sibelius-lukion JouluShow",
       "details": "Liput alkaen 24,60€",
@@ -920,7 +947,7 @@
       "venue": "Kulttuuritalo",
       "date": "2027-01-23",
       "title": "Joutsenlampi – Pjotr Tšaikovski",
-      "details": "Liput alkaen 50,00€",
+      "details": "Liput alkaen 69,90€",
       "links": [
         {
           "url": "https://kulttuuritalo.fi/tapahtuma/2027-01-23/joutsenlampi-pjotr-tsaikovski/",
@@ -971,24 +998,11 @@
     {
       "venue": "Kulttuuritalo",
       "date": "2027-01-30",
-      "title": "Rakkaudella Rauli – Tähtiin kirjoitettu tarina 30.1.2027",
+      "title": "Rakkaudella Rauli – Tähtiin kirjoitettu tarina 30.1.2026",
       "details": "Liput alkaen 45,40€",
       "links": [
         {
           "url": "https://kulttuuritalo.fi/tapahtuma/2027-01-30/rakkaudella-rauli-tahtiin-kirjoitettu-tarina-2/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
-    },
-    {
-      "venue": "Kulttuuritalo",
-      "date": "2027-01-30",
-      "title": "Rakkaudella Rauli – Tähtiin kirjoitettu tarina 30.1.2027 klo 14",
-      "details": "Liput alkaen 43,40€",
-      "links": [
-        {
-          "url": "https://kulttuuritalo.fi/tapahtuma/2027-01-30/rakkaudella-rauli-tahtiin-kirjoitettu-tarina-30-1-2026-klo-14/",
           "label": "Lisätiedot"
         }
       ],
@@ -1282,19 +1296,6 @@
     },
     {
       "venue": "Kulttuuritalo",
-      "date": "2027-03-08",
-      "title": "Daniel Sloss – Bitter (lisäkeikka)",
-      "details": "Liput alkaen 46,24€",
-      "links": [
-        {
-          "url": "https://kulttuuritalo.fi/tapahtuma/2027-03-08/daniel-sloss-bitter-lisakeikka/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
-    },
-    {
-      "venue": "Kulttuuritalo",
       "date": "2027-03-10",
       "title": "MICHAEL STARRING BEN – DIRECT FROM LONDON’S WEST END",
       "details": "Liput alkaen 55,00€",
@@ -1505,7 +1506,7 @@
       "venue": "Kulttuuritalo",
       "date": "2027-04-10",
       "title": "Foil Arms and Hog – Smithereens",
-      "details": "Liput alkaen 44,40€",
+      "details": "Liput alkaen 49,90€",
       "links": [
         {
           "url": "https://kulttuuritalo.fi/tapahtuma/2027-04-10/foil-arms-hog-smithereens/",
@@ -1659,19 +1660,6 @@
     },
     {
       "venue": "Kulttuuritalo",
-      "date": "2027-05-13",
-      "title": "José González (SE)",
-      "details": "Liput alkaen 49,00€",
-      "links": [
-        {
-          "url": "https://kulttuuritalo.fi/tapahtuma/2027-05-13/jose-gonzalez-se/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
-    },
-    {
-      "venue": "Kulttuuritalo",
       "date": "2027-05-18",
       "title": "Pikku Papun Orkesteri & UMO Helsinki Jazz Orchestra",
       "details": "Liput alkaen 16,00€",
@@ -1717,19 +1705,6 @@
       "links": [
         {
           "url": "https://kulttuuritalo.fi/tapahtuma/2027-05-27/kult-goldrust-plays-neil-young-crazy-horse/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
-    },
-    {
-      "venue": "Kulttuuritalo",
-      "date": "2027-05-27",
-      "title": "Iliza Shlesinger – Free Nights and Weekends tour",
-      "details": "Liput alkaen 54,74€",
-      "links": [
-        {
-          "url": "https://kulttuuritalo.fi/tapahtuma/2027-05-27/iliza-shlesinger/",
           "label": "Lisätiedot"
         }
       ],
@@ -1821,19 +1796,6 @@
       "links": [
         {
           "url": "https://kulttuuritalo.fi/tapahtuma/2027-11-22/kanonenfieber-de/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
-    },
-    {
-      "venue": "Kulttuuritalo",
-      "date": "2027-11-30",
-      "title": "The Simon & Garfunkel Story",
-      "details": "Liput alkaen 49,50€",
-      "links": [
-        {
-          "url": "https://kulttuuritalo.fi/tapahtuma/2027-11-30/the-simon-garfunkel-story/",
           "label": "Lisätiedot"
         }
       ],
@@ -2064,7 +2026,7 @@
       "venue": "Tavastia",
       "date": "2027-01-16",
       "title": "good boys - VEACE-levyjulkkarit",
-      "details": "Liput\n27 € / 30 €\n20.00\nOvet",
+      "details": "20.00\nOvet\nLoppuunvarattu",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-01-16/good-boys-veace-levyjulkkarit/122127/",
@@ -2943,19 +2905,6 @@
         }
       ],
       "source_url": "https://tavastiaklubi.fi/"
-    },
-    {
-      "venue": "Semifinal",
-      "date": "2026-12-13",
-      "title": "7",
-      "details": "18.00\nOvet\n19.00\nLoppuunmyyty",
-      "links": [
-        {
-          "url": "https://tavastiaklubi.fi/events/2026-12-13/7/123079/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://tavastiaklubi.fi/semifinal/"
     },
     {
       "venue": "Semifinal",
