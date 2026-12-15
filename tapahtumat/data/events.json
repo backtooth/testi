@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-14T21:02:54.088Z",
+  "updated_at": "2026-12-15T19:37:43.087Z",
   "events": [
     {
       "venue": "Kuudes Linja",
       "date": "2026-12-18",
       "title": "ALKUILLAN KONSERTTI: LUXURY TOYS (LEVYJULKKARIT) + JANN WILDE & THE NEON COMETS",
-      "details": "LIVE: Luxury Toys\nLIVE: Jann Wilde & The Neon Comets\nEnnakot Tiketistä 14 €\n+ security fee 3,90 €\nOvet klo 19",
+      "details": "LIVE: Luxury Toys (klo 21)\nLIVE: Jann Wilde & The Neon Comets (klo 20)\nEnnakot Tiketistä 14 €\n+ security fee 3,90 €\nOvet klo 19",
       "links": [
         {
           "url": "https://www.tiketti.fi/luxury-toys-levyjulkkarit-kuudes-linja-helsinki-lippuja/118661",
@@ -35,7 +35,7 @@
       "venue": "Kuudes Linja",
       "date": "2026-12-19",
       "title": "ALKUILLAN KONSERTTI: T.JARVA & THE DARK PLACE (JULKKARIT & KAHDEN SETIN ERIKOISKEIKKA)",
-      "details": "LIVE: T.Jarva & The Dark Place\nEnnakot Tiketistä 18 €, liput ovelta 22 €\n+ security fee 3,90 €\nOvet klo 19",
+      "details": "LIVE: T.Jarva & The Dark Place (klo 20)\nEnnakot Tiketistä 18 €, liput ovelta 22 €\n+ security fee 3,90 €\nOvet klo 19. Tapahtumassa on väliaika, ensimmäinen setti alkaa klo 20.",
       "links": [
         {
           "url": "https://www.tiketti.fi/t-jarva-the-dark-place-kuudes-linja-helsinki-lippuja/121337",
@@ -84,6 +84,14 @@
           "label": "FB"
         }
       ],
+      "source_url": "https://kuudeslinja.com/"
+    },
+    {
+      "venue": "Kuudes Linja",
+      "date": "2026-12-27",
+      "title": "AFRO SUNDAY",
+      "details": "",
+      "links": [],
       "source_url": "https://kuudeslinja.com/"
     },
     {
@@ -248,7 +256,7 @@
       "venue": "Kuudes Linja",
       "date": "2027-02-19",
       "title": "VOID PRESENTS: SIMULA (UK)",
-      "details": "DJ:t Simula (UK), Tens, Forestmind, Telm & Wilson, Warehouse Kids\nMC Cypha\nVJ KV\nEnnakot Eventualista 17 €, liput ovelta 19 €\n+ security fee 3,90 €\nOvet klo 23:15–04:30",
+      "details": "DJ:t Simula (UK), Tens, Forestmind, Telm & Wilson, Warehouse Kids\nMC Cypha\nVJ KV\nEnnakot Eventualista 17 €, liput ovelta 20 €\n+ security fee 3,90 €\nOvet klo 23:15–04:30",
       "links": [
         {
           "url": "https://www.eventu.al/en/event/11200/finland/helsinki/void-presents-simula-uk",
@@ -368,7 +376,7 @@
       "venue": "Lepakkomies",
       "date": "2026-12-18",
       "title": "Pelko + Pepita Vanni + Akseli Hiltunen & Kanssaloisaktivistit",
-      "details": "Klubi\novet klo 20:00\nliput alakertaan TBA",
+      "details": "Klubi\novet klo 20:00\nliput alakertaan 6-10€",
       "links": [
         {
           "url": "https://www.lepis.fi/tapahtumat/pelko-pepita-vanni-akseli-hiltunen-kanssaloisaktivistit/",
@@ -557,7 +565,7 @@
     {
       "venue": "On the Rocks",
       "date": "2026-12-15",
-      "title": "Muusikoiden pikkujouluspesiaali feat. Törkypojat vol. 2",
+      "title": "Muusikoiden pikkujouluspesiaali feat. Törkypojat vol. 2 –) Tapahtuma siirtyy 26.1.2027",
       "details": "Klubi\novet klo 19:00\nliput alk. 17 € / 20 €",
       "links": [
         {
@@ -1612,6 +1620,19 @@
     },
     {
       "venue": "Kulttuuritalo",
+      "date": "2027-04-24",
+      "title": "KULT: K-X-P",
+      "details": "Liput alkaen 25,00€",
+      "links": [
+        {
+          "url": "https://kulttuuritalo.fi/tapahtuma/2027-04-24/kult-k-x-p/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
+    },
+    {
+      "venue": "Kulttuuritalo",
       "date": "2027-05-01",
       "title": "Ministry (US) Hate To Go – Goodbye Europe 2027 Tour (Sold Out!)",
       "details": "Liput alkaen 38,00€",
@@ -1722,6 +1743,19 @@
       "links": [
         {
           "url": "https://kulttuuritalo.fi/tapahtuma/2027-05-27/iliza-shlesinger/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
+    },
+    {
+      "venue": "Kulttuuritalo",
+      "date": "2027-05-28",
+      "title": "Helsinki Darts Night",
+      "details": "Liput alkaen 30,00€",
+      "links": [
+        {
+          "url": "https://kulttuuritalo.fi/tapahtuma/2027-05-28/helsinki-darts-night/",
           "label": "Lisätiedot"
         }
       ],
@@ -2082,7 +2116,7 @@
       "venue": "Tavastia",
       "date": "2027-01-20",
       "title": "Frank Zappa Memorial Pancake Breakfast",
-      "details": "Liput\n30 € / 32 €\n19.00\nOvet",
+      "details": "Liput\n30 € / 32 €\n19.00\nOvet\n20.00\nShowtime",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-01-20/frank-zappa-memorial-pancake-breakfast/121443/",
@@ -2112,6 +2146,19 @@
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-01-23/pikakassa-kovaa-rasvaa-st-hood/121699/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://tavastiaklubi.fi/"
+    },
+    {
+      "venue": "Tavastia",
+      "date": "2027-01-24",
+      "title": "Leo Jokela 100v.",
+      "details": "Liput\n50 € / 50 €\n18.00\nOvet",
+      "links": [
+        {
+          "url": "https://tavastiaklubi.fi/events/2027-01-24/leo-jokela-100v/122979/",
           "label": "Lisätiedot"
         }
       ],
@@ -2717,6 +2764,19 @@
     },
     {
       "venue": "Tavastia",
+      "date": "2027-05-01",
+      "title": "EINI 50V JUHLAKEIKKA",
+      "details": "Liput\n34 € / 36 €\n19.00\nOvet",
+      "links": [
+        {
+          "url": "https://tavastiaklubi.fi/events/2027-05-01/eini-50v-juhlakeikka/123509/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://tavastiaklubi.fi/"
+    },
+    {
+      "venue": "Tavastia",
       "date": "2027-05-06",
       "title": "Thurston Moore Group (US/UK)",
       "details": "Liput\n48,50 € / 52 €\n19.00\nOvet",
@@ -2888,10 +2948,10 @@
       "venue": "Tavastia",
       "date": "2027-09-17",
       "title": "REAPER FEST 2027",
-      "details": "Liput\n49 €",
+      "details": "pe 17.9.-\nLiput",
       "links": [
         {
-          "url": "https://tavastiaklubi.fi/events/2027-09-17/reaper-fest-2027/119664/",
+          "url": "https://tavastiaklubi.fi/events/2027-09-17/reaper-fest-2027/119662/",
           "label": "Lisätiedot"
         }
       ],
@@ -2901,10 +2961,10 @@
       "venue": "Tavastia",
       "date": "2027-09-17",
       "title": "REAPER FEST 2027",
-      "details": "pe 17.9.-\nLiput",
+      "details": "Liput\n49 €",
       "links": [
         {
-          "url": "https://tavastiaklubi.fi/events/2027-09-17/reaper-fest-2027/119662/",
+          "url": "https://tavastiaklubi.fi/events/2027-09-17/reaper-fest-2027/119664/",
           "label": "Lisätiedot"
         }
       ],
@@ -3277,8 +3337,21 @@
     {
       "venue": "Semifinal",
       "date": "2027-02-27",
+      "title": "MOMO (ikärajaton)",
+      "details": "Liput\n15 € / 17 €\n18.00\nOvet",
+      "links": [
+        {
+          "url": "https://tavastiaklubi.fi/events/2027-02-27/momo-ikarajaton/123470/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://tavastiaklubi.fi/semifinal/"
+    },
+    {
+      "venue": "Semifinal",
+      "date": "2027-02-27",
       "title": "MOMO",
-      "details": "Liput\n15 € / 17 €\n20.00\nOvet",
+      "details": "21.00\nOvet\nLoppuunvarattu",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-02-27/momo/121407/",
