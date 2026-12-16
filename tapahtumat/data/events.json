@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T09:13:04.810Z",
+  "updated_at": "2026-12-16T21:10:58.138Z",
   "events": [
     {
       "venue": "Kuudes Linja",
@@ -248,6 +248,19 @@
         {
           "url": "https://www.facebook.com/events/2303179023793203",
           "label": "FB"
+        }
+      ],
+      "source_url": "https://kuudeslinja.com/"
+    },
+    {
+      "venue": "Kuudes Linja",
+      "date": "2027-02-12",
+      "title": "ALKUILLAN KONSERTTI: SOKAR (LEVYJULKKARIT) + MARIA KALLASTU (EE) + 1LES",
+      "details": "LIVE: Sokar\nLIVE: Maria Kallastu\nLIVE: 1les\nEnnakot Tiketistä 15 €, liput ovelta 17 €\n+ security fee 3,90 €\nOvet klo 19",
+      "links": [
+        {
+          "url": "https://www.tiketti.fi/sokar-levyjulkkarit-maria-kallastu-est-1les-kuudes-linja-lippuja/123412",
+          "label": "Liput"
         }
       ],
       "source_url": "https://kuudeslinja.com/"
@@ -876,7 +889,7 @@
     {
       "venue": "Kulttuuritalo",
       "date": "2027-01-22",
-      "title": "KULT: UNKIND 30 vuotta + Kürøishi",
+      "title": "KULT: Unkind 30 vuotta + Kürøishi",
       "details": "Liput alkaen 25,00€",
       "links": [
         {
@@ -1124,7 +1137,7 @@
       "venue": "Kulttuuritalo",
       "date": "2027-02-14",
       "title": "Arttu Wiskari – Suomi Finland PRKL",
-      "details": "Liput alkaen 39,90€",
+      "details": "Liput alkaen 35,00€",
       "links": [
         {
           "url": "https://kulttuuritalo.fi/tapahtuma/2027-02-14/arttu-wiskari-suomi-finland-prkl/",
@@ -1863,19 +1876,6 @@
     },
     {
       "venue": "Tavastia",
-      "date": "2026-12-16",
-      "title": "Don Johnson Big Band X-mas special 2026",
-      "details": "Liput\n30 € / 33 €\n19.00\nOvet\n20.30\nShowtime",
-      "links": [
-        {
-          "url": "https://tavastiaklubi.fi/events/2026-12-16/don-johnson-big-band-x-mas-special-2026/120573/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://tavastiaklubi.fi/"
-    },
-    {
-      "venue": "Tavastia",
       "date": "2026-12-17",
       "title": "Dumari & Spuget & Blosarit",
       "details": "Liput\n35 € / 36 €\n19.00\nOvet\n20.30",
@@ -1956,7 +1956,7 @@
       "venue": "Tavastia",
       "date": "2026-12-31",
       "title": "Erika Vikman",
-      "details": "Liput\n42 € / 45 €",
+      "details": "Liput\n42 € / 45 €\n20.00\nOvet\n21.30",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2026-12-31/erika-vikman/120581/",
@@ -1982,7 +1982,7 @@
       "venue": "Tavastia",
       "date": "2027-01-02",
       "title": "Red Eleven plays Faith No More feat. Ville Tuomi",
-      "details": "Liput\n28 € / 30 €\n20.00\nOvet",
+      "details": "Liput\n28 € / 30 €\n20.00\nOvet\n21.30\nShowtime",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-01-02/red-eleven-plays-faith-no-more-feat-ville-tuomi/121820/",
@@ -2578,6 +2578,19 @@
     },
     {
       "venue": "Tavastia",
+      "date": "2027-03-24",
+      "title": "Crownshift",
+      "details": "Liput\n28 € / 30 €\n19.00\nOvet",
+      "links": [
+        {
+          "url": "https://tavastiaklubi.fi/events/2027-03-24/crownshift/123480/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://tavastiaklubi.fi/"
+    },
+    {
+      "venue": "Tavastia",
       "date": "2027-03-25",
       "title": "Pesso (Levyjulkkarit)",
       "details": "Liput\n25 € / 27 €\n19.00\nOvet",
@@ -3007,19 +3020,6 @@
     },
     {
       "venue": "Semifinal",
-      "date": "2026-12-16",
-      "title": "4",
-      "details": "19.00\nOvet\n20.00\nLoppuunmyyty",
-      "links": [
-        {
-          "url": "https://tavastiaklubi.fi/events/2026-12-16/4/123082/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://tavastiaklubi.fi/semifinal/"
-    },
-    {
-      "venue": "Semifinal",
       "date": "2026-12-17",
       "title": "3",
       "details": "19.00\nOvet\n20.00\nLoppuunmyyty",
@@ -3267,6 +3267,19 @@
     },
     {
       "venue": "Semifinal",
+      "date": "2027-02-03",
+      "title": "Joka v*tun keskiviikko: Jukka Lindström – Work in progress",
+      "details": "Liput\n15 € / 20 €\n18.00\nOvet\n19.00\nSHOWTIME",
+      "links": [
+        {
+          "url": "https://tavastiaklubi.fi/events/2027-02-03/joka-vtun-keskiviikko-jukka-lindstrom-work-in-progress/123567/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://tavastiaklubi.fi/semifinal/"
+    },
+    {
+      "venue": "Semifinal",
       "date": "2027-02-05",
       "title": "Säilä, Lempi Elo, Krampus Vie!",
       "details": "Liput\n13 € / 15 €\n20.00\nOvet",
@@ -3280,12 +3293,38 @@
     },
     {
       "venue": "Semifinal",
+      "date": "2027-02-10",
+      "title": "Joka v*tun keskiviikko: Tomi Haustola",
+      "details": "Liput\n15 € / 20 €\n18.00\nOvet\n19.00\nSHOWTIME",
+      "links": [
+        {
+          "url": "https://tavastiaklubi.fi/events/2027-02-10/joka-vtun-keskiviikko-tomi-haustola/123569/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://tavastiaklubi.fi/semifinal/"
+    },
+    {
+      "venue": "Semifinal",
       "date": "2027-02-12",
       "title": "Aukusti Koivisto",
       "details": "Liput\n22 € / 24 €\n20.00\nOvet",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-02-12/aukusti-koivisto/121417/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://tavastiaklubi.fi/semifinal/"
+    },
+    {
+      "venue": "Semifinal",
+      "date": "2027-02-17",
+      "title": "Joka v*tun keskiviikko: Köpi Kallio",
+      "details": "Liput\n15 € / 20 €\n18.00\nOvet\n19.00\nSHOWTIME",
+      "links": [
+        {
+          "url": "https://tavastiaklubi.fi/events/2027-02-17/joka-vtun-keskiviikko-kopi-kallio/123572/",
           "label": "Lisätiedot"
         }
       ],
@@ -3319,6 +3358,19 @@
     },
     {
       "venue": "Semifinal",
+      "date": "2027-02-24",
+      "title": "Joka v*tun keskiviikko: Heikki Vilja",
+      "details": "Liput\n15 € / 20 €\n18.00\nOvet\n19.00\nSHOWTIME",
+      "links": [
+        {
+          "url": "https://tavastiaklubi.fi/events/2027-02-24/joka-vtun-keskiviikko-heikki-vilja/123574/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://tavastiaklubi.fi/semifinal/"
+    },
+    {
+      "venue": "Semifinal",
       "date": "2027-02-27",
       "title": "MOMO (ikärajaton)",
       "details": "Liput\n15 € / 17 €\n18.00\nOvet",
@@ -3334,7 +3386,7 @@
       "venue": "Semifinal",
       "date": "2027-02-27",
       "title": "MOMO",
-      "details": "21.00\nOvet\nLoppuunvarattu",
+      "details": "21.00\nOvet\nLoppuunmyyty",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-02-27/momo/121407/",
