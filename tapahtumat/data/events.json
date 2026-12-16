@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T19:37:43.087Z",
+  "updated_at": "2026-12-16T09:13:04.810Z",
   "events": [
     {
       "venue": "Kuudes Linja",
@@ -322,19 +322,6 @@
     },
     {
       "venue": "Lepakkomies",
-      "date": "2026-12-15",
-      "title": "Ei pöllömpi pubivisa by Pöllö & Ode",
-      "details": "Street Bar\novet klo 18:00\nVapaa pääsy!",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/ei-pollompi-pubivisa-by-pollo-ode/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
       "date": "2026-12-16",
       "title": "ALT XMAS: Morimus + Safety Jacket (UK) + Cave Moss",
       "details": "Klubi\novet klo 20:00\nliput alakertaan 5-10€",
@@ -495,6 +482,19 @@
     },
     {
       "venue": "Lepakkomies",
+      "date": "2027-01-06",
+      "title": "Alkuaine + Villit Nautinnot + Miukumauku",
+      "details": "Klubi\novet klo 20:00\nliput alakertaan 5€",
+      "links": [
+        {
+          "url": "https://www.lepis.fi/tapahtumat/alkuaine-villit-nautinnot-miukumauku/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://www.lepis.fi/tapahtumat/"
+    },
+    {
+      "venue": "Lepakkomies",
       "date": "2027-01-08",
       "title": "Pop After Dark: Uhrisavu + Snowed Out + Platronic",
       "details": "Klubi\novet klo 20:00\nliput alakertaan TBA",
@@ -561,23 +561,6 @@
         }
       ],
       "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "On the Rocks",
-      "date": "2026-12-15",
-      "title": "Muusikoiden pikkujouluspesiaali feat. Törkypojat vol. 2 –) Tapahtuma siirtyy 26.1.2027",
-      "details": "Klubi\novet klo 19:00\nliput alk. 17 € / 20 €",
-      "links": [
-        {
-          "url": "https://www.rocks.fi/tapahtumat/muusikoiden-pikkujouluspesiaali-feat-torkypojat-vol-2/",
-          "label": "Lisätiedot"
-        },
-        {
-          "url": "https://www.tiketti.fi/tapahtuma/122599",
-          "label": "Liput"
-        }
-      ],
-      "source_url": "https://www.rocks.fi/"
     },
     {
       "venue": "On the Rocks",
@@ -657,17 +640,17 @@
       "source_url": "https://www.rocks.fi/"
     },
     {
-      "venue": "Kulttuuritalo",
-      "date": "2026-12-15",
-      "title": "Sibelius-lukion JouluShow",
-      "details": "Liput alkaen 24,60€",
+      "venue": "On the Rocks",
+      "date": "2026-12-19",
+      "title": "Öisin on kivempaa: DJ Mortti & DJ Villæriste",
+      "details": "Klubi\novet klo 23:00\nliput ovelta 7 €",
       "links": [
         {
-          "url": "https://kulttuuritalo.fi/tapahtuma/2026-12-15/sibelius-lukion-joulushow-3/",
+          "url": "https://www.rocks.fi/tapahtumat/oisin-on-kivempaa-dj-mortti-dj-villaeriste/",
           "label": "Lisätiedot"
         }
       ],
-      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
+      "source_url": "https://www.rocks.fi/"
     },
     {
       "venue": "Kulttuuritalo",
@@ -2545,7 +2528,7 @@
       "venue": "Tavastia",
       "date": "2027-03-17",
       "title": "Erin Kinsey (USA)",
-      "details": "Lipunmyynti käynnistyy 16.12. klo 11.00\n19.00\nOvet",
+      "details": "Liput\n29,90 € / 33 €\n19.00\nOvet",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-03-17/erin-kinsey-usa/123306/",
@@ -3024,19 +3007,6 @@
     },
     {
       "venue": "Semifinal",
-      "date": "2026-12-15",
-      "title": "5",
-      "details": "19.00\nOvet\n20.00\nLoppuunmyyty",
-      "links": [
-        {
-          "url": "https://tavastiaklubi.fi/events/2026-12-15/5/123081/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://tavastiaklubi.fi/semifinal/"
-    },
-    {
-      "venue": "Semifinal",
       "date": "2026-12-16",
       "title": "4",
       "details": "19.00\nOvet\n20.00\nLoppuunmyyty",
@@ -3316,6 +3286,19 @@
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-02-12/aukusti-koivisto/121417/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://tavastiaklubi.fi/semifinal/"
+    },
+    {
+      "venue": "Semifinal",
+      "date": "2027-02-19",
+      "title": "LOWHILL (Levyjulkkarit), In Thorns",
+      "details": "Liput\n15 € / 17 €\n20.00\nOvet",
+      "links": [
+        {
+          "url": "https://tavastiaklubi.fi/events/2027-02-19/lowhill-levyjulkkarit-in-thorns/123479/",
           "label": "Lisätiedot"
         }
       ],
