@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T21:10:58.138Z",
+  "updated_at": "2026-12-17T06:01:48.452Z",
   "events": [
     {
       "venue": "Kuudes Linja",
@@ -334,336 +334,17 @@
       "source_url": "https://kuudeslinja.com/"
     },
     {
-      "venue": "Lepakkomies",
-      "date": "2026-12-16",
-      "title": "ALT XMAS: Morimus + Safety Jacket (UK) + Cave Moss",
-      "details": "Klubi\novet klo 20:00\nliput alakertaan 5-10€",
+      "venue": "Kulttuuritalo",
+      "date": "2026-12-15",
+      "title": "Sibelius-lukion JouluShow",
+      "details": "Liput alkaen 24,60€",
       "links": [
         {
-          "url": "https://www.lepis.fi/tapahtumat/alt-xmas-morimus-safety-jacket-uk-cave-moss/",
+          "url": "https://kulttuuritalo.fi/tapahtuma/2026-12-15/sibelius-lukion-joulushow-3/",
           "label": "Lisätiedot"
         }
       ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2026-12-17",
-      "title": "Blue Bear Records, Stiletti & Xonoring – BLUE XMAS -PIKKUJOULUT",
-      "details": "Klubi\novet klo 20:00\nliput alakertaan 15€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/blue-bear-records-stiletti-xonoring-blue-xmas-pikkujoulut/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2026-12-17",
-      "title": "Karaokeluola klubi pop-up",
-      "details": "Klubi\novet klo 23:30\nliput alakertaan 3",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/karaokeluola-klubi-pop-up/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2026-12-18",
-      "title": "Pelko + Pepita Vanni + Akseli Hiltunen & Kanssaloisaktivistit",
-      "details": "Klubi\novet klo 20:00\nliput alakertaan 6-10€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/pelko-pepita-vanni-akseli-hiltunen-kanssaloisaktivistit/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2026-12-18",
-      "title": "Neonya!! Party",
-      "details": "Klubi\novet klo 00:00\nliput alk. 15€/17€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/neonya-party/",
-          "label": "Lisätiedot"
-        },
-        {
-          "url": "https://www.tiketti.fi/neonya-party-lepakkomies-helsinki-lippuja/122553",
-          "label": "Liput"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2026-12-19",
-      "title": "L’Appel du Vide Presents: MNGLXMPLR + Der Bürokrat + Lola Kumtus + L’Appel du Vide DJ’s",
-      "details": "Klubi\novet klo 20:00\nliput alakertaan 15-20€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/lappel-du-vide-presents-mnglxmplr-der-burokrat-lola-kumtus-lappel-du-vide-djs/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2026-12-26",
-      "title": "VITUN ISO ROTSI",
-      "details": "Klubi\novet klo 20:00\nliput alakertaan 16€/20€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/vitun-iso-rotsi/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2026-12-26",
-      "title": "LEPISKELMÄ – TAPSAN TANSSIT",
-      "details": "Klubi\novet klo 23:00\nliput alakertaan 3€ sis. eteispalvelumaksu",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/lepiskelma-tapsan-tanssit/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2026-12-30",
-      "title": "Back to Plan A – Benefit Show: Naakka + Aus Tears + Ewiges Feuer",
-      "details": "Klubi\novet klo 20:00\nliput alakertaan 10€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/back-to-plan-a-benefit-show-naakka-aus-tears-ewiges-feuer/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2026-12-31",
-      "title": "HEMMA RECORDS x LEPIS – UUSIVUOSI",
-      "details": "Klubi\novet klo 19:00\nliput alakertaan 10-15€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/hemma-records-x-lepis-uusivuosi/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2027-01-01",
-      "title": "BLOODSTAINED METAL BATFEST – FRIDAY",
-      "details": "Klubi\novet klo 20:00\nliput alakertaan 20-40€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/bloodstained-metal-batfest-friday/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2027-01-02",
-      "title": "BLOODSTAINED METAL BATFEST – SATURDAY",
-      "details": "Klubi\novet klo 19:00\nliput alakertaan 20-40€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/bloodstained-metal-batfest-saturday/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2027-01-06",
-      "title": "Alkuaine + Villit Nautinnot + Miukumauku",
-      "details": "Klubi\novet klo 20:00\nliput alakertaan 5€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/alkuaine-villit-nautinnot-miukumauku/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2027-01-08",
-      "title": "Pop After Dark: Uhrisavu + Snowed Out + Platronic",
-      "details": "Klubi\novet klo 20:00\nliput alakertaan TBA",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/pop-after-dark-uhrisavu-snowed-out-platronic/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2027-01-08",
-      "title": "STEREOVIZIJA",
-      "details": "Klubi\novet klo 00:00\nliput alakertaan 3€ sis. eteispalvelumaksu",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/stereovizija/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2027-01-09",
-      "title": "BISA + Irrational Cause + Admire the Grim",
-      "details": "Klubi\novet klo 20:00\nliput alk. 12€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/bisa-irrational-cause-admire-the-grim/",
-          "label": "Lisätiedot"
-        },
-        {
-          "url": "https://www.tiketti.fi/bisa-irrational-cause-admire-the-grim-lepakkomies-helsinki-lippuja/118712",
-          "label": "Liput"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2027-01-14",
-      "title": "Tynnyri (Levyjulkkarit) + Angry Adults + Primitive Future",
-      "details": "Klubi\novet klo 20:00\nliput alakertaan 8€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/tynnyri-levyjulkkarit-angry-adults-primitive-future/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2027-01-15",
-      "title": "Pois alta!: Kolaus + Jumalvauhti + Gag Reflex",
-      "details": "Klubi\novet klo 20:00\nliput alakertaan 8-12€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/pois-alta-kolaus-jumalvauhti-gag-reflex/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "On the Rocks",
-      "date": "2026-12-16",
-      "title": "Plusminuszero, Delfoi Road",
-      "details": "Klubi\novet klo 19:00\nliput alk. 13 € / 16 €",
-      "links": [
-        {
-          "url": "https://www.rocks.fi/tapahtumat/plusminuszero-delfoi-road/",
-          "label": "Lisätiedot"
-        },
-        {
-          "url": "https://www.tiketti.fi/tapahtuma/121975",
-          "label": "Liput"
-        }
-      ],
-      "source_url": "https://www.rocks.fi/"
-    },
-    {
-      "venue": "On the Rocks",
-      "date": "2026-12-17",
-      "title": "Marko Haavisto & Poutahaukat",
-      "details": "Klubi\novet klo 19:00\nliput alk. 25 € / 28 €",
-      "links": [
-        {
-          "url": "https://www.rocks.fi/tapahtumat/marko-haavisto-poutahaukat/",
-          "label": "Lisätiedot"
-        },
-        {
-          "url": "https://www.tiketti.fi/tapahtuma/121813",
-          "label": "Liput"
-        }
-      ],
-      "source_url": "https://www.rocks.fi/"
-    },
-    {
-      "venue": "On the Rocks",
-      "date": "2026-12-18",
-      "title": "Combichrist (USA): Old School Electro Set, Sirkuit Preiker",
-      "details": "Klubi\novet klo 20:00\nLoppuunmyyty",
-      "links": [
-        {
-          "url": "https://www.rocks.fi/tapahtumat/combichrist-usa-old-school-electro-set-sirkuit-preiker/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.rocks.fi/"
-    },
-    {
-      "venue": "On the Rocks",
-      "date": "2026-12-18",
-      "title": "Club Infektio",
-      "details": "Klubi\novet klo 23:30\nliput ovelta 10 €",
-      "links": [
-        {
-          "url": "https://www.rocks.fi/tapahtumat/club-infektio/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.rocks.fi/"
-    },
-    {
-      "venue": "On the Rocks",
-      "date": "2026-12-19",
-      "title": "Lemonator, Ben’s Diapers",
-      "details": "Klubi\novet klo 20:00\nliput alk. 30 € / 33 €",
-      "links": [
-        {
-          "url": "https://www.rocks.fi/tapahtumat/lemonator-bens-diapers/",
-          "label": "Lisätiedot"
-        },
-        {
-          "url": "https://www.tiketti.fi/tapahtuma/122079",
-          "label": "Liput"
-        }
-      ],
-      "source_url": "https://www.rocks.fi/"
-    },
-    {
-      "venue": "On the Rocks",
-      "date": "2026-12-19",
-      "title": "Öisin on kivempaa: DJ Mortti & DJ Villæriste",
-      "details": "Klubi\novet klo 23:00\nliput ovelta 7 €",
-      "links": [
-        {
-          "url": "https://www.rocks.fi/tapahtumat/oisin-on-kivempaa-dj-mortti-dj-villaeriste/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.rocks.fi/"
+      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
     },
     {
       "venue": "Kulttuuritalo",
@@ -889,7 +570,7 @@
     {
       "venue": "Kulttuuritalo",
       "date": "2027-01-22",
-      "title": "KULT: Unkind 30 vuotta + Kürøishi",
+      "title": "KULT: UNKIND 30 vuotta + Kürøishi",
       "details": "Liput alkaen 25,00€",
       "links": [
         {
@@ -1137,7 +818,7 @@
       "venue": "Kulttuuritalo",
       "date": "2027-02-14",
       "title": "Arttu Wiskari – Suomi Finland PRKL",
-      "details": "Liput alkaen 35,00€",
+      "details": "Liput alkaen 39,90€",
       "links": [
         {
           "url": "https://kulttuuritalo.fi/tapahtuma/2027-02-14/arttu-wiskari-suomi-finland-prkl/",
@@ -1447,19 +1128,6 @@
     },
     {
       "venue": "Kulttuuritalo",
-      "date": "2027-04-02",
-      "title": "KULT: Hopeasiivet (levyjulkkarit)",
-      "details": "Liput alkaen 22,00€",
-      "links": [
-        {
-          "url": "https://kulttuuritalo.fi/tapahtuma/2027-04-02/kult-hopeasiivet-levyjulkkarit/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
-    },
-    {
-      "venue": "Kulttuuritalo",
       "date": "2027-04-03",
       "title": "KULT: Emilia Sisco – Three Little Words: Album Pre-Release Tour",
       "details": "Liput alkaen 27,50€",
@@ -1616,19 +1284,6 @@
     },
     {
       "venue": "Kulttuuritalo",
-      "date": "2027-04-24",
-      "title": "KULT: K-X-P",
-      "details": "Liput alkaen 25,00€",
-      "links": [
-        {
-          "url": "https://kulttuuritalo.fi/tapahtuma/2027-04-24/kult-k-x-p/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
-    },
-    {
-      "venue": "Kulttuuritalo",
       "date": "2027-05-01",
       "title": "Ministry (US) Hate To Go – Goodbye Europe 2027 Tour (Sold Out!)",
       "details": "Liput alkaen 38,00€",
@@ -1739,19 +1394,6 @@
       "links": [
         {
           "url": "https://kulttuuritalo.fi/tapahtuma/2027-05-27/iliza-shlesinger/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
-    },
-    {
-      "venue": "Kulttuuritalo",
-      "date": "2027-05-28",
-      "title": "Helsinki Darts Night",
-      "details": "Liput alkaen 30,00€",
-      "links": [
-        {
-          "url": "https://kulttuuritalo.fi/tapahtuma/2027-05-28/helsinki-darts-night/",
           "label": "Lisätiedot"
         }
       ],
