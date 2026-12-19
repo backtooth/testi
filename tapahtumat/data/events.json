@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T20:35:38.822Z",
+  "updated_at": "2026-12-19T05:24:02.949Z",
   "events": [
     {
       "venue": "Kuudes Linja",
@@ -691,19 +691,6 @@
         }
       ],
       "source_url": "https://www.rocks.fi/"
-    },
-    {
-      "venue": "Kulttuuritalo",
-      "date": "2026-12-18",
-      "title": "Maija Vilkkumaa – Karaoke-queen",
-      "details": "Liput alkaen 44,90€",
-      "links": [
-        {
-          "url": "https://kulttuuritalo.fi/tapahtuma/2026-12-18/maija-vilkkumaa-karaoke-queen/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
     },
     {
       "venue": "Kulttuuritalo",
@@ -1851,6 +1838,19 @@
     },
     {
       "venue": "Kulttuuritalo",
+      "date": "2027-10-06",
+      "title": "Paul Carrack (UK) – In Concert",
+      "details": "Liput alkaen 64,90€",
+      "links": [
+        {
+          "url": "https://kulttuuritalo.fi/tapahtuma/2027-10-06/paul-carrack-uk-in-concert/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
+    },
+    {
+      "venue": "Kulttuuritalo",
       "date": "2027-10-11",
       "title": "HAEVN (NL) – ANIMA Tour 2027",
       "details": "Liput alkaen 44,90€",
@@ -1913,19 +1913,6 @@
         }
       ],
       "source_url": "https://kulttuuritalo.fi/tapahtumat/"
-    },
-    {
-      "venue": "Tavastia",
-      "date": "2026-12-18",
-      "title": "Von Hertzen Brothers - Rarities 25th Anniversary Tour",
-      "details": "20.00\nOvet\n21.30\nVon Hertzen Brothers\nLoppuunmyyty",
-      "links": [
-        {
-          "url": "https://tavastiaklubi.fi/events/2026-12-18/von-hertzen-brothers-rarities-25th-anniversary-tour/120425/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://tavastiaklubi.fi/"
     },
     {
       "venue": "Tavastia",
@@ -3044,19 +3031,6 @@
         }
       ],
       "source_url": "https://tavastiaklubi.fi/"
-    },
-    {
-      "venue": "Semifinal",
-      "date": "2026-12-18",
-      "title": "2",
-      "details": "20.00\nOvet\n21.00\nLoppuunmyyty",
-      "links": [
-        {
-          "url": "https://tavastiaklubi.fi/events/2026-12-18/2/123084/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://tavastiaklubi.fi/semifinal/"
     },
     {
       "venue": "Semifinal",
