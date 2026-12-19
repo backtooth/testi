@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T19:52:21.131Z",
+  "updated_at": "2026-12-19T23:08:34.416Z",
   "events": [
     {
       "venue": "Kuudes Linja",
@@ -664,6 +664,19 @@
     },
     {
       "venue": "Kulttuuritalo",
+      "date": "2026-12-18",
+      "title": "Maija Vilkkumaa – Karaoke-queen",
+      "details": "Liput alkaen 44,90€",
+      "links": [
+        {
+          "url": "https://kulttuuritalo.fi/tapahtuma/2026-12-18/maija-vilkkumaa-karaoke-queen/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
+    },
+    {
+      "venue": "Kulttuuritalo",
       "date": "2026-12-19",
       "title": "Antti Autio – Haahuillen",
       "details": "Liput alkaen 34,90€",
@@ -1171,19 +1184,6 @@
     },
     {
       "venue": "Kulttuuritalo",
-      "date": "2027-03-05",
-      "title": "KULT: Tuomari Nurmio",
-      "details": "Liput alkaen 39,10€",
-      "links": [
-        {
-          "url": "https://kulttuuritalo.fi/tapahtuma/2027-03-05/kult-tuomari-nurmio/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
-    },
-    {
-      "venue": "Kulttuuritalo",
       "date": "2027-03-06",
       "title": "Saxon (GB) – Gods of Thunder Tour",
       "details": "Liput alkaen 35,00€",
@@ -1476,19 +1476,6 @@
       "links": [
         {
           "url": "https://kulttuuritalo.fi/tapahtuma/2027-04-17/maustetytot-mt-unplugged/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
-    },
-    {
-      "venue": "Kulttuuritalo",
-      "date": "2027-04-17",
-      "title": "KULT: Suistamon Sähkö",
-      "details": "Liput alkaen 26,00€",
-      "links": [
-        {
-          "url": "https://kulttuuritalo.fi/tapahtuma/2027-04-17/kult-suistamon-sahko/",
           "label": "Lisätiedot"
         }
       ],
@@ -1808,19 +1795,6 @@
     },
     {
       "venue": "Kulttuuritalo",
-      "date": "2027-10-06",
-      "title": "Paul Carrack (UK) – In Concert",
-      "details": "Liput alkaen 64,90€",
-      "links": [
-        {
-          "url": "https://kulttuuritalo.fi/tapahtuma/2027-10-06/paul-carrack-uk-in-concert/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
-    },
-    {
-      "venue": "Kulttuuritalo",
       "date": "2027-10-11",
       "title": "HAEVN (NL) – ANIMA Tour 2027",
       "details": "Liput alkaen 44,90€",
@@ -1883,19 +1857,6 @@
         }
       ],
       "source_url": "https://kulttuuritalo.fi/tapahtumat/"
-    },
-    {
-      "venue": "Tavastia",
-      "date": "2026-12-19",
-      "title": "Arttu Wiskari",
-      "details": "Liput\n34 € / 36 €\n20.00\nOvet\n21.30",
-      "links": [
-        {
-          "url": "https://tavastiaklubi.fi/events/2026-12-19/arttu-wiskari/120783/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://tavastiaklubi.fi/"
     },
     {
       "venue": "Tavastia",
@@ -3014,19 +2975,6 @@
         }
       ],
       "source_url": "https://tavastiaklubi.fi/"
-    },
-    {
-      "venue": "Semifinal",
-      "date": "2026-12-19",
-      "title": "1",
-      "details": "20.00\nOvet\n21.00\nLoppuunmyyty",
-      "links": [
-        {
-          "url": "https://tavastiaklubi.fi/events/2026-12-19/1/123085/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://tavastiaklubi.fi/semifinal/"
     },
     {
       "venue": "Semifinal",
