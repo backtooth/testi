@@ -1,36 +1,6 @@
 {
-  "updated_at": "2026-12-19T05:24:02.949Z",
+  "updated_at": "2026-12-19T19:52:21.131Z",
   "events": [
-    {
-      "venue": "Kuudes Linja",
-      "date": "2026-12-18",
-      "title": "ALKUILLAN KONSERTTI: LUXURY TOYS (LEVYJULKKARIT) + JANN WILDE & THE NEON COMETS",
-      "details": "LIVE: Luxury Toys (klo 21)\nLIVE: Jann Wilde & The Neon Comets (klo 20)\nEnnakot Tiketistä 14 €\n+ security fee 3,90 €\nOvet klo 19",
-      "links": [
-        {
-          "url": "https://www.tiketti.fi/luxury-toys-levyjulkkarit-kuudes-linja-helsinki-lippuja/118661",
-          "label": "Liput"
-        },
-        {
-          "url": "https://www.facebook.com/events/1093342186640527/",
-          "label": "FB"
-        }
-      ],
-      "source_url": "https://kuudeslinja.com/"
-    },
-    {
-      "venue": "Kuudes Linja",
-      "date": "2026-12-18",
-      "title": "TATSKATYTÖT: WHAT HAPPENS HERE CLUB 2.0",
-      "details": "LIVE: Sini Emili\nDJ: M-Baby (Hot Girl Club)\nEnnakot Eventualista 8 €, liput ovelta 13 € (vapaa pääsy ennen klo 23:30). Ennakkolipulla jonon ohi klo 01:een asti.\n+ security fee 3,90 €\nOvet klo 23:15–04:30",
-      "links": [
-        {
-          "url": "https://www.eventu.al/en/event/9355/finland/helsinki/tatskatytot",
-          "label": "Liput"
-        }
-      ],
-      "source_url": "https://kuudeslinja.com/"
-    },
     {
       "venue": "Kuudes Linja",
       "date": "2026-12-19",
@@ -362,49 +332,6 @@
     },
     {
       "venue": "Lepakkomies",
-      "date": "2026-12-17",
-      "title": "Karaokeluola klubi pop-up",
-      "details": "Klubi\novet klo 23:30\nliput alakertaan 3",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/karaokeluola-klubi-pop-up/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2026-12-18",
-      "title": "Pelko + Pepita Vanni + Akseli Hiltunen & Kanssaloisaktivistit",
-      "details": "Klubi\novet klo 20:00\nliput alakertaan 6-10€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/pelko-pepita-vanni-akseli-hiltunen-kanssaloisaktivistit/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2026-12-18",
-      "title": "Neonya!! Party",
-      "details": "Klubi\novet klo 00:00\nliput alk. 15€/17€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/neonya-party/",
-          "label": "Lisätiedot"
-        },
-        {
-          "url": "https://www.tiketti.fi/neonya-party-lepakkomies-helsinki-lippuja/122553",
-          "label": "Liput"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
       "date": "2026-12-19",
       "title": "L’Appel du Vide Presents: MNGLXMPLR + Der Bürokrat + Lola Kumtus + L’Appel du Vide DJ’s",
       "details": "Klubi\novet klo 20:00\nliput alakertaan 15-20€",
@@ -607,30 +534,43 @@
       "source_url": "https://www.lepis.fi/tapahtumat/"
     },
     {
-      "venue": "On the Rocks",
-      "date": "2026-12-18",
-      "title": "Combichrist (USA): Old School Electro Set, Sirkuit Preiker",
-      "details": "Klubi\novet klo 20:00\nLoppuunmyyty",
+      "venue": "Lepakkomies",
+      "date": "2027-01-22",
+      "title": "Nordic Metal Exchange: Prestige + Sgt. Slime + Torp + Bloodblind",
+      "details": "Klubi\novet klo 20:00\nliput alakertaan 12€",
       "links": [
         {
-          "url": "https://www.rocks.fi/tapahtumat/combichrist-usa-old-school-electro-set-sirkuit-preiker/",
+          "url": "https://www.lepis.fi/tapahtumat/nordic-metal-exchange-prestige-sgt-slime-torp-bloodblind/",
           "label": "Lisätiedot"
         }
       ],
-      "source_url": "https://www.rocks.fi/"
+      "source_url": "https://www.lepis.fi/tapahtumat/"
     },
     {
-      "venue": "On the Rocks",
-      "date": "2026-12-18",
-      "title": "Club Infektio",
-      "details": "Klubi\novet klo 23:30\nliput ovelta 10 €",
+      "venue": "Lepakkomies",
+      "date": "2027-01-23",
+      "title": "FFWD – Hardstyle Club",
+      "details": "Klubi\novet klo 00:00\nliput alakertaan 12€",
       "links": [
         {
-          "url": "https://www.rocks.fi/tapahtumat/club-infektio/",
+          "url": "https://www.lepis.fi/tapahtumat/ffwd-hardstyle-club/",
           "label": "Lisätiedot"
         }
       ],
-      "source_url": "https://www.rocks.fi/"
+      "source_url": "https://www.lepis.fi/tapahtumat/"
+    },
+    {
+      "venue": "Lepakkomies",
+      "date": "2027-01-28",
+      "title": "Cast to Wolves + Soul Gutter + Off the Grid + Mörv",
+      "details": "Klubi\novet klo 20:00\nliput alakertaan 6-10€",
+      "links": [
+        {
+          "url": "https://www.lepis.fi/tapahtumat/cast-to-wolves-soul-gutter-off-the-grid-morv/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://www.lepis.fi/tapahtumat/"
     },
     {
       "venue": "On the Rocks",
@@ -687,6 +627,36 @@
       "links": [
         {
           "url": "https://www.rocks.fi/tapahtumat/tapsantanssit-indie-rock-pop-klubi-djs-anttipiootti-taikaiiro/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://www.rocks.fi/"
+    },
+    {
+      "venue": "On the Rocks",
+      "date": "2026-12-31",
+      "title": "New Year’s Eve with Shiraz Lane & special guest Kormus",
+      "details": "Klubi\novet klo 21:00\nliput alk. 25 € / 28 €",
+      "links": [
+        {
+          "url": "https://www.rocks.fi/tapahtumat/new-years-eve-with-shiraz-lane-special-guest-kormus/",
+          "label": "Lisätiedot"
+        },
+        {
+          "url": "https://www.tiketti.fi/tapahtuma/121098",
+          "label": "Liput"
+        }
+      ],
+      "source_url": "https://www.rocks.fi/"
+    },
+    {
+      "venue": "On the Rocks",
+      "date": "2026-12-31",
+      "title": "New Year Super Banger Disco! DJ John Curtain & friends",
+      "details": "Klubi\novet klo 23:45\nliput ovelta 7 €",
+      "links": [
+        {
+          "url": "https://www.rocks.fi/tapahtumat/new-year-super-banger-disco-dj-john-curtain-friends/",
           "label": "Lisätiedot"
         }
       ],
@@ -2910,6 +2880,19 @@
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-06-12/wolf-parade-can/122299/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://tavastiaklubi.fi/"
+    },
+    {
+      "venue": "Tavastia",
+      "date": "2027-06-23",
+      "title": "Op:l Bastards",
+      "details": "Liput\n29 € / 32 €\n19.00\nOvet",
+      "links": [
+        {
+          "url": "https://tavastiaklubi.fi/events/2027-06-23/opl-bastards/123616/",
           "label": "Lisätiedot"
         }
       ],
