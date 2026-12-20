@@ -1,36 +1,6 @@
 {
-  "updated_at": "2026-12-19T23:08:34.416Z",
+  "updated_at": "2026-12-20T20:08:49.232Z",
   "events": [
-    {
-      "venue": "Kuudes Linja",
-      "date": "2026-12-19",
-      "title": "ALKUILLAN KONSERTTI: T.JARVA & THE DARK PLACE (JULKKARIT & KAHDEN SETIN ERIKOISKEIKKA)",
-      "details": "LIVE: T.Jarva & The Dark Place (klo 20)\nEnnakot Tiketistä 18 €, liput ovelta 22 €\n+ security fee 3,90 €\nOvet klo 19. Tapahtumassa on väliaika, ensimmäinen setti alkaa klo 20.",
-      "links": [
-        {
-          "url": "https://www.tiketti.fi/t-jarva-the-dark-place-kuudes-linja-helsinki-lippuja/121337",
-          "label": "Liput"
-        },
-        {
-          "url": "https://www.facebook.com/events/1989619468380964/",
-          "label": "FB"
-        }
-      ],
-      "source_url": "https://kuudeslinja.com/"
-    },
-    {
-      "venue": "Kuudes Linja",
-      "date": "2026-12-19",
-      "title": "LADI",
-      "details": "Lauantaidisko DJs\nLiput 12 € (vapaa pääsy ennen klo 23:30)\n+ security fee 3,90 €\nOvet klo 23:15–04:30",
-      "links": [
-        {
-          "url": "https://www.facebook.com/events/2704996089915971/",
-          "label": "FB"
-        }
-      ],
-      "source_url": "https://kuudeslinja.com/"
-    },
     {
       "venue": "Kuudes Linja",
       "date": "2026-12-20",
@@ -332,19 +302,6 @@
     },
     {
       "venue": "Lepakkomies",
-      "date": "2026-12-19",
-      "title": "L’Appel du Vide Presents: MNGLXMPLR + Der Bürokrat + Lola Kumtus + L’Appel du Vide DJ’s",
-      "details": "Klubi\novet klo 20:00\nliput alakertaan 15-20€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/lappel-du-vide-presents-mnglxmplr-der-burokrat-lola-kumtus-lappel-du-vide-djs/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
       "date": "2026-12-26",
       "title": "VITUN ISO ROTSI",
       "details": "Klubi\novet klo 20:00\nliput alakertaan 16€/20€",
@@ -573,34 +530,17 @@
       "source_url": "https://www.lepis.fi/tapahtumat/"
     },
     {
-      "venue": "On the Rocks",
-      "date": "2026-12-19",
-      "title": "Lemonator, Ben’s Diapers",
-      "details": "Klubi\novet klo 20:00\nliput alk. 30 € / 33 €",
+      "venue": "Lepakkomies",
+      "date": "2027-01-29",
+      "title": "20 Years of Pushing the Button: Bolt + Another One Dead + Check Hook",
+      "details": "Klubi\novet klo 19:00\nliput alakertaan 10€",
       "links": [
         {
-          "url": "https://www.rocks.fi/tapahtumat/lemonator-bens-diapers/",
-          "label": "Lisätiedot"
-        },
-        {
-          "url": "https://www.tiketti.fi/tapahtuma/122079",
-          "label": "Liput"
-        }
-      ],
-      "source_url": "https://www.rocks.fi/"
-    },
-    {
-      "venue": "On the Rocks",
-      "date": "2026-12-19",
-      "title": "Öisin on kivempaa: DJ Mortti & DJ Villæriste",
-      "details": "Klubi\novet klo 23:00\nliput ovelta 7 €",
-      "links": [
-        {
-          "url": "https://www.rocks.fi/tapahtumat/oisin-on-kivempaa-dj-mortti-dj-villaeriste/",
+          "url": "https://www.lepis.fi/tapahtumat/20-years-of-pushing-the-button-bolt-another-one-dead-check-hook/",
           "label": "Lisätiedot"
         }
       ],
-      "source_url": "https://www.rocks.fi/"
+      "source_url": "https://www.lepis.fi/tapahtumat/"
     },
     {
       "venue": "On the Rocks",
@@ -663,43 +603,34 @@
       "source_url": "https://www.rocks.fi/"
     },
     {
-      "venue": "Kulttuuritalo",
-      "date": "2026-12-18",
-      "title": "Maija Vilkkumaa – Karaoke-queen",
-      "details": "Liput alkaen 44,90€",
+      "venue": "On the Rocks",
+      "date": "2027-01-01",
+      "title": "Krypta, Hauta Wizard",
+      "details": "Klubi\novet klo 20:00\nliput alk. 16 € / 19 €",
       "links": [
         {
-          "url": "https://kulttuuritalo.fi/tapahtuma/2026-12-18/maija-vilkkumaa-karaoke-queen/",
+          "url": "https://www.rocks.fi/tapahtumat/krypta-hauta-wizard/",
           "label": "Lisätiedot"
+        },
+        {
+          "url": "https://www.tiketti.fi/tapahtuma/122796",
+          "label": "Liput"
         }
       ],
-      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
+      "source_url": "https://www.rocks.fi/"
     },
     {
-      "venue": "Kulttuuritalo",
-      "date": "2026-12-19",
-      "title": "Antti Autio – Haahuillen",
-      "details": "Liput alkaen 34,90€",
+      "venue": "On the Rocks",
+      "date": "2027-01-01",
+      "title": "Club Anvil – New Year’s Day Edition",
+      "details": "Klubi\novet klo 23:00\nliput ovelta 7 €",
       "links": [
         {
-          "url": "https://kulttuuritalo.fi/tapahtuma/2026-12-19/antti-autio-haahuillen/",
+          "url": "https://www.rocks.fi/tapahtumat/club-anvil-new-years-day-edition/",
           "label": "Lisätiedot"
         }
       ],
-      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
-    },
-    {
-      "venue": "Kulttuuritalo",
-      "date": "2026-12-19",
-      "title": "KULT: Under the Mistle Tease 2026 – Burleskikabaree",
-      "details": "Liput alkaen 36,00€",
-      "links": [
-        {
-          "url": "https://kulttuuritalo.fi/tapahtuma/2026-12-19/kult-under-the-mistle-tease-2026/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
+      "source_url": "https://www.rocks.fi/"
     },
     {
       "venue": "Kulttuuritalo",
@@ -1184,6 +1115,19 @@
     },
     {
       "venue": "Kulttuuritalo",
+      "date": "2027-03-05",
+      "title": "KULT: Tuomari Nurmio",
+      "details": "Liput alkaen 39,10€",
+      "links": [
+        {
+          "url": "https://kulttuuritalo.fi/tapahtuma/2027-03-05/kult-tuomari-nurmio/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
+    },
+    {
+      "venue": "Kulttuuritalo",
       "date": "2027-03-06",
       "title": "Saxon (GB) – Gods of Thunder Tour",
       "details": "Liput alkaen 35,00€",
@@ -1476,6 +1420,19 @@
       "links": [
         {
           "url": "https://kulttuuritalo.fi/tapahtuma/2027-04-17/maustetytot-mt-unplugged/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
+    },
+    {
+      "venue": "Kulttuuritalo",
+      "date": "2027-04-17",
+      "title": "KULT: Suistamon Sähkö",
+      "details": "Liput alkaen 26,00€",
+      "links": [
+        {
+          "url": "https://kulttuuritalo.fi/tapahtuma/2027-04-17/kult-suistamon-sahko/",
           "label": "Lisätiedot"
         }
       ],
@@ -1788,6 +1745,19 @@
       "links": [
         {
           "url": "https://kulttuuritalo.fi/tapahtuma/2027-10-01/suvi-terasniska-rikki-mutta-riittava-juhlakiertue/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
+    },
+    {
+      "venue": "Kulttuuritalo",
+      "date": "2027-10-06",
+      "title": "Paul Carrack (UK) – In Concert",
+      "details": "Liput alkaen 64,90€",
+      "links": [
+        {
+          "url": "https://kulttuuritalo.fi/tapahtuma/2027-10-06/paul-carrack-uk-in-concert/",
           "label": "Lisätiedot"
         }
       ],
@@ -3279,7 +3249,7 @@
       "venue": "Semifinal",
       "date": "2027-02-17",
       "title": "Joka v*tun keskiviikko: Köpi Kallio",
-      "details": "Liput\n15 € / 20 €\n18.00\nOvet\n19.00\nSHOWTIME",
+      "details": "18.00\nOvet\n19.00\nSHOWTIME\nLoppuunvarattu",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-02-17/joka-vtun-keskiviikko-kopi-kallio/123572/",
