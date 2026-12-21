@@ -1,28 +1,11 @@
 {
-  "updated_at": "2026-12-20T23:39:03.454Z",
+  "updated_at": "2026-12-21T17:57:58.538Z",
   "events": [
-    {
-      "venue": "Kuudes Linja",
-      "date": "2026-12-20",
-      "title": "AFRO SUNDAY – DETTY DECEMBER SPECIAL",
-      "details": "DJ:t Nice, Hermanni & Goodblood\nMC Choco\nEnnakot kide.appista 5/8 €, liput ovelta 10 €\n+ security fee 3,90 €\nOvet klo 23–04:30",
-      "links": [
-        {
-          "url": "https://kide.app/events/9f7453da-326a-479f-9953-4c010ae8894d",
-          "label": "Liput"
-        },
-        {
-          "url": "https://www.facebook.com/events/2611315659706678/",
-          "label": "FB"
-        }
-      ],
-      "source_url": "https://kuudeslinja.com/"
-    },
     {
       "venue": "Kuudes Linja",
       "date": "2026-12-26",
       "title": "PAHA VAANII x GUILTY PLEASURES",
-      "details": "Kuudes Linja: Paha Vaanii\nKaiku: Guilty Pleasures\nRajoitettu erä ennakkolippuja Eventualista 19,90/21,90 €, liput ovelta 23,90 €. Ennakkolipulla jonon ohi klo 24:ään asti.\nLippujen hinnat sisältävät security feen (3,90 €).\nOvet klo 22–04:30\nK-20",
+      "details": "Kuudes Linja: Paha Vaanii\nKaiku: Guilty Pleasures\nLiput ovelta 23,90 € (sis. security feen). Huom! Lippuja on reilusti saatavilla ovelta klo 22 alkaen, ja niitä myydään läpi yön kapasiteetin puitteissa. Rajoitettu erä ennakkolippuja on loppuunmyyty. Ennakkolipulla jonon ohi klo 24:ään asti.\nOvet klo 22–04:30\nK-20",
       "links": [
         {
           "url": "https://www.eventu.al/en/event/11267/finland/helsinki/paha-vaanii-x-guilty-pleasures",
@@ -56,6 +39,19 @@
       "links": [
         {
           "url": "https://www.eventu.al/en/event/10662/finland/helsinki/kuudes-linja-nye-party-its-y2k",
+          "label": "Liput"
+        }
+      ],
+      "source_url": "https://kuudeslinja.com/"
+    },
+    {
+      "venue": "Kuudes Linja",
+      "date": "2027-01-02",
+      "title": "WORST PARTYYY AT KUUDES LINJA",
+      "details": "DJ:t lunawil & ratgirl\nEnnakot Eventualista 6 €, liput ovelta 10 € (vapaa pääsy ennen klo 23:30). Ennakkolipulla jonon ohi klo 01:een asti.\n+ security fee 3,90 €\nOvet klo 23–04:00\nK-19",
+      "links": [
+        {
+          "url": "https://www.eventu.al/en/event/10947/",
           "label": "Liput"
         }
       ],
@@ -228,6 +224,10 @@
         {
           "url": "https://www.tiketti.fi/sokar-levyjulkkarit-maria-kallastu-est-1les-kuudes-linja-lippuja/123412",
           "label": "Liput"
+        },
+        {
+          "url": "https://www.facebook.com/events/1460056482497814",
+          "label": "FB"
         }
       ],
       "source_url": "https://kuudeslinja.com/"
@@ -261,6 +261,40 @@
         },
         {
           "url": "https://www.facebook.com/events/1130573743138923",
+          "label": "FB"
+        }
+      ],
+      "source_url": "https://kuudeslinja.com/"
+    },
+    {
+      "venue": "Kuudes Linja",
+      "date": "2027-03-19",
+      "title": "ALKUILLAN KONSERTTI: KUTOSEN HUMPPAFESTIVAALI – PERJANTAI",
+      "details": "LIVE: Eläkeläiset\nEnnakot Tiketistä ja Eventualista 33 €, kahden päivän passi 66 €. Liput ovelta 37 €.\n+ security fee 3,90 €\nOvet klo 19",
+      "links": [
+        {
+          "url": "https://www.tiketti.fi/kutosen-humppafestivaali-kuudes-linja-helsinki-lippuja/123402",
+          "label": "Liput"
+        },
+        {
+          "url": "https://www.facebook.com/events/1117871604552044/",
+          "label": "FB"
+        }
+      ],
+      "source_url": "https://kuudeslinja.com/"
+    },
+    {
+      "venue": "Kuudes Linja",
+      "date": "2027-03-20",
+      "title": "ALKUILLAN KONSERTTI: KUTOSEN HUMPPAFESTIVAALI – LAUANTAI",
+      "details": "LIVE: Eläkeläiset\nEnnakot Tiketistä ja Eventualista 33 €, kahden päivän passi 66 €. Liput ovelta 37 €.\n+ security fee 3,90 €\nOvet klo 19",
+      "links": [
+        {
+          "url": "https://www.tiketti.fi/kutosen-humppafestivaali-kuudes-linja-helsinki-lippuja/123402",
+          "label": "Liput"
+        },
+        {
+          "url": "https://www.facebook.com/events/1117871604552044/",
           "label": "FB"
         }
       ],
@@ -631,19 +665,6 @@
         }
       ],
       "source_url": "https://www.rocks.fi/"
-    },
-    {
-      "venue": "Kulttuuritalo",
-      "date": "2026-12-20",
-      "title": "Jag är Carola – en musikalisk unik livsberättelse (SWE)",
-      "details": "Liput alkaen 69,90€",
-      "links": [
-        {
-          "url": "https://kulttuuritalo.fi/tapahtuma/2026-12-20/jag-ar-carola-en-musikalisk-unik-livsberattelse-swe/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
     },
     {
       "venue": "Kulttuuritalo",
@@ -1610,7 +1631,7 @@
     {
       "venue": "Kulttuuritalo",
       "date": "2027-05-21",
-      "title": "Helsinki Lit 2027 – käännöskirjallisuusfestivaali 21.–22.5. 2027",
+      "title": "Helsinki Lit 2027 – käännöskirjallisuusfestivaali 21.–22.5.2027",
       "details": "Liput alkaen 66,00€",
       "links": [
         {
@@ -2950,7 +2971,7 @@
       "venue": "Semifinal",
       "date": "2026-12-22",
       "title": "ANI - Akustinen Ilta",
-      "details": "19.00\nOvet\nLoppuunmyyty",
+      "details": "19.00\nOvet\n20.00\nANI\nLoppuunmyyty",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2026-12-22/ani-akustinen-ilta/122634/",
@@ -3249,7 +3270,7 @@
       "venue": "Semifinal",
       "date": "2027-02-17",
       "title": "Joka v*tun keskiviikko: Köpi Kallio",
-      "details": "Liput\n15 € / 20 €\n18.00\nOvet\n19.00\nSHOWTIME",
+      "details": "18.00\nOvet\n19.00\nSHOWTIME\nLoppuunmyyty",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-02-17/joka-vtun-keskiviikko-kopi-kallio/123572/",
