@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T11:43:32.063Z",
+  "updated_at": "2026-12-22T19:26:02.409Z",
   "events": [
     {
       "venue": "Kuudes Linja",
@@ -123,6 +123,23 @@
     },
     {
       "venue": "Kuudes Linja",
+      "date": "2027-01-21",
+      "title": "HERO DISHONEST + YDINPERHE + PUNIO + POISON CHURCH",
+      "details": "LIVE: Hero Dishonest\nLIVE: Ydinperhe\nLIVE: Punio\nLIVE: Poison Church\nEnnakot Tiketistä ja Eventualista 15 €, liput ovelta 17 €\n+ security fee 3,90 €\nOvet klo 19",
+      "links": [
+        {
+          "url": "https://www.tiketti.fi/hero-dishonest-ydinperhe-punio-poison-church-kuudes-linja-lippuja/123460",
+          "label": "Liput"
+        },
+        {
+          "url": "https://www.facebook.com/events/1189948390142546",
+          "label": "FB"
+        }
+      ],
+      "source_url": "https://kuudeslinja.com/"
+    },
+    {
+      "venue": "Kuudes Linja",
       "date": "2027-01-22",
       "title": "ALKUILLAN KONSERTTI: HYRYSYSY",
       "details": "LIVE: Hyrysysy\nEnnakot Tiketistä 15 €, liput ovelta 17 €\n+ security fee 3,90 €\nOvet klo 19",
@@ -217,6 +234,23 @@
     },
     {
       "venue": "Kuudes Linja",
+      "date": "2027-02-11",
+      "title": "ALKUILLAN KONSERTTI: MORK (NO) + GLUTTONY (SE) + BLOODMOTHER",
+      "details": "LIVE: Mork\nLIVE: Gluttony\nLIVE: Bloodmother\nEnnakot Tiketistä 25 €, liput ovelta 28 €\n+ security fee 3,90 €\nOvet klo 19",
+      "links": [
+        {
+          "url": "https://www.tiketti.fi/mork-no-gluttony-swe-bloodmother-kuudes-linja-helsinki-lippuja/123449",
+          "label": "Liput"
+        },
+        {
+          "url": "https://www.facebook.com/events/29502049196119203",
+          "label": "FB"
+        }
+      ],
+      "source_url": "https://kuudeslinja.com/"
+    },
+    {
+      "venue": "Kuudes Linja",
       "date": "2027-02-12",
       "title": "ALKUILLAN KONSERTTI: SOKAR (LEVYJULKKARIT) + MARIA KALLASTU (EE) + 1LES",
       "details": "LIVE: Sokar\nLIVE: Maria Kallastu\nLIVE: 1les\nEnnakot Tiketistä 15 €, liput ovelta 17 €\n+ security fee 3,90 €\nOvet klo 19",
@@ -245,6 +279,19 @@
         {
           "url": "https://www.facebook.com/events/2576027816136126/",
           "label": "FB"
+        }
+      ],
+      "source_url": "https://kuudeslinja.com/"
+    },
+    {
+      "venue": "Kuudes Linja",
+      "date": "2027-02-27",
+      "title": "ALKUILLAN KONSERTTI: LOKIT (LEVYJULKKARIT) + PUNAINEN PLANEETTA + FERNET UNDERGROUND",
+      "details": "LIVE: Lokit\nLIVE: Punainen Planeetta\nLIVE: Fernet Underground\nEnnakot Tiketistä 15 €, liput ovelta 17 €\n+ security fee 3,90 €\nOvet klo 19",
+      "links": [
+        {
+          "url": "https://www.tiketti.fi/lokit-julkkarit-punainen-planeetta-fernet-underground-lippuja/123717",
+          "label": "Liput"
         }
       ],
       "source_url": "https://kuudeslinja.com/"
@@ -1970,7 +2017,7 @@
       "venue": "Tavastia",
       "date": "2027-01-09",
       "title": "TIISU - Päätöskeikka, Juha-Matti Paska",
-      "details": "Liput\n29 € / 32 €\n20.00\nOvet",
+      "details": "Liput\n29 € / 32 €\n20.00\nOvet\n20.30\nJuha-Matti Paska\n21.30\nTiisu",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-01-09/tiisu-paatoskeikka-juha-matti-paska/121453/",
@@ -2048,7 +2095,7 @@
       "venue": "Tavastia",
       "date": "2027-01-22",
       "title": "Tuomo - My Thing 20th Anniversary",
-      "details": "Liput\n39,50 € / 42 €\n20.00\nOvet",
+      "details": "Liput\n39,50 € / 42 €\n20.00\nOvet\n21.30\nTuomo",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-01-22/tuomo-my-thing-20th-anniversary/120768/",
