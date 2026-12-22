@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T02:12:02.253Z",
+  "updated_at": "2026-12-22T11:43:32.063Z",
   "events": [
     {
       "venue": "Kuudes Linja",
@@ -1812,6 +1812,19 @@
     },
     {
       "venue": "Kulttuuritalo",
+      "date": "2027-10-16",
+      "title": "KULT: Yllätysten ilta -stand up show 16.10.2027",
+      "details": "Liput alkaen 26,50€",
+      "links": [
+        {
+          "url": "https://kulttuuritalo.fi/tapahtuma/2027-10-16/kult-yllatysten-ilta-stand-up-show-16-10-2027/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
+    },
+    {
+      "venue": "Kulttuuritalo",
       "date": "2027-11-22",
       "title": "KANONENFIEBER (DE)",
       "details": "Liput alkaen 35,00€",
@@ -3105,6 +3118,19 @@
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-01-15/kuudesta-kymmeneen/123013/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://tavastiaklubi.fi/semifinal/"
+    },
+    {
+      "venue": "Semifinal",
+      "date": "2027-01-15",
+      "title": "KARAOKE",
+      "details": "Liput ovelta Vapaa pääsy\n22.30\nOvet",
+      "links": [
+        {
+          "url": "https://tavastiaklubi.fi/events/2027-01-15/karaoke/123762/",
           "label": "Lisätiedot"
         }
       ],
