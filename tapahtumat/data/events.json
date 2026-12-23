@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T00:32:16.617Z",
+  "updated_at": "2026-12-23T11:35:23.064Z",
   "events": [
     {
       "venue": "Kuudes Linja",
@@ -435,6 +435,19 @@
     },
     {
       "venue": "Lepakkomies",
+      "date": "2026-12-31",
+      "title": "QUEER YEAR’S DISCO",
+      "details": "Klubi\novet klo 23:30\nliput alakertaan 3€ sis. eteispalvelumaksu",
+      "links": [
+        {
+          "url": "https://www.lepis.fi/tapahtumat/queer-years-disco/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://www.lepis.fi/tapahtumat/"
+    },
+    {
+      "venue": "Lepakkomies",
       "date": "2027-01-01",
       "title": "BLOODSTAINED METAL BATFEST – FRIDAY",
       "details": "Klubi\novet klo 20:00\nliput alakertaan 20-40€",
@@ -448,12 +461,38 @@
     },
     {
       "venue": "Lepakkomies",
+      "date": "2027-01-01",
+      "title": "PARENTAL ADVISORY GOES METAL! DJMG",
+      "details": "Klubi\novet klo 01:00\nliput alakertaan 3€ sis. eteispalvelumaksu",
+      "links": [
+        {
+          "url": "https://www.lepis.fi/tapahtumat/parental-advisory-goes-metal-djmg/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://www.lepis.fi/tapahtumat/"
+    },
+    {
+      "venue": "Lepakkomies",
       "date": "2027-01-02",
       "title": "BLOODSTAINED METAL BATFEST – SATURDAY",
       "details": "Klubi\novet klo 19:00\nliput alakertaan 20-40€",
       "links": [
         {
           "url": "https://www.lepis.fi/tapahtumat/bloodstained-metal-batfest-saturday/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://www.lepis.fi/tapahtumat/"
+    },
+    {
+      "venue": "Lepakkomies",
+      "date": "2027-01-02",
+      "title": "PARENTAL ADVISORY GOES METAL! DJMG",
+      "details": "Klubi\novet klo 00:00\nliput alakertaan 3€ sis. eteispalvelumaksu",
+      "links": [
+        {
+          "url": "https://www.lepis.fi/tapahtumat/parental-advisory-goes-metal-djmg-2/",
           "label": "Lisätiedot"
         }
       ],
@@ -579,45 +618,6 @@
       "links": [
         {
           "url": "https://www.lepis.fi/tapahtumat/nordic-metal-exchange-prestige-sgt-slime-torp-bloodblind/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2027-01-23",
-      "title": "FFWD – Hardstyle Club",
-      "details": "Klubi\novet klo 00:00\nliput alakertaan 12€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/ffwd-hardstyle-club/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2027-01-28",
-      "title": "Cast to Wolves + Soul Gutter + Off the Grid + Mörv",
-      "details": "Klubi\novet klo 20:00\nliput alakertaan 6-10€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/cast-to-wolves-soul-gutter-off-the-grid-morv/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2027-01-29",
-      "title": "20 Years of Pushing the Button: Bolt + Another One Dead + Check Hook",
-      "details": "Klubi\novet klo 19:00\nliput alakertaan 10€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/20-years-of-pushing-the-button-bolt-another-one-dead-check-hook/",
           "label": "Lisätiedot"
         }
       ],
