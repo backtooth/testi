@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T14:56:59.204Z",
+  "updated_at": "2026-12-26T20:10:36.039Z",
   "events": [
     {
       "venue": "Kuudes Linja",
@@ -1911,19 +1911,6 @@
     },
     {
       "venue": "Tavastia",
-      "date": "2026-12-26",
-      "title": "Pertti Kurikan 70 v. -juhladisko",
-      "details": "Liput\n10 € / 10 €\n18.00\nOvet",
-      "links": [
-        {
-          "url": "https://tavastiaklubi.fi/events/2026-12-26/pertti-kurikan-70-v-juhladisko/122332/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://tavastiaklubi.fi/"
-    },
-    {
-      "venue": "Tavastia",
       "date": "2026-12-29",
       "title": "Asa: Terveisiä kaaoksesta 20v",
       "details": "19.00\nOvet\n20.30\nAsa\nLoppuunmyyty",
@@ -2108,7 +2095,7 @@
       "venue": "Tavastia",
       "date": "2027-01-23",
       "title": "Pikakassa, Kovaa Rasvaa, St. Hood",
-      "details": "Liput\n24 € / 26 €\n20.00\nOvet",
+      "details": "20.00\nOvet\nLoppuunvarattu",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-01-23/pikakassa-kovaa-rasvaa-st-hood/121699/",
@@ -3044,7 +3031,7 @@
       "venue": "Semifinal",
       "date": "2026-12-26",
       "title": "Tatskatyttöjen Tapsantanssit",
-      "details": "Liput\n12,50 € / 15 €\n23.30\nOvet",
+      "details": "23.30\nOvet\nLoppuunvarattu",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2026-12-26/tatskatyttojen-tapsantanssit/121970/",
