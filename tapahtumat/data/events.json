@@ -1,23 +1,6 @@
 {
-  "updated_at": "2026-12-26T23:43:58.848Z",
+  "updated_at": "2026-12-27T15:25:04.384Z",
   "events": [
-    {
-      "venue": "Kuudes Linja",
-      "date": "2026-12-26",
-      "title": "PAHA VAANII x GUILTY PLEASURES",
-      "details": "Kuudes Linja: Paha Vaanii\nKaiku: Guilty Pleasures\nLiput ovelta 23,90 € (sis. security feen). Huom! Lippuja on reilusti saatavilla ovelta klo 22 alkaen, ja niitä myydään läpi yön kapasiteetin puitteissa. Rajoitettu erä ennakkolippuja on loppuunmyyty. Ennakkolipulla jonon ohi klo 24:ään asti.\nOvet klo 22–04:30\nK-20",
-      "links": [
-        {
-          "url": "https://www.eventu.al/en/event/11267/finland/helsinki/paha-vaanii-x-guilty-pleasures",
-          "label": "Liput"
-        },
-        {
-          "url": "https://www.facebook.com/events/4182325668570188",
-          "label": "FB"
-        }
-      ],
-      "source_url": "https://kuudeslinja.com/"
-    },
     {
       "venue": "Kuudes Linja",
       "date": "2026-12-27",
@@ -383,32 +366,6 @@
     },
     {
       "venue": "Lepakkomies",
-      "date": "2026-12-26",
-      "title": "VITUN ISO ROTSI",
-      "details": "Klubi\novet klo 20:00\nliput alakertaan 16€/20€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/vitun-iso-rotsi/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2026-12-26",
-      "title": "LEPISKELMÄ – TAPSAN TANSSIT",
-      "details": "Klubi\novet klo 23:00\nliput alakertaan 3€ sis. eteispalvelumaksu",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/lepiskelma-tapsan-tanssit/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
       "date": "2026-12-30",
       "title": "Back to Plan A – Benefit Show: Naakka + Aus Tears + Ewiges Feuer",
       "details": "Klubi\novet klo 20:00\nliput alakertaan 10€",
@@ -624,34 +581,30 @@
       "source_url": "https://www.lepis.fi/tapahtumat/"
     },
     {
-      "venue": "On the Rocks",
-      "date": "2026-12-26",
-      "title": "Aino & Hajonneet – Livee & Lovee",
-      "details": "Klubi\novet klo 20:00\nliput alk. 20 € / 23 €",
+      "venue": "Lepakkomies",
+      "date": "2027-01-23",
+      "title": "FFWD – Hardstyle Club",
+      "details": "Klubi\novet klo 00:00\nliput alakertaan 12€",
       "links": [
         {
-          "url": "https://www.rocks.fi/tapahtumat/aino-hajonneet-livee-lovee/",
+          "url": "https://www.lepis.fi/tapahtumat/ffwd-hardstyle-club/",
           "label": "Lisätiedot"
-        },
-        {
-          "url": "https://www.tiketti.fi/aino-hajonneet-on-the-rocks-helsinki-lippuja/121426",
-          "label": "Liput"
         }
       ],
-      "source_url": "https://www.rocks.fi/"
+      "source_url": "https://www.lepis.fi/tapahtumat/"
     },
     {
-      "venue": "On the Rocks",
-      "date": "2026-12-26",
-      "title": "Tapsantanssit! Indie/Rock/Pop-klubi: DJs Anttipiootti & Taikaiiro",
-      "details": "Klubi\novet klo 23:30\nliput ovelta 7 €",
+      "venue": "Lepakkomies",
+      "date": "2027-01-28",
+      "title": "Cast to Wolves + Soul Gutter + Off the Grid + Mörv",
+      "details": "Klubi\novet klo 20:00\nliput alakertaan 6-10€",
       "links": [
         {
-          "url": "https://www.rocks.fi/tapahtumat/tapsantanssit-indie-rock-pop-klubi-djs-anttipiootti-taikaiiro/",
+          "url": "https://www.lepis.fi/tapahtumat/cast-to-wolves-soul-gutter-off-the-grid-morv/",
           "label": "Lisätiedot"
         }
       ],
-      "source_url": "https://www.rocks.fi/"
+      "source_url": "https://www.lepis.fi/tapahtumat/"
     },
     {
       "venue": "On the Rocks",
@@ -708,6 +661,36 @@
       "links": [
         {
           "url": "https://www.rocks.fi/tapahtumat/club-anvil-new-years-day-edition/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://www.rocks.fi/"
+    },
+    {
+      "venue": "On the Rocks",
+      "date": "2027-01-02",
+      "title": "Jonne (levyjulkkarit), Shaman, The Paisleys",
+      "details": "Klubi\novet klo 20:00\nliput alk. 23 € / 26 €",
+      "links": [
+        {
+          "url": "https://www.rocks.fi/tapahtumat/jonne-levyjulkkarit-shaman-the-paisleys/",
+          "label": "Lisätiedot"
+        },
+        {
+          "url": "https://www.tiketti.fi/tapahtuma/121374",
+          "label": "Liput"
+        }
+      ],
+      "source_url": "https://www.rocks.fi/"
+    },
+    {
+      "venue": "On the Rocks",
+      "date": "2027-01-02",
+      "title": "DJ Pittsburgh Sam’s Witching Hour Club",
+      "details": "Klubi\novet klo 23:30\nliput ovelta 7 €",
+      "links": [
+        {
+          "url": "https://www.rocks.fi/tapahtumat/dj-pittsburgh-sams-witching-hour-club/",
           "label": "Lisätiedot"
         }
       ],
@@ -2836,7 +2819,7 @@
       "venue": "Tavastia",
       "date": "2027-05-17",
       "title": "SUNN O))) - 'Amplify Life' 2027 Tour",
-      "details": "Liput\n53,50 € / 59 €\n19.00\nOvet",
+      "details": "19.00\nOvet\nLoppuunvarattu",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-05-17/sunn-o/123031/",
@@ -3013,19 +2996,6 @@
         }
       ],
       "source_url": "https://tavastiaklubi.fi/"
-    },
-    {
-      "venue": "Semifinal",
-      "date": "2026-12-26",
-      "title": "Tatskatyttöjen Tapsantanssit",
-      "details": "23.30\nOvet\nLoppuunvarattu",
-      "links": [
-        {
-          "url": "https://tavastiaklubi.fi/events/2026-12-26/tatskatyttojen-tapsantanssit/121970/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://tavastiaklubi.fi/semifinal/"
     },
     {
       "venue": "Semifinal",
