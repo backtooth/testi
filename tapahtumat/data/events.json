@@ -1,24 +1,11 @@
 {
-  "updated_at": "2026-12-27T15:25:04.384Z",
+  "updated_at": "2026-12-28T19:11:07.533Z",
   "events": [
-    {
-      "venue": "Kuudes Linja",
-      "date": "2026-12-27",
-      "title": "AFRO SUNDAY",
-      "details": "DJ:t Taste, Nice, Hermanni & Goodblood\nMC Choco\nEnnakot kide.appista 5/8 €, liput ovelta 10 €\n+ security fee 3,90 €\nOvet klo 23–04:30",
-      "links": [
-        {
-          "url": "https://kide.app/events/fdb70e52-d9f1-4e31-9c2d-f95b3a195b4a",
-          "label": "Liput"
-        }
-      ],
-      "source_url": "https://kuudeslinja.com/"
-    },
     {
       "venue": "Kuudes Linja",
       "date": "2026-12-31",
       "title": "ALL INCLUSIVE & CLUB NEWERA: PARTY LIKE IT’S Y2K UUSIVUOSI!",
-      "details": "All Inclusive & Club NewEra DJs\nSpecial Guest: dj mimi\nEnnakot Eventualista 12 €, liput ovelta 15 € (vapaa pääsy ennen klo 22:30). Ennakkolipulla jonon ohi klo 01:een asti.\n+ security fee 3,90 €\nOvet klo 22–04:30\nK-20",
+      "details": "All Inclusive & Club NewEra DJs\nSpecial Guest: dj mimi\nHuom! Tapahtuman ennakkoliput on loppuunmyyty. Liput ovelta 15 € klo 22:30 alkaen. Lippuja myydään ovelta läpi yön kapasiteetin salliessa. Vapaa pääsy klo 22:30:een asti. Suosittelemme myös kaikkia ennakkolipun ostaneita saapumaan ajoissa paikalle. Ennakkolipulla taattu sisäänpääsy ja jonon ohitus klo 01:een asti.\n+ security fee 3,90 €\nOvet klo 22–04:30\nK-20",
       "links": [
         {
           "url": "https://www.eventu.al/en/event/10662/finland/helsinki/kuudes-linja-nye-party-its-y2k",
@@ -145,6 +132,14 @@
           "label": "Liput"
         }
       ],
+      "source_url": "https://kuudeslinja.com/"
+    },
+    {
+      "venue": "Kuudes Linja",
+      "date": "2027-01-23",
+      "title": "LADI",
+      "details": "Lauantaidisko DJs\nLiput ovelta 12 € (vapaa pääsy ennen klo 23:30)\n+ security fee 3,90 €\nOvet klo 23:15–04:30\nK-20",
+      "links": [],
       "source_url": "https://kuudeslinja.com/"
     },
     {
@@ -2000,7 +1995,7 @@
       "venue": "Tavastia",
       "date": "2027-01-13",
       "title": "Heikki Puska - Muistokonsertti",
-      "details": "Liput\n22,50 €\n19.00\nOvet",
+      "details": "Liput\n22,50 €\n19.00\nOvet\n19.30\nJukka Tolonen Ramblin' Jazz Quartet\n20.15\nTHE SUNSHINE BAND with Special Guests\n21.30\nINNER LIGHT ORCHESTRA feat. Jukka Gustavson, Markus Holkko & Danne Österlund\n22.45\nUZVA",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-01-13/heikki-puska-muistokonsertti/122609/",
@@ -2078,7 +2073,7 @@
       "venue": "Tavastia",
       "date": "2027-01-23",
       "title": "Pikakassa, Kovaa Rasvaa, St. Hood",
-      "details": "20.00\nOvet\nLoppuunvarattu",
+      "details": "20.00\nOvet\nLoppuunmyyty",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-01-23/pikakassa-kovaa-rasvaa-st-hood/121699/",
@@ -2819,7 +2814,7 @@
       "venue": "Tavastia",
       "date": "2027-05-17",
       "title": "SUNN O))) - 'Amplify Life' 2027 Tour",
-      "details": "19.00\nOvet\nLoppuunvarattu",
+      "details": "19.00\nOvet\nLoppuunmyyty",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-05-17/sunn-o/123031/",
