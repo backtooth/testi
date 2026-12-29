@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T12:42:48.667Z",
+  "updated_at": "2026-12-29T22:15:11.965Z",
   "events": [
     {
       "venue": "Kuudes Linja",
@@ -18,7 +18,7 @@
       "venue": "Kuudes Linja",
       "date": "2027-01-02",
       "title": "WORST PARTYYY AT KUUDES LINJA",
-      "details": "DJ:t lunawil & ratgirl\nEnnakot Eventualista 6 €, liput ovelta 10 € (vapaa pääsy ennen klo 23:30). Ennakkolipulla jonon ohi klo 01:een asti.\n+ security fee 3,90 €\nOvet klo 23–04:00\nK-19",
+      "details": "DJ:t lunawil & ratgirl\nEnnakot Eventualista 6 €, liput ovelta 10 € (vapaa pääsy ennen klo 23:30). Ennakkolipulla jonon ohi klo 01:een asti.\n+ security fee 3,90 €\nOvet klo 23–04\nK-19",
       "links": [
         {
           "url": "https://www.eventu.al/en/event/10947/",
@@ -1817,7 +1817,7 @@
       "venue": "Kulttuuritalo",
       "date": "2027-10-06",
       "title": "Paul Carrack (UK) – In Concert",
-      "details": "Liput alkaen 64,90€",
+      "details": "Liput alkaen 69,50€",
       "links": [
         {
           "url": "https://kulttuuritalo.fi/tapahtuma/2027-10-06/paul-carrack-uk-in-concert/",
@@ -1903,19 +1903,6 @@
         }
       ],
       "source_url": "https://kulttuuritalo.fi/tapahtumat/"
-    },
-    {
-      "venue": "Tavastia",
-      "date": "2026-12-29",
-      "title": "Asa: Terveisiä kaaoksesta 20v",
-      "details": "19.00\nOvet\n20.30\nAsa\nLoppuunmyyty",
-      "links": [
-        {
-          "url": "https://tavastiaklubi.fi/events/2026-12-29/asa-terveisia-kaaoksesta-20v/121190/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://tavastiaklubi.fi/"
     },
     {
       "venue": "Tavastia",
@@ -2116,7 +2103,7 @@
       "venue": "Tavastia",
       "date": "2027-01-29",
       "title": "SARA",
-      "details": "Liput\n32,50 € / 35 €\n20.00\nOvet",
+      "details": "20.00\nOvet\nLoppuunvarattu",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-01-29/sara/120427/",
