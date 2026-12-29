@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T03:01:34.966Z",
+  "updated_at": "2026-12-29T12:42:48.667Z",
   "events": [
     {
       "venue": "Kuudes Linja",
@@ -86,6 +86,23 @@
         },
         {
           "url": "https://www.facebook.com/events/2745619852506636/",
+          "label": "FB"
+        }
+      ],
+      "source_url": "https://kuudeslinja.com/"
+    },
+    {
+      "venue": "Kuudes Linja",
+      "date": "2027-01-16",
+      "title": "KUTONEN GOES 2000s & 2010s",
+      "details": "DJ:t Harvest & Skenikswee\n+ special guest: DJ Eino Nurmisto\nEnnakot Eventualista 7/10 €, liput ovelta 13 €. Ennakkolipulla jonon ohi klo 01:een asti.\n+ security fee 3,90 €\nOvet klo 23:15–04:30\nK-20",
+      "links": [
+        {
+          "url": "https://www.eventu.al/en/event/10980/finland/helsinki/kutonen-goes-2000s-2010s",
+          "label": "Liput"
+        },
+        {
+          "url": "https://www.facebook.com/events/1963751711281256",
           "label": "FB"
         }
       ],
@@ -2996,7 +3013,7 @@
       "venue": "Semifinal",
       "date": "2026-12-30",
       "title": "Hauta Wizard, E. Sydänpuu & Veren Vangit",
-      "details": "Liput\n14 € / 16 €\n19.00\nOvet",
+      "details": "Liput\n14 € / 16 €\n19.00\nOvet\n19.30\nE. SYDÄNPUU & VEREN VANGIT\n20.30\nHAUTA WIZARD",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2026-12-30/hauta-wizard-e-sydanpuu-veren-vangit/122680/",
@@ -3009,7 +3026,7 @@
       "venue": "Semifinal",
       "date": "2027-01-02",
       "title": "Kaikkeus, Vaasa Palaa",
-      "details": "Liput\n14 € / 16 €\n20.00\nOvet",
+      "details": "Liput\n14 € / 16 €\n20.00\nOvet\n20.30\nVAASA PALAA\n21.30\nKAIKKEUS",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-01-02/kaikkeus-vaasa-palaa/121615/",
@@ -3022,7 +3039,7 @@
       "venue": "Semifinal",
       "date": "2027-01-07",
       "title": "Muddy Moonshine, Northeast Gale, Psykentucky",
-      "details": "Liput\n12 € / 14 €\n19.00\nOvet",
+      "details": "Liput\n12 € / 14 €\n19.00\nOvet\n19.30\nPSYKENTUCKY\n20.30\nNORTHEAST GALE\n21.30\nMUDDY MOONSHINE",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-01-07/muddy-moonshine-northeast-gale-psykentucky/121730/",
@@ -3035,7 +3052,7 @@
       "venue": "Semifinal",
       "date": "2027-01-08",
       "title": "Einvigi, The Mist from the Mountains, Venenum Dei + DJ Melkor",
-      "details": "Liput\n16 € / 18 €\n20.00\nOvet",
+      "details": "Liput\n16 € / 18 €\n20.00\nOvet\n20.30\nVenenum Dei\n21.30\nThe Mist from The Mountains\n22.30\nEinvigi",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-01-08/einvigi-the-mist-from-the-mountains-venunum-dei/120784/",
@@ -3048,7 +3065,7 @@
       "venue": "Semifinal",
       "date": "2027-01-09",
       "title": "Satu Lii, Hanhani",
-      "details": "Liput\n15 € / 17 €\n20.00\nOvet",
+      "details": "Liput\n15 € / 17 €\n20.00\nOvet\n20.30\nSATU LII\n21.30\nHANHANI",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-01-09/satu-lii-hanhani/122681/",
@@ -3074,7 +3091,7 @@
       "venue": "Semifinal",
       "date": "2027-01-14",
       "title": "Pink Chameleons, Juovat, BUS 63",
-      "details": "Liput\n12 € / 12 €\n19.00\nOvet",
+      "details": "Liput\n12 € / 12 €\n19.00\nOvet\n19.30\nBUS 63\n20.30\nJUOVAT\n21.30\nPINK CHAMELEONS",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-01-14/pink-chameleons-juovat-bus-63/123563/",
