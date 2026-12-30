@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T22:15:11.965Z",
+  "updated_at": "2026-12-30T16:15:00.651Z",
   "events": [
     {
       "venue": "Kuudes Linja",
@@ -46,6 +46,14 @@
     },
     {
       "venue": "Kuudes Linja",
+      "date": "2027-01-08",
+      "title": "GEMZ – THE ULTIMATE POP PARTY",
+      "details": "DJ:t lunawil & ratgirl\nLiput 12 € (vapaa pääsy ennen klo 23:45)\n+ security fee 3,90 €\nOvet klo 23:15–04:30",
+      "links": [],
+      "source_url": "https://kuudeslinja.com/"
+    },
+    {
+      "venue": "Kuudes Linja",
       "date": "2027-01-09",
       "title": "ALKUILLAN KONSERTTI: BAD APPLES PLAYS GUNS N’ ROSES + MUSEO PLAYS MUSE",
       "details": "LIVE: Bad Apples plays Guns N’ Roses\nLIVE: Museo plays Muse\nEnnakot Tiketistä 14 €, liput ovelta 16 €\n+ security fee 3,90 €\nOvet klo 19",
@@ -70,6 +78,10 @@
         {
           "url": "https://www.tiketti.fi/tamara-luonto-joni-ekman-group-albert-kuudes-linja-helsinki-lippuja/122065",
           "label": "Liput"
+        },
+        {
+          "url": "https://www.facebook.com/events/1011371865357140",
+          "label": "FB"
         }
       ],
       "source_url": "https://kuudeslinja.com/"
@@ -712,7 +724,7 @@
       "venue": "Kulttuuritalo",
       "date": "2026-12-31",
       "title": "Kultsan uudenvuoden disko 2026",
-      "details": "Liput alkaen 25€",
+      "details": "Liput alkaen 25,00€",
       "links": [
         {
           "url": "https://kulttuuritalo.fi/tapahtuma/2026-12-31/kultsan-uudenvuoden-disko-3/",
@@ -2103,7 +2115,7 @@
       "venue": "Tavastia",
       "date": "2027-01-29",
       "title": "SARA",
-      "details": "20.00\nOvet\nLoppuunvarattu",
+      "details": "20.00\nOvet\nLoppuunmyyty",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-01-29/sara/120427/",
@@ -2406,6 +2418,19 @@
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-03-08/despairsray-jpn/119573/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://tavastiaklubi.fi/"
+    },
+    {
+      "venue": "Tavastia",
+      "date": "2027-03-10",
+      "title": "Kaikkien Lapinlahti -tukikonsertti",
+      "details": "Liput\n25 € / 28 €\n18.00\nOvet",
+      "links": [
+        {
+          "url": "https://tavastiaklubi.fi/events/2027-03-10/kaikkien-lapinlahti-tukikonsertti/123860/",
           "label": "Lisätiedot"
         }
       ],
@@ -3232,6 +3257,19 @@
     },
     {
       "venue": "Semifinal",
+      "date": "2027-02-04",
+      "title": "Creek Road Eleven, Lena & The Slidebrothers",
+      "details": "Liput\n14 € / 16 €\n20.00\nOvet\n20.30\nCREEK ROAD ELEVEN\n21.30\nLENA & THE SLIDEBROTHERS",
+      "links": [
+        {
+          "url": "https://tavastiaklubi.fi/events/2027-02-04/creek-road-eleven-lena-the-slidebrothers/123843/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://tavastiaklubi.fi/semifinal/"
+    },
+    {
+      "venue": "Semifinal",
       "date": "2027-02-05",
       "title": "Säilä, Lempi Elo, Krampus Vie!",
       "details": "Liput\n13 € / 15 €\n20.00\nOvet",
@@ -3251,6 +3289,19 @@
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-02-10/joka-vtun-keskiviikko-tomi-haustola/123569/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://tavastiaklubi.fi/semifinal/"
+    },
+    {
+      "venue": "Semifinal",
+      "date": "2027-02-11",
+      "title": "The Folk Soul, Kuvat, Jack’s Basket Room",
+      "details": "Liput\n13 € / 15 €\n19.00\nOvet",
+      "links": [
+        {
+          "url": "https://tavastiaklubi.fi/events/2027-02-11/the-folk-soul-kuvat-jacks-basket-room/123838/",
           "label": "Lisätiedot"
         }
       ],
@@ -3351,7 +3402,7 @@
       "venue": "Semifinal",
       "date": "2027-03-13",
       "title": "The Arki",
-      "details": "Liput\n13 € / 15 €\n20.00\nOvet",
+      "details": "Liput\n13 € / 15 €\n20.00\nOvet\n21.00",
       "links": [
         {
           "url": "https://tavastiaklubi.fi/events/2027-03-13/the-arki/121626/",
