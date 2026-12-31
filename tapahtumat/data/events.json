@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T22:13:40.149Z",
+  "updated_at": "2026-12-31T06:41:08.356Z",
   "events": [
     {
       "venue": "Kuudes Linja",
@@ -390,19 +390,6 @@
     },
     {
       "venue": "Lepakkomies",
-      "date": "2026-12-30",
-      "title": "Back to Plan A – Benefit Show: Naakka + Aus Tears + Ewiges Feuer",
-      "details": "Klubi\novet klo 20:00\nliput alakertaan 10€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/back-to-plan-a-benefit-show-naakka-aus-tears-ewiges-feuer/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
       "date": "2026-12-31",
       "title": "HEMMA RECORDS x LEPIS – UUSIVUOSI",
       "details": "Klubi\novet klo 19:00\nliput alakertaan 10-15€",
@@ -474,6 +461,32 @@
       "links": [
         {
           "url": "https://www.lepis.fi/tapahtumat/parental-advisory-goes-metal-djmg-2/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://www.lepis.fi/tapahtumat/"
+    },
+    {
+      "venue": "Lepakkomies",
+      "date": "2027-01-05",
+      "title": "Loppiaisaaton laskujuhla: Viimeinen Syksy + Laava + Sohvalla Makaava Työtön",
+      "details": "Klubi\novet klo 20:00\nliput alakertaan 8€",
+      "links": [
+        {
+          "url": "https://www.lepis.fi/tapahtumat/loppiaisaaton-laskujuhla-viimeinen-syksy-laava-sohvalla-makaava-tyoton/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://www.lepis.fi/tapahtumat/"
+    },
+    {
+      "venue": "Lepakkomies",
+      "date": "2027-01-05",
+      "title": "THE STYLE IS DEATH #9 – La petite mort",
+      "details": "Klubi\novet klo 00:00\nliput alakertaan 3€ sis. eteispalvelumaksu",
+      "links": [
+        {
+          "url": "https://www.lepis.fi/tapahtumat/the-style-is-death-9-la-petite-mort/",
           "label": "Lisätiedot"
         }
       ],
@@ -563,6 +576,19 @@
     },
     {
       "venue": "Lepakkomies",
+      "date": "2027-01-15",
+      "title": "Saturnus Events Presents: PlurStation 2 – Speed Stars Underground",
+      "details": "Klubi\novet klo 00:00\nliput alakertaan 5€",
+      "links": [
+        {
+          "url": "https://www.lepis.fi/tapahtumat/saturnus-events-presents-plurstation-2-speed-stars-underground/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://www.lepis.fi/tapahtumat/"
+    },
+    {
+      "venue": "Lepakkomies",
       "date": "2027-01-16",
       "title": "The Coldest Chapter: Scythe Of Sorrow + Frostbite Terror + Rose Heaven",
       "details": "Klubi\novet klo 20:00\nliput alk. 10€/12€",
@@ -580,51 +606,25 @@
     },
     {
       "venue": "Lepakkomies",
+      "date": "2027-01-16",
+      "title": "Maison Nocturne Obscure vol.7",
+      "details": "Klubi\novet klo 00:00\nliput alakertaan 3€ sis. eteispalvelumaksu",
+      "links": [
+        {
+          "url": "https://www.lepis.fi/tapahtumat/maison-nocturne-obscure-vol-7/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://www.lepis.fi/tapahtumat/"
+    },
+    {
+      "venue": "Lepakkomies",
       "date": "2027-01-20",
       "title": "Mongrols + Silent Circle + Sunvoyeur",
       "details": "Klubi\novet klo 20:00\nliput alakertaan 5€",
       "links": [
         {
           "url": "https://www.lepis.fi/tapahtumat/mongrols-silent-circle-sunvoyeur/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2027-01-22",
-      "title": "Nordic Metal Exchange: Prestige + Sgt. Slime + Torp + Bloodblind",
-      "details": "Klubi\novet klo 20:00\nliput alakertaan 12€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/nordic-metal-exchange-prestige-sgt-slime-torp-bloodblind/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2027-01-23",
-      "title": "FFWD – Hardstyle Club",
-      "details": "Klubi\novet klo 00:00\nliput alakertaan 12€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/ffwd-hardstyle-club/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2027-01-28",
-      "title": "Cast to Wolves + Soul Gutter + Off the Grid + Mörv",
-      "details": "Klubi\novet klo 20:00\nliput alakertaan 6-10€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/cast-to-wolves-soul-gutter-off-the-grid-morv/",
           "label": "Lisätiedot"
         }
       ],
