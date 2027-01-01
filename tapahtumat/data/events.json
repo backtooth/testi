@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T01:26:45.946Z",
+  "updated_at": "2027-01-01T12:54:48.423Z",
   "events": [
     {
       "venue": "Kuudes Linja",
@@ -390,32 +390,6 @@
     },
     {
       "venue": "Lepakkomies",
-      "date": "2026-12-31",
-      "title": "HEMMA RECORDS x LEPIS – UUSIVUOSI",
-      "details": "Klubi\novet klo 19:00\nliput alakertaan 10-15€",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/hemma-records-x-lepis-uusivuosi/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
-      "date": "2026-12-31",
-      "title": "QUEER YEAR’S DISCO",
-      "details": "Klubi\novet klo 23:30\nliput alakertaan 3€ sis. eteispalvelumaksu",
-      "links": [
-        {
-          "url": "https://www.lepis.fi/tapahtumat/queer-years-disco/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.lepis.fi/tapahtumat/"
-    },
-    {
-      "venue": "Lepakkomies",
       "date": "2027-01-01",
       "title": "BLOODSTAINED METAL BATFEST – FRIDAY",
       "details": "Klubi\novet klo 20:00\nliput alakertaan 20-40€",
@@ -631,34 +605,30 @@
       "source_url": "https://www.lepis.fi/tapahtumat/"
     },
     {
-      "venue": "On the Rocks",
-      "date": "2026-12-31",
-      "title": "New Year’s Eve with Shiraz Lane & special guest Kormus",
-      "details": "Klubi\novet klo 21:00\nliput alk. 25 € / 28 €",
+      "venue": "Lepakkomies",
+      "date": "2027-01-21",
+      "title": "Laua Rip + saint seer (EP release) + Outo Sisar",
+      "details": "Klubi\novet klo 20:00\nliput alakertaan 7€",
       "links": [
         {
-          "url": "https://www.rocks.fi/tapahtumat/new-years-eve-with-shiraz-lane-special-guest-kormus/",
+          "url": "https://www.lepis.fi/tapahtumat/laua-rip-saint-seer-ep-release-outo-sisar/",
           "label": "Lisätiedot"
-        },
-        {
-          "url": "https://www.tiketti.fi/tapahtuma/121098",
-          "label": "Liput"
         }
       ],
-      "source_url": "https://www.rocks.fi/"
+      "source_url": "https://www.lepis.fi/tapahtumat/"
     },
     {
-      "venue": "On the Rocks",
-      "date": "2026-12-31",
-      "title": "New Year Super Banger Disco! DJ John Curtain & friends",
-      "details": "Klubi\novet klo 23:45\nliput ovelta 7 €",
+      "venue": "Lepakkomies",
+      "date": "2027-01-22",
+      "title": "Nordic Metal Exchange: Prestige + Sgt. Slime + Torp + Bloodblind",
+      "details": "Klubi\novet klo 20:00\nliput alakertaan 12€",
       "links": [
         {
-          "url": "https://www.rocks.fi/tapahtumat/new-year-super-banger-disco-dj-john-curtain-friends/",
+          "url": "https://www.lepis.fi/tapahtumat/nordic-metal-exchange-prestige-sgt-slime-torp-bloodblind/",
           "label": "Lisätiedot"
         }
       ],
-      "source_url": "https://www.rocks.fi/"
+      "source_url": "https://www.lepis.fi/tapahtumat/"
     },
     {
       "venue": "On the Rocks",
@@ -715,6 +685,36 @@
       "links": [
         {
           "url": "https://www.rocks.fi/tapahtumat/dj-pittsburgh-sams-witching-hour-club/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://www.rocks.fi/"
+    },
+    {
+      "venue": "On the Rocks",
+      "date": "2027-01-05",
+      "title": "Numento, Progeny of Sun",
+      "details": "Klubi\novet klo 20:00\nliput alk. 15 € / 18 €",
+      "links": [
+        {
+          "url": "https://www.rocks.fi/tapahtumat/numento-progeny-of-sun/",
+          "label": "Lisätiedot"
+        },
+        {
+          "url": "https://www.tiketti.fi/tapahtuma/123499",
+          "label": "Liput"
+        }
+      ],
+      "source_url": "https://www.rocks.fi/"
+    },
+    {
+      "venue": "On the Rocks",
+      "date": "2027-01-05",
+      "title": "Linkin Park Night! Jumpdafuckup DJs DJMG & Kuuma-Koira",
+      "details": "Klubi\novet klo 23:30\nliput ovelta 7 €",
+      "links": [
+        {
+          "url": "https://www.rocks.fi/tapahtumat/linkin-park-night-jumpdafuckup-djs-djmg-kuuma-koira/",
           "label": "Lisätiedot"
         }
       ],
@@ -1755,6 +1755,19 @@
       "links": [
         {
           "url": "https://kulttuuritalo.fi/tapahtuma/2027-06-13/kansas-us/",
+          "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://kulttuuritalo.fi/tapahtumat/"
+    },
+    {
+      "venue": "Kulttuuritalo",
+      "date": "2027-09-13",
+      "title": "Monetochka",
+      "details": "Liput alkaen 37,50€",
+      "links": [
+        {
+          "url": "https://kulttuuritalo.fi/tapahtuma/2027-09-13/monetochka/",
           "label": "Lisätiedot"
         }
       ],
