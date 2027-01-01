@@ -1,19 +1,6 @@
 {
-  "updated_at": "2027-01-01T12:54:48.423Z",
+  "updated_at": "2027-01-01T22:18:47.947Z",
   "events": [
-    {
-      "venue": "Kuudes Linja",
-      "date": "2027-12-31",
-      "title": "ALL INCLUSIVE & CLUB NEWERA: PARTY LIKE IT’S Y2K UUSIVUOSI!",
-      "details": "All Inclusive & Club NewEra DJs\nSpecial Guest: dj mimi\nHuom! Tapahtuman ennakkoliput on loppuunmyyty. Liput ovelta 15 € klo 22:30 alkaen. Lippuja myydään ovelta läpi yön kapasiteetin salliessa. Vapaa pääsy klo 22:30:een asti. Suosittelemme myös kaikkia ennakkolipun ostaneita saapumaan ajoissa paikalle. Ennakkolipulla taattu sisäänpääsy ja jonon ohitus klo 01:een asti.\n+ security fee 3,90 €\nOvet klo 22–04:30\nK-20",
-      "links": [
-        {
-          "url": "https://www.eventu.al/en/event/10662/finland/helsinki/kuudes-linja-nye-party-its-y2k",
-          "label": "Liput"
-        }
-      ],
-      "source_url": "https://kuudeslinja.com/"
-    },
     {
       "venue": "Kuudes Linja",
       "date": "2027-01-02",
@@ -1915,19 +1902,6 @@
         }
       ],
       "source_url": "https://kulttuuritalo.fi/tapahtumat/"
-    },
-    {
-      "venue": "Tavastia",
-      "date": "2027-01-01",
-      "title": "Hola Ghost (DK), Black Magic Six, Hauntees",
-      "details": "Liput\n25 € / 28 €\n20.00\nOvet",
-      "links": [
-        {
-          "url": "https://tavastiaklubi.fi/events/2027-01-01/hola-ghost-dk-black-magic-six-hauntees/121816/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://tavastiaklubi.fi/"
     },
     {
       "venue": "Tavastia",
