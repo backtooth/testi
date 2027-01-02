@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T22:18:47.947Z",
+  "updated_at": "2027-01-02T06:39:23.964Z",
   "events": [
     {
       "venue": "Kuudes Linja",
@@ -619,36 +619,6 @@
     },
     {
       "venue": "On the Rocks",
-      "date": "2027-01-01",
-      "title": "Krypta, Hauta Wizard",
-      "details": "Klubi\novet klo 20:00\nliput alk. 16 € / 19 €",
-      "links": [
-        {
-          "url": "https://www.rocks.fi/tapahtumat/krypta-hauta-wizard/",
-          "label": "Lisätiedot"
-        },
-        {
-          "url": "https://www.tiketti.fi/tapahtuma/122796",
-          "label": "Liput"
-        }
-      ],
-      "source_url": "https://www.rocks.fi/"
-    },
-    {
-      "venue": "On the Rocks",
-      "date": "2027-01-01",
-      "title": "Club Anvil – New Year’s Day Edition",
-      "details": "Klubi\novet klo 23:00\nliput ovelta 7 €",
-      "links": [
-        {
-          "url": "https://www.rocks.fi/tapahtumat/club-anvil-new-years-day-edition/",
-          "label": "Lisätiedot"
-        }
-      ],
-      "source_url": "https://www.rocks.fi/"
-    },
-    {
-      "venue": "On the Rocks",
       "date": "2027-01-02",
       "title": "Jonne (levyjulkkarit), Shaman, The Paisleys",
       "details": "Klubi\novet klo 20:00\nliput alk. 23 € / 26 €",
@@ -703,6 +673,40 @@
         {
           "url": "https://www.rocks.fi/tapahtumat/linkin-park-night-jumpdafuckup-djs-djmg-kuuma-koira/",
           "label": "Lisätiedot"
+        }
+      ],
+      "source_url": "https://www.rocks.fi/"
+    },
+    {
+      "venue": "On the Rocks",
+      "date": "2027-01-07",
+      "title": "Rocks Goes Rap vol. 3: Jesse Jason, Henri Noire, Rottweiler, Nuori Tuomas, DJ Helinä",
+      "details": "Klubi\novet klo 19:00\nliput alk. 16 € / 19 €",
+      "links": [
+        {
+          "url": "https://www.rocks.fi/tapahtumat/rocks-goes-rap-vol-3-jesse-jason-henri-noire-rottweiler-nuori-tuomas-dj-helina/",
+          "label": "Lisätiedot"
+        },
+        {
+          "url": "https://www.tiketti.fi/tapahtuma/123011",
+          "label": "Liput"
+        }
+      ],
+      "source_url": "https://www.rocks.fi/"
+    },
+    {
+      "venue": "On the Rocks",
+      "date": "2027-01-08",
+      "title": "Berlin Project III – David Bowie 80th Anniversary Tribute Show",
+      "details": "Klubi\novet klo 20:00\nliput alk. 21 € / 25 €",
+      "links": [
+        {
+          "url": "https://www.rocks.fi/tapahtumat/berlin-project-iii-david-bowie-80th-anniversary-tribute-show/",
+          "label": "Lisätiedot"
+        },
+        {
+          "url": "https://www.tiketti.fi/tapahtuma/121375",
+          "label": "Liput"
         }
       ],
       "source_url": "https://www.rocks.fi/"
